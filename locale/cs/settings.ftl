@@ -2542,7 +2542,7 @@ signin-passwordless-totp-required = U vašeho účtu je zapnuto dvoufázové ov�
 signin-passwordless-code-page-title = Přihlášení e-mailovým kódem
 # Browser tab title for the page where the user enters the confirmation code emailed to them to sign up for an account.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-signup-passwordless-code-page-title = Zaregistrujte se pomocí e-mailového kódu
+signup-passwordless-code-page-title = Registrace e-mailovým kódem
 
 ## Signin recovery method page
 ## This page is shown to users when they are having trouble signing in with
@@ -2565,7 +2565,7 @@ signin-recovery-method-send-code-error-heading = Nepodařilo se odeslat kód na 
 signin-recovery-method-send-code-error-description = Zkuste to prosím později nebo použijte záložní ověřovací kódy.
 # Browser tab title for the page where the user chooses a recovery method to sign in when they cannot use their authenticator app.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-signin-recovery-method-page-title = Přihlaste se pomocí metody obnovení
+signin-recovery-method-page-title = Přihlášení pomocí obnovení přístupu
 
 ## SigninRecoveryCode page
 ## Users are prompted to enter a backup authentication code
@@ -2594,7 +2594,7 @@ signin-recovery-code-use-phone-failure = Došlo k problému s odesláním kódu 
 signin-recovery-code-use-phone-failure-description = Zkuste to prosím později.
 # Browser tab title for the page where the user enters a backup authentication code to sign in.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-signin-recovery-code-page-title = Přihlaste se pomocí záložního kódu
+signin-recovery-code-page-title = Přihlášení záložním kódem
 
 ## SigninRecoveryPhone page
 
@@ -2621,7 +2621,7 @@ signin-recovery-phone-invalid-code-error-link = Chcete místo toho použít zál
 signin-recovery-phone-success-message = Přihlášení bylo úspěšné. Při opětovném použití svého telefonu pro obnovení mohou platit omezení.
 # Browser tab title for the page where the user enters a code sent to their recovery phone to sign in.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-signin-recovery-phone-page-title = Přihlaste se pomocí telefonního čísla pro obnovení
+signin-recovery-phone-page-title = Přihlášení přes telefon pro obnovení
 
 ## Signin reported page: this page is shown when a user receives an email notifying them of a new account signin, and the user clicks a button indicating that the signin was not them so that we know it was someone trying to break into their account.
 
@@ -2629,7 +2629,7 @@ signin-reported-header = Děkujeme za vaši ostražitost
 signin-reported-message = Náš tým byl upozorněn. Zprávy jako tato nám pomáhají odrážet útočníky.
 # Browser tab title for the page confirming the user reported a sign-in attempt that was not them.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-signin-reported-page-title = Přihlášení bylo nahlášeno
+signin-reported-page-title = Nahlášené přihlášení
 
 ## SigninTokenCode page
 ## Users see this page during the signin process. In this instance, the confirmation code is
@@ -2665,7 +2665,7 @@ signin-token-code-resend-error = Něco se pokazilo. Nový kód se nepodařilo od
 signin-token-code-instruction-desktop-relay = { -brand-firefox } se vás pokusí po přihlášení přesměrovat na e-mailovou masku.
 # Browser tab title for the page where the user enters the confirmation code emailed to them to confirm a sign-in.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-signin-token-code-page-title = Potvrďte přihlášení e-mailovým kódem
+signin-token-code-page-title = Potvrzení přihlášení kódem z e-mailu
 
 ## SigninTOTPCode page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
@@ -2692,7 +2692,7 @@ signin-totp-code-required-error = Je vyžadován ověřovací kód
 signin-totp-code-desktop-relay = { -brand-firefox } se vás pokusí po přihlášení přesměrovat na e-mailovou masku.
 # Browser tab title for the page where the user enters a two-step authentication code from their authenticator app to sign in.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-signin-totp-code-page-title = Přihlaste se pomocí dvoufázového ověření
+signin-totp-code-page-title = Přihlášení s dvoufázovým ověřováním
 
 ## Signin Unblock Page
 ## Page shown when signin has been blocked by rate limiting (too many requests)
@@ -2714,14 +2714,14 @@ signin-unblock-support-link = Proč se to stalo?
 signin-unblock-desktop-relay = { -brand-firefox } se vás pokusí po přihlášení přesměrovat na e-mailovou masku.
 # Browser tab title for the page where the user enters the authorization code emailed to them to approve a blocked sign-in attempt.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-signin-unblock-page-title = Autorizovat toto přihlášení
+signin-unblock-page-title = Schválit přihlášení
 
 ## ConfirmSignupCode page
 ## Users see this page after they have initiated account sign up,
 
 # Browser tab title for the page where the user enters the confirmation code emailed to them to finish signing up.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-confirm-signup-code-page-title-2 = Potvrďte svou e-mailovou adresu
+confirm-signup-code-page-title-2 = Potvrzení e-mailové adresy
 # String within the <span> element appears on a separate line
 # If more appropriate in a locale, the string within the <span>, "for your { -product-mozilla-account }"
 # can stand alone as "{ -product-mozilla-account }"
@@ -2763,7 +2763,7 @@ signup-sync-info-with-payment = Synchronizujte svá hesla, platební metody, zá
 signup-change-email-link = Změna e-mailu
 # Browser tab title for the page where the user creates a password to sign up for an account.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-signup-page-title = Vytvořte si účet
+signup-page-title = Vytvoření účtu
 
 ## SignupConfirmedSync page
 ## Shown to users when they finish confirming their account through Sync
@@ -2779,7 +2779,7 @@ signup-confirmed-sync-manage-sync-button = Správa synchronizace
 signup-confirmed-sync-set-password-success-banner = Heslo pro synchronizaci vytvořeno
 # Browser tab title for the page confirming that sync is turned on after the user confirmed their account.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-signup-confirmed-sync-page-title = Synchronizace je zapnuta
+signup-confirmed-sync-page-title = Synchronizace zapnuta
 
 ## UpdateFirefox page
 ## Shown when the browser is too old to use a Mozilla account
