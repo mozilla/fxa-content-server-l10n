@@ -2111,6 +2111,9 @@ pair2-supplicant-timeout-and-cancel-timeout-page-title = 연결 시간 초과
 # Browser tab title for the page shown on the mobile device when the device pairing attempt was cancelled.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 pair2-supplicant-timeout-and-cancel-cancelled-page-title = 페어링 취소됨
+# Browser tab title for the page shown on the mobile device when it is already signed in to an account and cannot be paired.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-timeout-and-cancel-signed-in-page-title = 기기에 이미 로그인됨
 
 ## Permissions page
 ## Users see this page during sign-in or sign-up when a relying party is not a
