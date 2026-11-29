@@ -328,6 +328,9 @@ signin-link-damaged-header = Растау сілтемесі зақымдалғ�
 # The user followed a link to report an invalid signin attempt that was received by email
 # but the link was damaged (for example mistyped or broken by the email client).
 report-signin-link-damaged-header = Сілтеме зақымдалған
+# Browser tab title for the page shown when the user followed a link to report an unauthorized sign-in, but the link was damaged.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+report-signin-link-damaged-page-title = Сілтеме зақымдалғандығы туралы хабарлау
 # The user followed a link received by email, but the link was damaged.
 reset-pwd-link-damaged-message = Сіз шерткен сілтемеде бірнеше таңба жоқ, және оны сіздің эл. пошта клиентіңіз зақымдаған мүмкін. Адресті тиянақты көшіріп алып, қайталап көріңіз.
 
@@ -351,6 +354,9 @@ locale-toggle-select-label = Тілді таңдау
 locale-toggle-browser-default = Үнсіз келісім бойынша браузер
 # Users will see this heading when the URL or network request is malformed, e.g. a query parameter is required and is invalid
 error-bad-request = Жарамсыз сұраным
+# Browser tab title for the page shown when the URL or network request is malformed, e.g. a required query parameter is invalid.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+error-bad-request-page-title = Қате сұрау
 
 ## PairUnsupportedHint - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device when they open the pairing link
@@ -432,6 +438,15 @@ ready-continue = Жалғастыру
 sign-in-complete-header = Кіру расталды
 sign-up-complete-header = Тіркелгі расталды
 primary-email-verified-header = Біріншілік эл. пошта адресі расталды
+# Browser tab title for the page confirming the user’s sign-in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+sign-in-complete-page-title = Кіру расталды
+# Browser tab title for the page confirming the user’s new account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+sign-up-complete-page-title = Тіркелгі расталды
+# Browser tab title for the page confirming the user’s primary email address.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+primary-email-verified-page-title = Біріншілік эл. пошта адресі расталды
 
 ## Users see this view when they are generating a new account recovery key
 ## This screen displays the generated key and allows users to download or copy the key
@@ -814,6 +829,8 @@ modal-mfa-protected-confirm-button = Растау
 modal-mfa-protected-code-expired = Кодтың мерзімі бітті ме?
 # Link to resend a new code to the user's email.
 modal-mfa-protected-resend-code-link = Жаңа кодты эл. поштамен жіберу.
+# Error shown when the code is correct but the device clock is too far ahead of the server time.
+modal-mfa-protected-clock-skew-error = Құрылғыңыздың сағаты қате. Құрылғының күні мен уақытын түзетіп, қайта көріңіз.
 
 ## Modal Verify Session
 
@@ -1183,6 +1200,9 @@ security-set-password = Синхрондау және белгілі бір ті
 security-recent-activity-link = Тіркелгінің жуырдағы белсенділігін қарау
 signout-sync-header = Сессия уақыты аяқталды
 signout-sync-session-expired = Кешіріңіз, бірдеңе дұрыс болмады. Браузер мәзірінен шығып, әрекетті қайталаңыз.
+# Browser tab title for the page telling the user their session expired and they need to sign out from the browser menu.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signout-sync-page-title = Сеанс мерзімі аяқталды
 
 ## SubRow component
 
@@ -1563,6 +1583,9 @@ connect-another-device-not-now-link = Қазір емес
 connect-another-device-android-complete-setup-message = Баптауды аяқтау үшін Android үшін { -brand-firefox } ішіне кіріңіз
 # This is a message for Firefox iOS users, prompting them to complete the process of connecting another device by signing into Firefox for iOS
 connect-another-device-ios-complete-setup-message = Баптауды аяқтау үшін iOS үшін { -brand-firefox } ішіне кіріңіз
+# Browser tab title for the page that invites the user to connect another device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+connect-another-device-page-title = Басқа құрылғыны байланыстыру
 
 ## Cookies disabled page
 ## Users will see this page if they have local storage or cookies disabled.
@@ -1573,9 +1596,15 @@ cookies-disabled-enable-prompt-2 = { -product-mozilla-account } тіркелгі
 cookies-disabled-button-try-again = Қайтадан көру
 # An external link going to: https://support.mozilla.org/kb/cookies-information-websites-store-on-your-computer
 cookies-disabled-learn-more = Көбірек білу
+# Browser tab title for the page shown when cookies or local storage are disabled in the browser.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+cookies-disabled-page-title = Cookie файлдары мен жергілікті сақтау қоймасы қажет
 
 ## Index / home page
 
+# Browser tab title for the page where the user enters their email to sign in or create an account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+index-page-title = Кіру немесе тіркелгі жасау
 index-header = Эл. пошта адресіңізді енгізіңіз
 index-sync-header = { -product-mozilla-account } тіркелгіңізге жалғастыру
 index-sync-subheader = { -brand-firefox } қолданатын әр жерде парольдер, беттер, және бетбелгілерді синхрондаңыз.
@@ -1623,6 +1652,33 @@ inline-recovery-key-setup-download-header = Тіркелгіңізді қорғ�
 inline-recovery-key-setup-download-subheader = Оны қазір жүктеп алу және сақтау
 inline-recovery-key-setup-download-info = Бұл кілтті сенімді жерде сақтаңыз — бұл бетке кейінірек орала алмайсыз.
 inline-recovery-key-setup-hint-header = Қауіпсіздік бойынша ұсыныс
+# Browser tab title for the page where the user creates an account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-key-setup-create-page-title = Тіркелгіні қалпына келтіру кілтін жасау
+# Browser tab title for the page where the user downloads their account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-key-setup-download-page-title = Тіркелгіні қалпына келтіру кілтін жүктеп алу
+# Browser tab title for the page where the user adds a hint for their account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-key-setup-hint-page-title = Қалпына келтіру кілтінің тұспалын қосу
+# Browser tab title for the page where the user chooses a recovery method during two-step authentication setup.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-choice-page-title = Қалпына келтіру тәсілін таңдаңыз
+# Browser tab title for the page where the user saves their backup authentication codes.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-download-codes-page-title = Сақтық көшірме кодтарын сақтау
+# Browser tab title for the page where the user confirms one of their backup authentication codes.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-confirm-code-page-title = Сақтық көшірме кодын растау
+# Browser tab title for the page where the user enters a phone number to use as a recovery phone.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-phone-number-page-title = Қалпына келтіру телефонын қосу
+# Browser tab title for the page where the user enters the code sent to their recovery phone to confirm it.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-phone-code-page-title = Қалпына келтіру телефоныңызды растау
+# Browser tab title for the page confirming that two-step authentication is now on for the account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-complete-page-title = Екі қадамды аутентификация қосулы
 
 ## InlineTotpSetup page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
@@ -1658,6 +1714,12 @@ inline-totp-setup-security-code-placeholder = Аутентификация ко�
 inline-totp-setup-code-required-error = Аутентификация коды керек
 tfa-qr-code-alt = Қолдауы бар қолданбаларда екі қадамды аутентификацияны орнату үшін { $code } кодын пайдаланыңыз.
 inline-totp-setup-page-title = Екі сатылы аутентификация
+# Browser tab title for the first page of two-step authentication setup, which introduces the feature.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-totp-setup-intro-page-title = Екі қадамды аутентификацияны орнату
+# Browser tab title for the page where the user connects an authenticator app to their account during two-step authentication setup.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-totp-setup-enrol-page-title = Аутентификатор қолданбасын қосу
 
 ## PageNotFound page
 ## Shown when the requested page does not exist
@@ -1665,6 +1727,9 @@ inline-totp-setup-page-title = Екі сатылы аутентификация
 page-not-found-heading = Бет табылмады
 page-not-found-description = Сіз сұраған бет табылмады. Ол туралы біз хабарды алдық, және қате бола алатын сілтемелерді жөндейміз.
 page-not-found-home-button = Үй беті
+# Browser tab title for the page shown when the requested page does not exist.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+page-not-found-page-title = Бет табылмады
 
 ## AuthAllow page - Part of the device pairing flow
 
@@ -1675,6 +1740,9 @@ pair-auth-allow-confirm-button = Иә, құрылғыны растау
 # "If this wasn't you" means "If it wasn't you that just signed in to Firefox"
 # The text with the <link> tags links to a `reset password` page
 pair-auth-allow-refuse-device-link = Бұл сіз болмасаңыз, <a>пароліңізді өзгертіңіз</a>
+# Browser tab title for the page where the user approves a { -brand-firefox } sign-in on a new device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-auth-allow-page-title = { -brand-firefox } кіруін мақұлдау
 
 ## PairAuthComplete page - part of the device pairing flow
 
@@ -1696,6 +1764,12 @@ pair-auth-complete-send-tab-heading = Сіз бірнеше бетті жібе�
 # Variable { $deviceOS } is an operating system short name, for example "iOS", "Android"
 pair-auth-complete-send-tab-device-connected = { $deviceOS } үшін { $deviceFamily } қосылған.
 pair-auth-complete-send-tab-benefits = Ашық беттер, парольдер және бетбелгілерді құрылғылар арасында лезде жібере аласыз.
+# Browser tab title for the page shown when a device has been connected after pairing.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-auth-complete-page-title = Құрылғы байланыстырылды
+# Browser tab title for the page shown when a device has been connected after pairing started from a send tab button.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-auth-complete-send-tab-page-title = Беттерді жіберуге дайын
 
 ## AuthTotp page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
@@ -1714,6 +1788,9 @@ auth-totp-input-label = 6-цифрлық кодты енгізіңіз
 auth-totp-confirm-button = Растау
 # Error displayed in a tooltip when the form is submitted without a code
 auth-totp-code-required-error = Аутентификация коды керек
+# Browser tab title for the page where the user enters a two-step authentication code to continue pairing a device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+auth-totp-page-title = Екі қадамды аутентификациямен жұптастыру
 
 ## WaitForSupp page - Part of the devide pairing flow
 ## Users see this page when they have started to pair a second (or more) device to their account
@@ -1722,6 +1799,9 @@ auth-totp-code-required-error = Аутентификация коды керек
 # The "other device" is non-specific and could be a desktop computer, laptop, tablet, mobile phone, etc.
 # Strings within the <span> elements appear as a subheading.
 pair-wait-for-supp-heading-text = Енді сіздің <span>басқа құрылғыңыздан</span> растау керек болып тұр
+# Browser tab title for the page that asks the user to approve device pairing on their other device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-wait-for-supp-page-title = Басқа құрылғыңызда мақұлдау
 
 ## PairFailure - a view which displays on failure of the device pairing process
 
@@ -1729,6 +1809,9 @@ pair-wait-for-supp-heading-text = Енді сіздің <span>басқа құр�
 pair-failure-header-v2 = Құрылғыны жұптау сәтсіз аяқталды
 pair-failure-message-v2 = Орнатуды аяқтау мүмкін емес. Эл. поштаңызбен жүйеге кіріңіз.
 pair-failure-try-again-link = Қайтадан көру
+# Browser tab title for the page shown when device pairing fails.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-failure-page-title = Құрылғыны жұптау сәтсіз аяқталды
 
 ## Pair index page
 
@@ -1788,12 +1871,24 @@ pair-download-step-scan-qr = <b>{ $stepNumber }-қадам</b>: Мобильді
 pair-download-step-continue-sync = <b>{ $stepNumber }-қадам</b>: Мобильді құрылғыда { -brand-firefox } тәжірибесін синхрондау үшін "Синхрондауға жалғастыру" опциясын таңдаңыз.
 # Button on the download screen that opens about:preferences for pairing
 pair-continue-to-sync-button = Синхрондауға жалғастыру
+# Browser tab title for the page where the user chooses how to connect another device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-choice-page-title = Басқа құрылғыны байланыстыру
+# Browser tab title for the page where the user chooses how to set up another device to send tabs to.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-choice-send-tab-page-title = Беттерді басқа құрылғыға жіберу
+# Browser tab title for the page that explains how to download { -brand-firefox } on a mobile device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-download-page-title = Мобильді құрылғылар үшін { -brand-firefox } жүктеп алу
 
 ## PairSuccess - a view which displays  on successful completion of the device pairing process
 
 pair-success-header-2 = Құрылғы байланыстырылды
 pair-success-message-2 = Жұптау сәтті аяқталды.
 pair-success-tab-close-message = Бұл бет { -brand-firefox } арқылы автоматты түрде жабылады.
+# Browser tab title for the page shown when a device has been paired successfully.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-success-page-title = Құрылғы байланыстырылды
 
 ## SuppAllow page - Part of the device pairing flow
 ## Users see this page when they have started to pair a second (or more) device to their account
@@ -1804,6 +1899,9 @@ pair-success-tab-close-message = Бұл бет { -brand-firefox } арқылы �
 pair-supp-allow-heading-text = <span>{ $email }</span> үшін жұптауды растаңыз
 pair-supp-allow-confirm-button = Жұптастыруды растау
 pair-supp-allow-cancel-link = Бас тарту
+# Browser tab title for the page where the user confirms pairing a device with their account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-supp-allow-page-title = Жұптастыруды растау
 
 ## WaitForAuth page - Part of the devide pairing flow
 ## Users see this page when they have started to pair a second (or more) device to their account
@@ -1812,6 +1910,9 @@ pair-supp-allow-cancel-link = Бас тарту
 # The "other device" is non-specific and could be a desktop computer, laptop, tablet, mobile phone, etc.
 # Strings within the <span> elements appear as a subheading.
 pair-wait-for-auth-heading-text = Енді сіздің <span>басқа құрылғыңыздан</span> растау керек болып тұр
+# Browser tab title for the page that asks the user to approve device pairing on their other device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-wait-for-auth-page-title = Басқа құрылғыңызда мақұлдау
 
 ## PairUnsupported - a view which is shown when the user tries to scan the pairing QR code any way other than through a Firefox app
 
@@ -1835,6 +1936,18 @@ pair-unsupported-learn-more-link-v2 = Көбірек білу
 # Matches the legacy Backbone "Oops! Something went wrong." message.
 pair-unsupported-desktop-firefox-fallback-header-v2 = Бірнәрсе қате кетті.
 pair-unsupported-desktop-firefox-fallback-message-v2 = Бұл бетті жауып, әрекетті қайталап көріңіз.
+# Browser tab title for the page shown to a desktop user who is not using { -brand-firefox } and must switch browsers to pair a device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-unsupported-desktop-non-firefox-page-title = { -brand-firefox } қажет
+# Browser tab title for the page shown when a mobile user scans the pairing code with the system camera and must pair from within a { -brand-firefox } app instead.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-unsupported-system-camera-page-title = Қолданба арқылы жұптастыру
+# Browser tab title for the page that explains how to connect a mobile device by starting from { -brand-firefox } on a computer.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-unsupported-mobile-page-title = Мобильді құрылғыңызды қосу
+# Browser tab title for the page shown to a desktop { -brand-firefox } user when something went wrong and device pairing cannot continue.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-unsupported-desktop-firefox-fallback-page-title = Бірнәрсе қате кетті
 
 ## ApproveSignIn page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their computer, which is already signed in, after their
@@ -1849,6 +1962,9 @@ pair2-authority-approve-sign-in-confirm-button = Иә, кіруді растау
 # "Not you?" asks whether someone other than the user started this sign-in.
 # The text inside <changePassword> links to the page for changing the password.
 pair2-authority-approve-sign-in-change-password = Сіз емессіз бе? <changePassword>Пароліңізді өзгертіңіз</changePassword>
+# Browser tab title for the page where the user approves a sign-in requested from their mobile device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-approve-sign-in-page-title = Кіруді мақұлдау
 
 ## ContinueOnMobile page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their computer after scanning the pairing QR code with
@@ -1859,6 +1975,9 @@ pair2-authority-continue-on-mobile-heading = Мобильді құрылғыңы
 pair2-authority-continue-on-mobile-description = Телефоныңыз немесе планшетіңізде қадамдарды орындаңыз.
 # Dismisses the pairing attempt
 pair2-authority-continue-on-mobile-cancel-button = Бас тарту
+# Browser tab title for the page telling the user to continue connecting their device on their mobile device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-continue-on-mobile-page-title = Мобильді құрылғыңызда жалғастырыңыз
 
 ## DownloadFirefox page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their computer when Firefox is needed to continue pairing.
@@ -1870,6 +1989,9 @@ pair2-authority-download-firefox-heading = Синхрондау үшін { -bran
 pair2-authority-download-firefox-instruction-v2 = Құрылғылар арасында синхрондауды баптау үшін осы құрылғыда { -brand-firefox } ашып, <b>firefox.com/pair</b> сайтына кіріңіз.
 # Links out to the Firefox download page
 pair2-authority-download-firefox-cta = { -brand-firefox } жүктеп алу
+# Browser tab title for the page telling the user to open { -brand-firefox } on this device to start syncing.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-download-firefox-page-title = Синхрондау үшін { -brand-firefox } ашыңыз
 
 ## ScanQR page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their computer. It shows a QR code that they scan with
@@ -1884,6 +2006,9 @@ pair2-authority-scan-qr-code-aria-label = Мобильді құрылғыңыз�
 pair2-authority-scan-qr-other-ways-link = Кірудің басқа жолдары
 # Button shown below the QR code card. Leaves the pairing flow and takes the user to their account settings.
 pair2-authority-scan-qr-skip-button = Әзірше өткізіп жіберу
+# Browser tab title for the page showing a QR code the user scans with their mobile device to connect it.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-scan-qr-page-title = Мобильді құрылғыңызды байланыстыру үшін сканерлеңіз
 
 ## SyncSuccess page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their computer once the mobile device has been paired.
@@ -1894,6 +2019,9 @@ pair2-authority-sync-success-heading-v2 = Сіздің құрылғыңыз ба
 pair2-authority-sync-success-description-v2 = Синхрондау жүріп жатыр. Синхрондалған деректеріңіздің пайда болуы үшін біраз уақыт кетуі мүмкін. Шолуды жалғастырсаңыз болады.
 # Opens the browser settings that control what is synced
 pair2-authority-sync-success-sync-settings-button-v2 = Синхрондау баптауларын басқару
+# Browser tab title for the page shown when a mobile device has been connected and syncing has started.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-sync-success-page-title = Құрылғы байланыстырылды
 
 ## TimeoutAndCancel page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their computer when pairing stopped without succeeding,
@@ -1910,6 +2038,12 @@ pair2-authority-timeout-and-cancel-canceled-description = Егер ойыңыз�
 pair2-authority-timeout-and-cancel-try-again-button = Қайтадан көру
 # Takes the user to their Sync settings. "Sync" names the Firefox feature here, not the action.
 pair2-authority-timeout-and-cancel-sync-settings-button = Синхрондау баптаулары
+# Browser tab title for the page shown on the computer when the device pairing attempt timed out.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-timeout-and-cancel-timeout-page-title = Байланыс уақыты біткен
+# Browser tab title for the page shown on the computer when the device pairing attempt was cancelled.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-timeout-and-cancel-cancelled-page-title = Жұптастыру болдырылмады
 
 ## ApproveSignIn page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device after scanning the pairing QR code
@@ -1921,6 +2055,9 @@ pair2-supplicant-approve-sign-in-heading = Синхрондауға дейін �
 pair2-supplicant-approve-sign-in-instruction = Компьютеріңізде кіруді мақұлдаңыз.
 # Dismisses the pairing attempt
 pair2-supplicant-approve-sign-in-cancel-button = Бас тарту
+# Browser tab title for the page shown on the mobile device while the user approves the sign-in on their computer. "sync" is a verb, referring to syncing data between the user’s devices.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-approve-sign-in-page-title = Синхрондауға дейін соңғы қадам
 
 ## ConnectThisDevice page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device after scanning the pairing QR code
@@ -1935,6 +2072,9 @@ pair2-supplicant-connect-this-device-heading = Бұл құрылғыны тір�
 pair2-supplicant-connect-this-device-connect-button = Байланысу
 # Dismisses the pairing attempt
 pair2-supplicant-connect-this-device-cancel-button = Бас тарту
+# Browser tab title for the page shown on the mobile device where the user confirms connecting it to their account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-connect-this-device-page-title = Бұл құрылғыны қосу
 
 ## DownloadFirefox page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device when pairing reaches a browser that is
@@ -1956,6 +2096,15 @@ pair2-supplicant-download-firefox-download-button = { -brand-firefox } жүкт�
 pair2-supplicant-download-firefox-have-firefox-button = Менде { -brand-firefox } бар
 # Opens a page explaining what sync does
 pair2-supplicant-download-firefox-learn-more-link = Көбірек білу
+# Browser tab title for the page shown on the mobile device asking the user to open { -brand-firefox } on it to continue pairing.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-download-firefox-page-title = Бұл құрылғыда { -brand-firefox } ашыңыз
+
+## PairConnectHint page - Part of the desktop-to-mobile pairing flow
+
+# Browser tab title for the page shown on the mobile device telling the user to finish pairing in the { -brand-firefox } app.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-connect-hint-page-title = Жұптауды қолданбада аяқтаңыз
 
 ## ReadyToScan page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device before pairing starts. It tells them
@@ -1968,6 +2117,9 @@ pair2-supplicant-ready-to-scan-heading = Құрылғыны байланысты
 pair2-supplicant-ready-to-scan-instruction = Компьютеріңізде { -brand-firefox } ашып, <b>firefox.com/pair</b> сайтына өтіп, осы мобильді құрылғыны байланыстыру үшін экрандағы нұсқауларды орындаңыз.
 # Opens a Mozilla support article about setting up sync
 pair2-supplicant-ready-to-scan-learn-more-link = Көбірек білу
+# Browser tab title for the page shown on the mobile device before pairing starts, telling the user to open firefox.com/pair on their computer.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-ready-to-scan-page-title = Сканерлеуге дайын
 
 ## SyncSuccess page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device once pairing has completed: the device
