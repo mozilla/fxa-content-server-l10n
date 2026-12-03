@@ -118,6 +118,8 @@ firefox-promo-banner-switch-cta = Byt til { -brand-firefox }
 
 ## Footer
 
+# Accessible name of the navigation landmark that holds the footer links
+footer-nav-label = Botntekst
 # Link to the Mozilla accounts help site
 footer-help-link = Hjelp
 # Hidden text on the button that opens the language and theme settings. A screen reader says it before the name of the current language.
@@ -1661,6 +1663,9 @@ inline-recovery-key-setup-hint-header = Tryggingstilråding
 # Browser tab title for the page where the user chooses a recovery method during two-step authentication setup.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 inline-recovery-setup-choice-page-title = Vel ein gjenopprettingsmetode
+# Browser tab title for the page confirming that two-step authentication is now on for the account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-complete-page-title = Tostegs-autentisering på
 
 ## InlineTotpSetup page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
@@ -1696,6 +1701,12 @@ inline-totp-setup-security-code-placeholder = Autentiseringskode
 inline-totp-setup-code-required-error = Autentiseringskode påkravd
 tfa-qr-code-alt = Bruk koden { $code } or å stille inn tostegs-autentisering i støtta appar.
 inline-totp-setup-page-title = Tostegs-autentisering
+# Browser tab title for the first page of two-step authentication setup, which introduces the feature.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-totp-setup-intro-page-title = Set opp tostegs-autentisering
+# Browser tab title for the page where the user connects an authenticator app to their account during two-step authentication setup.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-totp-setup-enrol-page-title = Kople til autentiseringsappen din
 
 ## PageNotFound page
 ## Shown when the requested page does not exist
@@ -1716,6 +1727,9 @@ pair-auth-allow-confirm-button = Ja, godkjenn eininga
 # "If this wasn't you" means "If it wasn't you that just signed in to Firefox"
 # The text with the <link> tags links to a `reset password` page
 pair-auth-allow-refuse-device-link = Viss dette ikkje var deg, <a>endre passordet ditt</a>
+# Browser tab title for the page where the user approves a { -brand-firefox } sign-in on a new device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-auth-allow-page-title = Godkjenn { -brand-firefox }-innlogging
 
 ## PairAuthComplete page - part of the device pairing flow
 
