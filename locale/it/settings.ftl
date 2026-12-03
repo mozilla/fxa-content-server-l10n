@@ -121,7 +121,7 @@ firefox-promo-banner-switch-cta = Passa a { -brand-firefox }
 # Accessible name of the navigation landmark that holds the footer links
 footer-nav-label = Immagine di pié di pagina
 # Link to the Mozilla accounts help site
-footer-help-link = Aiuto
+footer-help-link = Supporto
 # Hidden text on the button that opens the language and theme settings. A screen reader says it before the name of the current language.
 footer-preferences-button = Lingua e tema
 # Hidden text on the settings button when it only opens the language setting. A screen reader says it before the name of the current language.
