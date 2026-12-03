@@ -2609,6 +2609,9 @@ signin-totp-code-required-error = Autentiseringskode påkravd
 # tab. Firefox will attempt to send the user back to their original tab to use an email mask after
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-totp-code-desktop-relay = { -brand-firefox } vil prøve å sende deg tilbake for å bruke eit e-postalias etter at du har logga på.
+# Browser tab title for the page where the user enters a two-step authentication code from their authenticator app to sign in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-totp-code-page-title = Logg inn med tostegs-autentisering
 
 ## Signin Unblock Page
 ## Page shown when signin has been blocked by rate limiting (too many requests)
@@ -2628,10 +2631,16 @@ signin-unblock-support-link = Kvifor skjer dette?
 # tab. Firefox will attempt to send the user back to their original tab to use an email mask after
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-unblock-desktop-relay = { -brand-firefox } vil prøve å sende deg tilbake for å bruke eit e-postalias etter at du har logga på.
+# Browser tab title for the page where the user enters the authorization code emailed to them to approve a blocked sign-in attempt.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-unblock-page-title = Godkjenn denne innlogginga
 
 ## ConfirmSignupCode page
 ## Users see this page after they have initiated account sign up,
 
+# Browser tab title for the page where the user enters the confirmation code emailed to them to finish signing up.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-signup-code-page-title-2 = Stadfest e-postadressa di
 # String within the <span> element appears on a separate line
 # If more appropriate in a locale, the string within the <span>, "for your { -product-mozilla-account }"
 # can stand alone as "{ -product-mozilla-account }"
@@ -2669,6 +2678,9 @@ signup-sync-info = Synkroniser passorda, bokmerka, og meir, overalt der du bruka
 signup-sync-info-with-payment = Synkroniser passorda, betalingsmetodar, bokmerka, og meir, overalt der du brukar { -brand-firefox }.
 # Clicking on this link returns the user to the beginning of the flow so they can enter a new email address
 signup-change-email-link = Endre e-post
+# Browser tab title for the page where the user creates a password to sign up for an account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signup-page-title = Opprett kontoen din
 
 ## SignupConfirmedSync page
 ## Shown to users when they finish confirming their account through Sync
@@ -2682,6 +2694,9 @@ signup-confirmed-sync-description-v2 = Passorda, adressene, bokmerka, historikke
 signup-confirmed-sync-add-device-link = Legg til ei anna eining
 signup-confirmed-sync-manage-sync-button = Handsam synkronisering
 signup-confirmed-sync-set-password-success-banner = Synkroniseringspassord laga
+# Browser tab title for the page confirming that sync is turned on after the user confirmed their account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signup-confirmed-sync-page-title = Synkronisering er slått på
 
 ## UpdateFirefox page
 ## Shown when the browser is too old to use a Mozilla account
@@ -2689,3 +2704,6 @@ signup-confirmed-sync-set-password-success-banner = Synkroniseringspassord laga
 update-firefox-heading = { -brand-firefox }-oppdatering påkravd
 update-firefox-description = { -product-mozilla-account }en din brukar funksjonar som ikkje blir støtta versjonen din av { -brand-firefox }. Last ned og installer den nyaste versjonen av { -brand-firefox } for å halde fram.
 update-firefox-download-button = Last ned den nyaste versjonen
+# Browser tab title for the page shown when the browser is too old to use a Mozilla account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+update-firefox-page-title = { -brand-firefox }-oppdatering påkravd
