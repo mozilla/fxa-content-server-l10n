@@ -266,14 +266,14 @@ subscriptionAccountDeletion-content-cancelled-2 = Du har nyleg sletta { -product
 subscriptionAccountReminderFirst-subject = Påminning: Fullfør oppretting av kontoen din
 subscriptionAccountReminderFirst-title = Du har ikkje tilgang til abonnementet ditt enno
 subscriptionAccountReminderFirst-content-info-3 = For nokre dager sidan oppretta du ein { -product-mozilla-account }, men stadfesta han aldri. Vi håpar du fullfører konfigureringa av kontoen din, slik at du kan bruke det nye abonnementet ditt.
-subscriptionAccountReminderFirst-content-select-2 = Vel «Opprett passord» for å setje opp eit nytt passord og fullfør stadfestinga av kontoen din.
-subscriptionAccountReminderFirst-action = Opprett passord
+subscriptionAccountReminderFirst-content-select-2 = Vel «Lag passord» for å setje opp eit nytt passord og fullfør stadfestinga av kontoen din.
+subscriptionAccountReminderFirst-action = Lag passord
 subscriptionAccountReminderFirst-action-plaintext = { subscriptionAccountReminderFirst-action }:
 subscriptionAccountReminderSecond-subject = Siste påminning: Konfigurer kontoen din
 subscriptionAccountReminderSecond-title-2 = Velkomen til { -brand-mozilla }!
 subscriptionAccountReminderSecond-content-info-3 = For nokre dager sidan oppretta du ein { -product-mozilla-account }, men stadfesta han aldri. Vi håpar du fullfører konfigureringa av kontoen din, slik at du kan bruke det nye abonnementet ditt.
-subscriptionAccountReminderSecond-content-select-2 = Vel «Opprett passord» for å setje opp eit nytt passord og fullfør stadfestinga av kontoen din.
-subscriptionAccountReminderSecond-action = Opprett passord
+subscriptionAccountReminderSecond-content-select-2 = Vel «Lag passord» for å setje opp eit nytt passord og fullfør stadfestinga av kontoen din.
+subscriptionAccountReminderSecond-action = Lag passord
 subscriptionAccountReminderSecond-action-plaintext = { subscriptionAccountReminderSecond-action }:
 # Variables
 #   $productName (String) - The name of the subscribed product, e.g. Mozilla VPN

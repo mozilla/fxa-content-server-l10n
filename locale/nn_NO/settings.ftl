@@ -954,7 +954,7 @@ pw-change-success-alert-2 = Passord oppdatert
 ## Password create page
 
 pw-create-header =
-    .title = Opprett passord
+    .title = Lag passord
 pw-create-success-alert-2 = Passord innstilt
 pw-create-error-2 = Det oppstod ein feil under innstilling av passordet ditt.
 
@@ -1459,7 +1459,7 @@ auth-error-159 = Ugyldig kontogjenopprettingsnøkkel
 auth-error-183-2 = Ugyldig eller utgått stadfestingskode
 auth-error-202 = Funksjonen er ikkje aktivert
 auth-error-203 = Systemet utilgjengeleg, prøv igjen seinare
-auth-error-206 = Kan ikkje opprette passord, passordet er allereie angitt
+auth-error-206 = Kan ikkje lage passord, passordet er allereie angitt
 auth-error-214 = Gjenopprettings-telefonnummeret finst allereie
 auth-error-215 = Gjenopprettings-telefonnummeret finst ikkje
 auth-error-216 = Grensa for tekstmeldingar er nådd
@@ -1824,7 +1824,7 @@ pair-signed-in-successfully = Innlogga!
 # Success banner shown after signing up and verifying email via a Send Tab flow
 pair-account-created-now-syncing = Konto opretta. Du synkroniserer no.
 # Success banner shown after creating a password for a passwordless account via a Send Tab flow
-pair-password-created-now-syncing = Passord oppretta. Du synkroniserer no.
+pair-password-created-now-syncing = Passord laga. Du synkroniserer no.
 
 ## Download screen — shown after selecting "I don’t have Firefox for mobile"
 
@@ -2085,7 +2085,7 @@ permissions-cancel-button = Avbryt
 ## Users are sent here when suspicious activity on the account requires a new password before they can continue.
 
 force-password-change-heading = Endre passordet ditt
-force-password-change-info = Vi oppdaga mistenkjeleg åtferd på { -product-mozilla-account } din. Opprett eit nytt passord for å verne kontoen din. Du brukar dette passordet for å logge deg på alle { -product-mozilla-account }tenestene dine.
+force-password-change-info = Vi oppdaga mistenkjeleg åtferd på { -product-mozilla-account } din. Lag eit nytt passord for å verne kontoen din. Du brukar dette passordet for å logge deg på alle { -product-mozilla-account }tenestene dine.
 force-password-change-data-info = Synkronisert historikk, bokmerke, innloggingar og andre personlege data vil ikkje gå tapt.
 
 ## ServiceWelcome page
@@ -2103,7 +2103,7 @@ service-welcome-vpn-page-title = Slå på VPN
 ## SetPassword page
 ## Third party auth users that do not have a password set yet are prompted for a
 
-set-password-heading-v2 = Opprett passord for å synkronisere
+set-password-heading-v2 = Lag passord for å synkronisere
 # "This" refers to the heading, "Create password to sync"
 set-password-info-v2 = Dette krypterer dataa dine. Det kan ikkje vere det same som passordet på { -brand-google }- eller { -brand-apple }-kontoen din.
 
@@ -2113,7 +2113,7 @@ set-password-info-v2 = Dette krypterer dataa dine. Det kan ikkje vere det same s
 set-password-passwordless-info = Dette passordet krypterer dei synkroniserte dataa dine og held dei sikre.
 # Browser tab title for the page where the user creates a password so they can sync.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-set-password-page-title = Opprett eit passord for å synkronisere
+set-password-page-title = Lag eit passord for å synkronisere
 
 ## ThirdPartyAuthCallback Page
 ## This page is called after a user completes the third party authentication flow from Google or Apple.
@@ -2568,7 +2568,7 @@ confirm-signup-code-desktop-relay = { -brand-firefox } vil prøve å sende deg t
 ## Account Signup page
 ## This is the second page of the sign up flow, users have already entered their email
 
-signup-heading-v2 = Opprett passord
+signup-heading-v2 = Lag passord
 signup-relay-info = Eit passord er nødvendig for å sikkert administrere dei maskerte e-postane dine og få tilgang til tryggingsverktøya til { -brand-mozilla }.
 signup-sync-info = Synkroniser passorda, bokmerka, og meir, overalt der du brukar { -brand-firefox }.
 signup-sync-info-with-payment = Synkroniser passorda, betalingsmetodar, bokmerka, og meir, overalt der du brukar { -brand-firefox }.
@@ -2586,7 +2586,7 @@ signup-confirmed-sync-description-with-payment-v2 = Passorda dine, betalingsmeto
 signup-confirmed-sync-description-v2 = Passorda, adressene, bokmerka, historikken, og meir, kan synkroniserast overalt der du brukar { -brand-firefox }.
 signup-confirmed-sync-add-device-link = Legg til ei anna eining
 signup-confirmed-sync-manage-sync-button = Handsam synkronisering
-signup-confirmed-sync-set-password-success-banner = Synkroniseringspassord oppretta
+signup-confirmed-sync-set-password-success-banner = Synkroniseringspassord laga
 
 ## UpdateFirefox page
 ## Shown when the browser is too old to use a Mozilla account
