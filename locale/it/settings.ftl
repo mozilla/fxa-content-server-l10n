@@ -621,7 +621,7 @@ dc-learn-more = Ulteriori informazioni
 
 dc-subheader-synced-data = Dati sincronizzati
 # <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
-dc-synced-data-content = Elimina i dati sincronizzati memorizzati sui server di { -brand-mozilla }. Questa operazione non eliminerà automaticamente i dati sui tuoi dispositivi né disattiverà la sincronizzazione. Per gestire le sincronizzazioni su questo dispositivo, <accountSettingsLink>vai su Account e sincronizza</accountSettingsLink> nelle impostazioni di { -brand-firefox }.
+dc-synced-data-content = Elimina i dati sincronizzati archiviati sui server di { -brand-mozilla }. Questa operazione non eliminerà automaticamente i dati dai tuoi dispositivi né disattiverà la sincronizzazione. Per scegliere quali dati sincronizzare su questo dispositivo, nelle impostazioni di { -brand-firefox } <accountSettingsLink>vai a Account e sincronizzazione</accountSettingsLink>.
 dc-synced-data-delete-button = Elimina i dati sincronizzati
 drop-down-menu-title-2 = Menu dell’{ -product-mozilla-account }
 # This is displayed in the Settings menu after user's click on their profile icon.
@@ -637,7 +637,7 @@ flow-container-back = Indietro
 ## Delete synced data flow, step 1: confirm password
 
 delete-sync-data-step-1 = Passaggio 1 di 2
-delete-sync-data-confirm-pwd-heading = Reinserire la password per motivi di sicurezza
+delete-sync-data-confirm-pwd-heading = Per sicurezza, inserisci di nuovo la password
 delete-sync-data-confirm-pwd-input-label = Inserisci la password
 delete-sync-data-confirm-pwd-submit-button = Continua
 
@@ -645,18 +645,18 @@ delete-sync-data-confirm-pwd-submit-button = Continua
 
 delete-sync-data-step-2 = Passaggio 2 di 2
 delete-sync-data-heading = Eliminare i dati sincronizzati?
-delete-sync-data-content = Questa operazione elimina i dati sincronizzati dai server di { -brand-mozilla }, non dai tuoi dispositivi. Se la sincronizzazione è attiva, i tuoi dati verranno sincronizzati nuovamente con i server di { -brand-mozilla }. La sincronizzazione continuerà ovunque tu abbia effettuato l’accesso.
+delete-sync-data-content = Questa operazione elimina i dati sincronizzati dai server di { -brand-mozilla }, ma non dai tuoi dispositivi. Se la sincronizzazione è attiva, i dati verranno nuovamente sincronizzati con i server di { -brand-mozilla }. La sincronizzazione continuerà su tutti i dispositivi su cui hai effettuato l’accesso.
 # $deviceName (String) - the name of the device the user is currently using
 delete-sync-data-this-device = { $deviceName } (questo dispositivo)
 # Shown in place of a device name when the device didn't report one
 delete-sync-data-unknown-device = Dispositivo sconosciuto
 # Heading above the list of devices the user can choose to sign out of
-delete-sync-data-sign-out-heading = Disconnettersi per interrompere la sincronizzazione dei dati
+delete-sync-data-sign-out-heading = Disconnetti i dispositivi per interrompere la sincronizzazione dei dati
 # Shown beside a device the user checked to sign out of
 delete-sync-data-sign-out-badge = Disconnetti
 delete-sync-data-cancel = Annulla
 delete-sync-data-delete = Elimina
-delete-sync-data-delete-and-sign-out = Elimina ed esci
+delete-sync-data-delete-and-sign-out = Elimina e disconnettiti
 
 ## FlowRecoveryKeyConfirmPwd - Second view in the PageRecoveryKeyCreate flow
 ## Users see this view when they are generating a new account recovery key
@@ -1028,9 +1028,9 @@ delete-sync-data-back-button-title = Torna alle impostazioni
 # Shown in Settings after the user deletes their synced data and signs out of every device
 delete-sync-data-success = I dati sincronizzati sono stati eliminati dai server di { -brand-mozilla }.
 # Shown in Settings after the user deletes their synced data but stays signed in on at least one device
-delete-sync-data-success-still-signed-in = I dati sincronizzati sono stati eliminati dai server di { -brand-mozilla }. I dati verranno sincronizzati ovunque tu abbia ancora effettuato l’accesso.
+delete-sync-data-success-still-signed-in = I dati sincronizzati sono stati eliminati dai server di { -brand-mozilla }. Verranno sincronizzati nuovamente sui dispositivi in cui hai ancora effettuato l’accesso.
 delete-sync-data-error = Non è stato possibile eliminare i dati sincronizzati dai server di { -brand-mozilla }. Riprova più tardi.
-delete-sync-data-sign-out-error = I dati sincronizzati sono stati eliminati dai server di { -brand-mozilla }. Impossibile disconnettersi da alcuni dispositivi. Riprova più tardi.
+delete-sync-data-sign-out-error = I tuoi dati sincronizzati sono stati eliminati dai server di { -brand-mozilla }. Non è stato possibile disconnettere alcuni dispositivi. Riprova più tardi.
 
 ## Display name page
 
@@ -1675,7 +1675,7 @@ index-account-delete-success = L’account è stato correttamente eliminato
 # When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
 index-delete-sync-data-success = I dati sincronizzati sono stati eliminati dai server di { -brand-mozilla }.
 # Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
-index-delete-sync-data-success-still-signed-in = I dati sincronizzati sono stati eliminati dai server di { -brand-mozilla }. I dati verranno sincronizzati ovunque tu abbia ancora effettuato l’accesso.
+index-delete-sync-data-success-still-signed-in = I dati sincronizzati sono stati eliminati dai server di { -brand-mozilla }. Verranno sincronizzati nuovamente sui dispositivi in cui hai ancora effettuato l’accesso.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = L’email di conferma è stata respinta. C’è un errore di battitura nell’indirizzo email?
 
