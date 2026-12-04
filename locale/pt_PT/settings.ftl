@@ -623,7 +623,7 @@ dc-learn-more = Saber mais
 
 dc-subheader-synced-data = Dados sincronizados
 # <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
-dc-synced-data-content = Eliminar os dados sincronizados armazenados nos servidores de { -brand-mozilla }. Isto não irá eliminar automaticamente os dados nos seus dispositivos ou desativar a sincronização. Para gerir o que é sincronizado neste dispositivo, <accountSettingsLink>aceda à Conta e sincronize</accountSettingsLink> nas { -brand-firefox } Definições.
+dc-synced-data-content = Eliminar os dados sincronizados armazenados nos servidores da { -brand-mozilla }. Isto não irá eliminar automaticamente os dados nos seus dispositivos ou desativar a sincronização. Para gerir o que é sincronizado neste dispositivo, <accountSettingsLink>aceda a Conta e sincronize</accountSettingsLink> nas Definições do { -brand-firefox }.
 dc-synced-data-delete-button = Eliminar dados sincronizados
 drop-down-menu-title-2 = Menu { -product-mozilla-account }
 # This is displayed in the Settings menu after user's click on their profile icon.
@@ -640,13 +640,13 @@ flow-container-back = Voltar
 
 delete-sync-data-step-1 = Passo 1 de 2
 delete-sync-data-confirm-pwd-heading = Reinsira a sua palavra-passe para segurança
-delete-sync-data-confirm-pwd-input-label = Introduza a sua palavra-passe
+delete-sync-data-confirm-pwd-input-label = Insira a sua palavra-passe
 delete-sync-data-confirm-pwd-submit-button = Continuar
 
 ## Delete synced data flow, step 2: confirm deletion and choose devices to sign out of
 
 delete-sync-data-step-2 = Passo 2 de 2
-delete-sync-data-heading = Eliminar dados sincronizados?
+delete-sync-data-heading = Apagar dados sincronizados?
 delete-sync-data-content = Isto elimina os seus dados sincronizados dos servidores de { -brand-mozilla } e não dos seus dispositivos. Se a sincronização estiver ativada, os seus dados serão sincronizados com os servidores de { -brand-mozilla }. A sincronização irá continuar onde quer que tenha sessão iniciada.
 # $deviceName (String) - the name of the device the user is currently using
 delete-sync-data-this-device = { $deviceName } (este dispositivo)
