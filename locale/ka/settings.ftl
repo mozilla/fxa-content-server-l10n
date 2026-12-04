@@ -116,6 +116,21 @@ firefox-promo-banner-switch-heading = სწრაფი გადართვ�
 firefox-promo-banner-switch-description = როცა { -brand-firefox }-ზე გადახვალთ, შეგეძლებათ თან წაიყოლოთ თქვენი სანიშნები, პაროლები, ისტორია და სხვ., რომ შეუფერხებლად დაიწყოთ გვერდების მონახულება.
 firefox-promo-banner-switch-cta = გადასვლა { -brand-firefox }-ზე
 
+## Footer
+
+# Accessible name of the navigation landmark that holds the footer links
+footer-nav-label = ბოლოსართი
+# Link to the Mozilla accounts help site
+footer-help-link = დახმარება
+# Hidden text on the button that opens the language and theme settings. A screen reader says it before the name of the current language.
+footer-preferences-button = ენა და იერსახე
+# Hidden text on the settings button when it only opens the language setting. A screen reader says it before the name of the current language.
+footer-preferences-button-language = ენა
+# Hidden text on the settings button when it only opens the theme setting. A screen reader says it before the name of the current theme.
+footer-preferences-button-theme = იერსახე
+# Label for the group of theme choices: System, Light, Dark
+footer-theme-legend = იერსახე
+
 ## FormPasswordInlineCriteria
 
 form-password-with-inline-criteria-signup-new-password-label =
@@ -634,7 +649,7 @@ delete-sync-data-confirm-pwd-submit-button = განაგრძეთ
 
 delete-sync-data-step-2 = ნაბიჯი 2, სულ 2
 delete-sync-data-heading = წაიშალოს დასინქ. მონაცემები?
-delete-sync-data-content = შედეგად, თქვენი დასინქრონებული მონაცემები წაიშლება { -brand-mozilla }-ს სერვერებიდან, მაგრამ არა – თქვენი მოწყობილობებიდან. თუ სინქრონიზაცია ჩართულია, თქვენი მონაცემები კვლავ დასინქრონდება { -brand-mozilla }-ს სერვერებზე. დასინქრონება გაგრძელდება ყველგან, სადაც შესული იქნებით ანგარიშით.
+delete-sync-data-content = შედეგად, თქვენი დასინქრონებული მონაცემები წაიშლება { -brand-mozilla }-ს სერვერებიდან, მაგრამ არა – თქვენი მოწყობილობებიდან. თუ სინქრონიზაცია ჩართულია, თქვენი მონაცემები კვლავ დასინქრონდება { -brand-mozilla }-ს სერვერებზე. დასინქრონება გაგრძელდება ყველგან, სადაც კი შესული ხართ ანგარიშით.
 # $deviceName (String) - the name of the device the user is currently using
 delete-sync-data-this-device = { $deviceName } (ეს მოწყობილობა)
 # Shown in place of a device name when the device didn't report one
@@ -1017,7 +1032,7 @@ delete-sync-data-back-button-title = პარამეტრებზე და
 # Shown in Settings after the user deletes their synced data and signs out of every device
 delete-sync-data-success = თქვენი დასინქრონებული მონაცემები წაშლილია { -brand-mozilla }-ს სერვერებიდან.
 # Shown in Settings after the user deletes their synced data but stays signed in on at least one device
-delete-sync-data-success-still-signed-in = თქვენი დასინქრონებული მონაცემები წაშლილია { -brand-mozilla }-ს სერვერებიდან. მონაცემები კვლავ დასინქრონდება, სადაც კი შესული ხართ ანგარიშზე.
+delete-sync-data-success-still-signed-in = თქვენი დასინქრონებული მონაცემები წაშლილია { -brand-mozilla }-ს სერვერებიდან. მონაცემები კვლავ დასინქრონდება ყველგან, სადაც ჯერ კიდევ შესული ხართ ანგარიშზე.
 delete-sync-data-error = ვერ წაიშალა თქვენი დასინქრონებული მონაცემები { -brand-mozilla }-ს სერვერებიდან. კვლავ სცადეთ მოგვიანებით.
 delete-sync-data-sign-out-error = თქვენი დასინქრონებული მონაცემები წაშლილია { -brand-mozilla }-ს სერვერებიდან. ზოგიერთი მოწყობილობაზე ანგარიშიდან გამოსვლა ვერ მოხერხდა. კვლავ სცადეთ მოგვიანებით.
 
@@ -1674,7 +1689,7 @@ index-account-delete-success = ანგარიში წარმატებ
 # When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
 index-delete-sync-data-success = თქვენი დასინქრონებული მონაცემები წაშლილია { -brand-mozilla }-ს სერვერებიდან.
 # Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
-index-delete-sync-data-success-still-signed-in = თქვენი დასინქრონებული მონაცემები წაშლილია { -brand-mozilla }-ს სერვერებიდან. მონაცემები კვლავ დასინქრონდება, სადაც კი შესული ხართ ანგარიშზე.
+index-delete-sync-data-success-still-signed-in = თქვენი დასინქრონებული მონაცემები წაშლილია { -brand-mozilla }-ს სერვერებიდან. მონაცემები კვლავ დასინქრონდება ყველგან, სადაც ჯერ კიდევ შესული ხართ ანგარიშზე.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = დადასტურების გამოგზავნილი წერილი ელფოსტაზე უარყოფილია. მისამართი მცდარბეჭდილი ხომ არაა?
 
