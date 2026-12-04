@@ -1362,6 +1362,8 @@ passkey-row-header = Lösenordsnycklar
 passkey-row-enabled = Aktiverad
 passkey-row-not-set = Inte inställd
 passkey-row-action-create = Skapa
+# Screen reader label for the button that creates a passkey. Must start with the passkey-row-action-create text.
+passkey-row-action-create-label = Skapa lösenordsnyckel
 passkey-row-description = Gör inloggningen enklare och säkrare genom att använda din telefon eller annan enhet som stöds för att komma in på ditt konto.
 # External link to a support article about passkeys.
 passkey-row-info-link-2 = Läs mer
@@ -1686,9 +1688,9 @@ index-email-input =
 # When users delete their Mozilla account inside account Settings, they are redirected to this page with a success message
 index-account-delete-success = Kontot har tagits bort
 # When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
-index-delete-sync-data-success = Din synkroniserade data har tagits bort från { -brand-mozilla }s servrar.
+index-delete-sync-data-success = Dina synkroniserade data har tagits bort från { -brand-mozilla }:s servrar.
 # Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
-index-delete-sync-data-success-still-signed-in = Din synkroniserade data har tagits bort från { -brand-mozilla }s servrar. Data synkroniseras tillbaka var du fortfarande är inloggad.
+index-delete-sync-data-success-still-signed-in = Dina synkroniserade data har tagits bort från { -brand-mozilla }:s servrar. De synkroniseras tillbaka på enheter där du fortfarande är inloggad.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Ditt bekräftelsemejl har just returnerats. Har du skrivit fel e-post?
 
