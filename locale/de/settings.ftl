@@ -623,7 +623,7 @@ dc-learn-more = Weitere Informationen
 
 dc-subheader-synced-data = Synchronisierte Daten
 # <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
-dc-synced-data-content = Löschen Sie synchronisierte Daten, die auf den Servern von { -brand-mozilla } gespeichert sind. Dadurch werden nicht automatisch Daten auf Ihren Geräten gelöscht und die Synchronisation deaktiviert. Um zu verwalten, was auf diesem Gerät synchronisiert wird, <accountSettingsLink>gehen Sie in den { -brand-firefox }-Einstellungen zu Konto und synchronisieren</accountSettingsLink>.
+dc-synced-data-content = Löschen Sie synchronisierte Daten, die auf { -brand-mozilla }s Servern gespeichert sind. Dadurch werden nicht automatisch Daten auf Ihren Geräten gelöscht und die Synchronisation deaktiviert. Um zu verwalten, was auf diesem Gerät synchronisiert wird, <accountSettingsLink>Gehen Sie in den { -brand-firefox }-Einstellungen zu Konto- und Synchronisierung</accountSettingsLink>.
 dc-synced-data-delete-button = Synchronisierte Daten löschen
 drop-down-menu-title-2 = { -product-mozilla-account }-Menü
 # This is displayed in the Settings menu after user's click on their profile icon.
@@ -647,13 +647,13 @@ delete-sync-data-confirm-pwd-submit-button = Weiter
 
 delete-sync-data-step-2 = Schritt 2 von 2
 delete-sync-data-heading = Synchronisierte Daten löschen?
-delete-sync-data-content = Dadurch werden Ihre synchronisierten Daten von den Servern von { -brand-mozilla } gelöscht, nicht von Ihren Geräten. Wenn die Synchronisation aktiviert ist, werden Ihre Daten zurück mit den Servern von { -brand-mozilla } synchronisiert. Die Synchronisierung wird überall dort fortgesetzt, wo Sie angemeldet sind.
+delete-sync-data-content = Dadurch werden Ihre synchronisierten Daten von den Servern von { -brand-mozilla } gelöscht, nicht jedoch von Ihren Geräten. Ist die Synchronisierung aktiviert, werden Ihre Daten erneut mit den Servern von { -brand-mozilla } synchronisiert. Auf allen Geräten, auf denen Sie angemeldet sind, wird die Synchronisierung fortgesetzt.
 # $deviceName (String) - the name of the device the user is currently using
 delete-sync-data-this-device = { $deviceName } (dieses Gerät)
 # Shown in place of a device name when the device didn't report one
 delete-sync-data-unknown-device = Unbekanntes Gerät
 # Heading above the list of devices the user can choose to sign out of
-delete-sync-data-sign-out-heading = Melden Sie sich ab, um die Datensynchronisierung zu beenden
+delete-sync-data-sign-out-heading = Abmelden, um die Synchronisierung zu beenden
 # Shown beside a device the user checked to sign out of
 delete-sync-data-sign-out-badge = Abmelden
 delete-sync-data-cancel = Abbrechen
