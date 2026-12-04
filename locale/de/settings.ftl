@@ -621,6 +621,10 @@ dc-learn-more = Weitere Informationen
 
 ## Synced data row
 
+dc-subheader-synced-data = Synchronisierte Daten
+# <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
+dc-synced-data-content = Löschen Sie synchronisierte Daten, die auf den Servern von { -brand-mozilla } gespeichert sind. Dadurch werden nicht automatisch Daten auf Ihren Geräten gelöscht und die Synchronisation deaktiviert. Um zu verwalten, was auf diesem Gerät synchronisiert wird, <accountSettingsLink>gehen Sie in den { -brand-firefox }-Einstellungen zu Konto und synchronisieren</accountSettingsLink>.
+dc-synced-data-delete-button = Synchronisierte Daten löschen
 drop-down-menu-title-2 = { -product-mozilla-account }-Menü
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
@@ -631,6 +635,30 @@ drop-down-menu-sign-out-error-2 = Beim Abmelden ist ein Fehler aufgetreten.
 ## Flow Container
 
 flow-container-back = Zurück
+
+## Delete synced data flow, step 1: confirm password
+
+delete-sync-data-step-1 = Schritt 1 von 2
+delete-sync-data-confirm-pwd-heading = Geben Sie Ihr Passwort aus Sicherheitsgründen erneut ein
+delete-sync-data-confirm-pwd-input-label = Geben Sie Ihr Passwort ein
+delete-sync-data-confirm-pwd-submit-button = Weiter
+
+## Delete synced data flow, step 2: confirm deletion and choose devices to sign out of
+
+delete-sync-data-step-2 = Schritt 2 von 2
+delete-sync-data-heading = Synchronisierte Daten löschen?
+delete-sync-data-content = Dadurch werden Ihre synchronisierten Daten von den Servern von { -brand-mozilla } gelöscht, nicht von Ihren Geräten. Wenn die Synchronisation aktiviert ist, werden Ihre Daten zurück mit den Servern von { -brand-mozilla } synchronisiert. Die Synchronisierung wird überall dort fortgesetzt, wo Sie angemeldet sind.
+# $deviceName (String) - the name of the device the user is currently using
+delete-sync-data-this-device = { $deviceName } (dieses Gerät)
+# Shown in place of a device name when the device didn't report one
+delete-sync-data-unknown-device = Unbekanntes Gerät
+# Heading above the list of devices the user can choose to sign out of
+delete-sync-data-sign-out-heading = Melden Sie sich ab, um die Datensynchronisierung zu beenden
+# Shown beside a device the user checked to sign out of
+delete-sync-data-sign-out-badge = Abmelden
+delete-sync-data-cancel = Abbrechen
+delete-sync-data-delete = Löschen
+delete-sync-data-delete-and-sign-out = Löschen und abmelden
 
 ## FlowRecoveryKeyConfirmPwd - Second view in the PageRecoveryKeyCreate flow
 ## Users see this view when they are generating a new account recovery key
@@ -994,6 +1022,18 @@ delete-account-password-input =
 delete-account-cancel-button = Abbrechen
 delete-account-delete-button-2 = Löschen
 
+## Delete synced data flow
+## Reached from the "Synced data" row in Settings > Data Collection and Use.
+
+delete-sync-data-page-title = Synchronisierte Daten löschen
+delete-sync-data-back-button-title = Zurück zu den Einstellungen
+# Shown in Settings after the user deletes their synced data and signs out of every device
+delete-sync-data-success = Ihre synchronisierten Daten wurden von den Servern von { -brand-mozilla } gelöscht.
+# Shown in Settings after the user deletes their synced data but stays signed in on at least one device
+delete-sync-data-success-still-signed-in = Ihre synchronisierten Daten wurden von den Servern von { -brand-mozilla } gelöscht. Die Daten werden überall dort synchronisiert, wo Sie noch angemeldet sind.
+delete-sync-data-error = Ihre synchronisierten Daten von den Servern von { -brand-mozilla } konnten nicht gelöscht werden. Versuchen Sie es später erneut.
+delete-sync-data-sign-out-error = Ihre synchronisierten Daten wurden von den Servern von { -brand-mozilla } gelöscht. Wir konnten uns von einigen Geräten nicht abmelden. Versuchen Sie es später erneut.
+
 ## Display name page
 
 display-name-page-title =
@@ -1267,6 +1307,12 @@ passkey-sub-row-created-date = Erstellt: { $createdDate }
 #   $lastUsedDate (String) - a localized date string
 passkey-sub-row-last-used-date = Zuletzt verwendet: { $lastUsedDate }
 passkey-sub-row-delete-title = Zugangsschlüssel löschen
+# Screen reader label for the icon button that deletes a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-delete-label = { $nickname } löschen
+# Button to remove a passkey from the user's account, shown on narrow screens
+passkey-sub-row-remove-button = Entfernen
 passkey-delete-modal-heading = Ihren Zugangsschlüssel löschen?
 passkey-delete-modal-content-v3 = Dieser Zugangsschlüssel wird von Ihrem Konto entfernt. Sie müssen sich mit einem Passwort, einem anderen Zugangsschlüssel oder einem verknüpften Konto anmelden.
 passkey-delete-modal-cancel-button = Abbrechen
@@ -1274,6 +1320,10 @@ passkey-delete-modal-confirm-button = Zugangsschlüssel löschen
 passkey-delete-success = Zugangsschlüssel gelöscht
 passkey-delete-error = Beim Löschen Ihres Zugangsschlüssels ist ein Problem aufgetreten. Versuchen Sie es in ein paar Minuten erneut.
 passkey-sub-row-rename-title = Zugangsschlüssel umbenennen
+# Screen reader label for the icon button that renames a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-rename-label = { $nickname } umbenennen
 passkey-rename-modal-heading = Zugangsschlüssel umbenennen
 passkey-rename-modal-description = Geben Sie einen neuen Namen für diesen Zugangsschlüssel ein.
 passkey-rename-input-label = Name des Zugangsschlüssels
@@ -1310,6 +1360,8 @@ passkey-row-header = Zugangsschlüssel
 passkey-row-enabled = Aktiviert
 passkey-row-not-set = Nicht festgelegt
 passkey-row-action-create = Erstellen
+# Screen reader label for the button that creates a passkey. Must start with the passkey-row-action-create text.
+passkey-row-action-create-label = Zugangsschlüssel erstellen
 passkey-row-description = Machen Sie die Anmeldung einfacher und sicherer, indem Sie Ihr Mobiltelefon oder ein anderes unterstütztes Gerät zur Anmeldung bei Ihrem Konto verwenden.
 # External link to a support article about passkeys.
 passkey-row-info-link-2 = Weitere Informationen
@@ -1634,6 +1686,10 @@ index-email-input =
     .label = E-Mail-Adresse eingeben
 # When users delete their Mozilla account inside account Settings, they are redirected to this page with a success message
 index-account-delete-success = Konto erfolgreich gelöscht
+# When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
+index-delete-sync-data-success = Ihre synchronisierten Daten wurden von den Servern von { -brand-mozilla } gelöscht.
+# Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
+index-delete-sync-data-success-still-signed-in = Ihre synchronisierten Daten wurden von den Servern von { -brand-mozilla } gelöscht. Die Daten werden überall dort synchronisiert, wo Sie noch angemeldet sind.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Ihre Bestätigungs-E-Mail kam gerade zurück. Stimmt Ihre E-Mail-Adresse?
 

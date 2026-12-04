@@ -116,6 +116,21 @@ firefox-promo-banner-switch-heading = Aldatzeko azkarra. Bertan gelditzeko erraz
 firefox-promo-banner-switch-description = { -brand-firefox }(e)ra aldatzean, zure laster-markak, pasahitzak, historia eta gehiago ekar ditzakezu, eta nabigatzen jarraitu erritmoa moteldu gabe.
 firefox-promo-banner-switch-cta = Aldatu { -brand-firefox }(e)ra
 
+## Footer
+
+# Accessible name of the navigation landmark that holds the footer links
+footer-nav-label = Oina
+# Link to the Mozilla accounts help site
+footer-help-link = Laguntza
+# Hidden text on the button that opens the language and theme settings. A screen reader says it before the name of the current language.
+footer-preferences-button = Hizkuntza eta itxura
+# Hidden text on the settings button when it only opens the language setting. A screen reader says it before the name of the current language.
+footer-preferences-button-language = Hizkuntza
+# Hidden text on the settings button when it only opens the theme setting. A screen reader says it before the name of the current theme.
+footer-preferences-button-theme = Itxura
+# Label for the group of theme choices: System, Light, Dark
+footer-theme-legend = Itxura
+
 ## FormPasswordInlineCriteria
 
 form-password-with-inline-criteria-signup-new-password-label =
