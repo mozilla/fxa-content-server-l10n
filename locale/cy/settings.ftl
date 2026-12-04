@@ -630,6 +630,9 @@ dc-opt-out-success-2 = Rydych wedi dewis peidio cael eich cynnwys yn llwyddiannu
 dc-opt-in-success-2 = Diolch! Mae rhannu'r data hwn yn ein helpu i wella { -product-mozilla-accounts }.
 dc-opt-in-out-error-2 = Ymddiheuriadau, bu anhawster wrth newid eich dewisiadau casglu data.
 dc-learn-more = Dysgu rhagor
+
+## Synced data row
+
 drop-down-menu-title-2 = Dewislen cyfrif { -product-mozilla-account }
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)

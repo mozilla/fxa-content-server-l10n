@@ -625,6 +625,9 @@ dc-opt-out-success-2 = Sdílení dat bylo úspěšně zrušeno. { -product-mozil
 dc-opt-in-success-2 = Díky! Sdílení těchto dat nám pomáhá vylepšovat { -product-mozilla-accounts(capitalization: "lower", case: "acc") }.
 dc-opt-in-out-error-2 = Při změně předvolby shromažďování dat došlo k problému
 dc-learn-more = Zjistit více
+
+## Synced data row
+
 drop-down-menu-title-2 = Nabídka { -product-mozilla-account(capitalization: "lower", case: "gen") }
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)

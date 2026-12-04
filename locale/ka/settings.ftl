@@ -605,6 +605,9 @@ dc-opt-out-success-2 = უარი მიღებულია. { -product-mozi
 dc-opt-in-success-2 = გმადლობთ! ამ მონაცემების გაზიარება მეტად წაადგება { -product-mozilla-accounts(case: "gen") } გაუმჯობესებას.
 dc-opt-in-out-error-2 = სამწუხაროდ, ხარვეზი წარმოიშვა მონაცემთა აღრიცხვის პარამეტრის ცვლილებისას
 dc-learn-more = ვრცლად
+
+## Synced data row
+
 drop-down-menu-title-2 = { -product-mozilla-account(case: "gen") } მენიუ
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)

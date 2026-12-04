@@ -626,6 +626,9 @@ dc-opt-out-success-2 = Odjava je uspela. { -product-mozilla-accounts } { -brand-
 dc-opt-in-success-2 = Hvala! Z deljenjem teh podatkov nam pomagate izboljševati { -product-mozilla-accounts(sklon: "tozilnik") }.
 dc-opt-in-out-error-2 = Oprostite, pri spreminjanju nastavitve o zbiranju podatkov je prišlo do težave
 dc-learn-more = Več o tem
+
+## Synced data row
+
 drop-down-menu-title-2 = Meni { -product-mozilla-account(sklon: "rodilnik") }
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)

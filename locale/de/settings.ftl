@@ -618,6 +618,9 @@ dc-opt-out-success-2 = Widerspruch erfolgreich. { -product-mozilla-accounts } se
 dc-opt-in-success-2 = Vielen Dank! Die Weitergabe dieser Daten hilft uns, { -product-mozilla-accounts } zu verbessern.
 dc-opt-in-out-error-2 = Entschuldigung, beim Ändern Ihrer Präferenzen zur Datensammlung ist ein Fehler aufgetreten.
 dc-learn-more = Weitere Informationen
+
+## Synced data row
+
 drop-down-menu-title-2 = { -product-mozilla-account }-Menü
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
