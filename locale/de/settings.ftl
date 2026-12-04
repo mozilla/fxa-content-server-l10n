@@ -1030,9 +1030,9 @@ delete-sync-data-back-button-title = Zurück zu den Einstellungen
 # Shown in Settings after the user deletes their synced data and signs out of every device
 delete-sync-data-success = Ihre synchronisierten Daten wurden von den Servern von { -brand-mozilla } gelöscht.
 # Shown in Settings after the user deletes their synced data but stays signed in on at least one device
-delete-sync-data-success-still-signed-in = Ihre synchronisierten Daten wurden von den Servern von { -brand-mozilla } gelöscht. Die Daten werden überall dort synchronisiert, wo Sie noch angemeldet sind.
-delete-sync-data-error = Ihre synchronisierten Daten von den Servern von { -brand-mozilla } konnten nicht gelöscht werden. Versuchen Sie es später erneut.
-delete-sync-data-sign-out-error = Ihre synchronisierten Daten wurden von den Servern von { -brand-mozilla } gelöscht. Wir konnten uns von einigen Geräten nicht abmelden. Versuchen Sie es später erneut.
+delete-sync-data-success-still-signed-in = Ihre synchronisierten Daten wurden von den Servern von { -brand-mozilla } gelöscht. Auf Geräten, auf denen Sie noch angemeldet sind, werden die Daten erneut synchronisiert.
+delete-sync-data-error = Ihre synchronisierten Daten konnten nicht von den Servern von { -brand-mozilla } gelöscht werden. Versuchen Sie es später noch einmal.
+delete-sync-data-sign-out-error = Ihre synchronisierten Daten wurden von den Servern von { -brand-mozilla } gelöscht. Auf einigen Geräten war die Abmeldung nicht möglich. Versuchen Sie es später noch einmal.
 
 ## Display name page
 
@@ -1689,7 +1689,7 @@ index-account-delete-success = Konto erfolgreich gelöscht
 # When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
 index-delete-sync-data-success = Ihre synchronisierten Daten wurden von den Servern von { -brand-mozilla } gelöscht.
 # Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
-index-delete-sync-data-success-still-signed-in = Ihre synchronisierten Daten wurden von den Servern von { -brand-mozilla } gelöscht. Die Daten werden überall dort synchronisiert, wo Sie noch angemeldet sind.
+index-delete-sync-data-success-still-signed-in = Ihre synchronisierten Daten wurden von den Servern von { -brand-mozilla } gelöscht. Auf Geräten, auf denen Sie noch angemeldet sind, werden die Daten erneut synchronisiert.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Ihre Bestätigungs-E-Mail kam gerade zurück. Stimmt Ihre E-Mail-Adresse?
 
