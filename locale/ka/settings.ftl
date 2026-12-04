@@ -608,6 +608,8 @@ dc-learn-more = ვრცლად
 
 ## Synced data row
 
+dc-subheader-synced-data = დასინქ. მონაცემები
+dc-synced-data-delete-button = დასინქ. მონაცემების წაშლა
 drop-down-menu-title-2 = { -product-mozilla-account(case: "gen") } მენიუ
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
@@ -618,6 +620,24 @@ drop-down-menu-sign-out-error-2 = სამწუხაროდ, ხარვ�
 ## Flow Container
 
 flow-container-back = უკან
+
+## Delete synced data flow, step 1: confirm password
+
+delete-sync-data-step-1 = ნაბიჯი 1, სულ 2
+delete-sync-data-confirm-pwd-heading = კვლავ მიუთითეთ პარული უსაფრთხოებისთვის
+delete-sync-data-confirm-pwd-input-label = შეიყვანეთ თქვენი პაროლი
+delete-sync-data-confirm-pwd-submit-button = განაგრძეთ
+
+## Delete synced data flow, step 2: confirm deletion and choose devices to sign out of
+
+delete-sync-data-step-2 = ნაბიჯი 2, სულ 2
+delete-sync-data-heading = წაიშალოს დასინქ. მონაცემები?
+# $deviceName (String) - the name of the device the user is currently using
+delete-sync-data-this-device = { $deviceName } (ეს მოწყობილობა)
+# Shown in place of a device name when the device didn't report one
+delete-sync-data-unknown-device = გაურკვეველი მოწყობილობა
+# Heading above the list of devices the user can choose to sign out of
+delete-sync-data-sign-out-heading = გამოდით სინქრონიზაციის შესაწყვეტად
 
 ## FlowRecoveryKeyConfirmPwd - Second view in the PageRecoveryKeyCreate flow
 ## Users see this view when they are generating a new account recovery key
