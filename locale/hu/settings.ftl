@@ -644,16 +644,16 @@ flow-container-back = Vissza
 
 ## Delete synced data flow, step 1: confirm password
 
-delete-sync-data-step-1 = 1. / 2. lépés
+delete-sync-data-step-1 = 1. / 2 lépés
 delete-sync-data-confirm-pwd-heading = Biztonsági okokból adja meg újra a jelszavát
 delete-sync-data-confirm-pwd-input-label = Írja be a jelszavát
 delete-sync-data-confirm-pwd-submit-button = Folytatás
 
 ## Delete synced data flow, step 2: confirm deletion and choose devices to sign out of
 
-delete-sync-data-step-2 = 2. / 2. lépés
+delete-sync-data-step-2 = 2. / 2 lépés
 delete-sync-data-heading = Törli a szinkronizált adatokat?
-delete-sync-data-content = Ez a szinkronizált adatait törli { -brand-mozilla } szervereiről, nem pedig az eszközeiről. Ha a szinkronizálás be vannak kapcsolva, akkor az adatai vissza fognak szinkronizálni { -brand-mozilla } kiszolgálóira. A szinkronizálás folytatódik, bárhol is legyen bejelentkezve.
+delete-sync-data-content = Ez a { -brand-mozilla } kiszolgálóiról törli a szinkronizált adatait, nem az eszközeiről. Ha a szinkronizálás be van kapcsolva, akkor az adatai vissza lesznek szinkronizálva a { -brand-mozilla } kiszolgálóira. A szinkronizálás folytatódik, bárhol is legyen bejelentkezve.
 # $deviceName (String) - the name of the device the user is currently using
 delete-sync-data-this-device = { $deviceName } (ezen az eszközön)
 # Shown in place of a device name when the device didn't report one
@@ -1034,11 +1034,11 @@ delete-account-delete-button-2 = Törlés
 delete-sync-data-page-title = Szinkronizált adatok törlése
 delete-sync-data-back-button-title = Vissza a beállításokhoz
 # Shown in Settings after the user deletes their synced data and signs out of every device
-delete-sync-data-success = A szinkronizált adatai törölve lettek { -brand-mozilla } szervereiről.
+delete-sync-data-success = A szinkronizált adatai törölve lettek a { -brand-mozilla } kiszolgálóiról.
 # Shown in Settings after the user deletes their synced data but stays signed in on at least one device
-delete-sync-data-success-still-signed-in = A szinkronizált adatai törölve lettek { -brand-mozilla } szervereiről. Az adatok vissza lesznek szinkronizálva, ahol még be van jelentkezve.
-delete-sync-data-error = Nem tudtuk törölni a szinkronizált adatait { -brand-mozilla } szervereiről. Próbálja újra később.
-delete-sync-data-sign-out-error = A szinkronizált adatai törölve lettek { -brand-mozilla } szervereiről. Néhány eszközről nem tudtunk kijelentkezni. Próbálja újra később.
+delete-sync-data-success-still-signed-in = A szinkronizált adatai törölve lettek a { -brand-mozilla } kiszolgálóiról. Az adatok vissza lesznek szinkronizálva onnan, ahol még be van jelentkezve.
+delete-sync-data-error = Nem tudtuk törölni a szinkronizált adatait a { -brand-mozilla } kiszolgálóiról. Próbálja újra később.
+delete-sync-data-sign-out-error = A szinkronizált adatai törölve lettek a { -brand-mozilla } kiszolgálóiról. Néhány eszközről nem tudtuk kijelentkeztetni. Próbálja újra később.
 
 ## Display name page
 
@@ -1693,9 +1693,9 @@ index-email-input =
 # When users delete their Mozilla account inside account Settings, they are redirected to this page with a success message
 index-account-delete-success = Fiók sikeresen törölve
 # When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
-index-delete-sync-data-success = A szinkronizált adatai törölve lettek { -brand-mozilla } szervereiről.
+index-delete-sync-data-success = A szinkronizált adatai törölve lettek a { -brand-mozilla } kiszolgálóiról.
 # Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
-index-delete-sync-data-success-still-signed-in = A szinkronizált adatai törölve lettek { -brand-mozilla } szervereiről. Az adatok vissza lesznek szinkronizálva, ahol még be van jelentkezve.
+index-delete-sync-data-success-still-signed-in = A szinkronizált adatai törölve lettek a { -brand-mozilla } kiszolgálóiról. Az adatok vissza lesznek szinkronizálva onnan, ahol még be van jelentkezve.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = A megerősítő e-mail visszapattant. Talán elgépelte az e-mail-címét?
 
