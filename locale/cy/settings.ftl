@@ -635,7 +635,7 @@ dc-learn-more = Dysgu rhagor
 
 dc-subheader-synced-data = Data wedi'i gydweddu
 # <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
-dc-synced-data-content = Dileu data cydweddu sydd wedi'i storio ar weinyddion { -brand-mozilla }. Fydd hyn ddim yn dileu data ar eich dyfeisiau yn awtomatig nac yn diffodd cydweddu. I reoli'r hyn sy'n cydweddu ar y ddyfais hon, <accountSettingsLink> ewch i'ch Cyfrif a chydweddu</accountSettingsLink> yng Ngosodiadau { -brand-firefox }.
+dc-synced-data-content = Dileu data cydweddu sydd wedi'i gadw ar weinyddion { -brand-mozilla }. Fydd hyn ddim yn dileu data ar eich dyfeisiau yn awtomatig nac yn diffodd cydweddu. I reoli'r hyn sy'n cydweddu ar y ddyfais hon, <accountSettingsLink> ewch i'ch Cyfrif a chydweddu</accountSettingsLink> yng Ngosodiadau { -brand-firefox }.
 dc-synced-data-delete-button = Dileu data wedi'i gydweddu
 drop-down-menu-title-2 = Dewislen cyfrif { -product-mozilla-account }
 # This is displayed in the Settings menu after user's click on their profile icon.
