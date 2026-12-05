@@ -1036,6 +1036,11 @@ delete-account-delete-button-2 = Zhašeć
 
 delete-sync-data-page-title = Synchronizowane daty zhašeć
 delete-sync-data-back-button-title = Wróćo k nastajenjam
+# Shown in Settings after the user deletes their synced data and signs out of every device
+delete-sync-data-success = Waše synchronizowane daty su so ze serwerow { -brand-mozilla } zhašeli.
+# Shown in Settings after the user deletes their synced data but stays signed in on at least one device
+delete-sync-data-success-still-signed-in = Waše synchronizowane daty su so ze serwerow { -brand-mozilla } zhašeli. Daty budu so wróćo synchronizować, hdźežkuli sće hišće přizjewjeny.
+delete-sync-data-sign-out-error = Waše synchronizowane daty su so ze serwerow { -brand-mozilla } zhašeli. Njemóžachmy na někotrych gratach wotzjewić. Spytajće pozdźišo hišće raz.
 
 ## Display name page
 
@@ -1693,6 +1698,10 @@ index-email-input =
     .label = Zapodajće swoju e-mejlowu adresu
 # When users delete their Mozilla account inside account Settings, they are redirected to this page with a success message
 index-account-delete-success = Konto je so wuspěšnje zhašało
+# When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
+index-delete-sync-data-success = Waše synchronizowane daty su so ze serwerow { -brand-mozilla } zhašeli.
+# Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
+index-delete-sync-data-success-still-signed-in = Waše synchronizowane daty su so ze serwerow { -brand-mozilla } zhašeli. Daty budu so wróćo synchronizować, hdźežkuli sće hišće přizjewjeny.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Waša wobkrućenska e-mejl je so runje wróćiła. Je e-mejlowa adresa wopak?
 
