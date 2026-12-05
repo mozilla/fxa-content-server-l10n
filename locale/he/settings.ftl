@@ -609,6 +609,7 @@ dc-learn-more = מידע נוסף
 
 ## Synced data row
 
+dc-subheader-synced-data = נתונים מסונכרנים
 drop-down-menu-title-2 = תפריט { -product-mozilla-account(case: "a") }
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
