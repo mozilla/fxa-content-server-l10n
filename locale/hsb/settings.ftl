@@ -653,6 +653,7 @@ delete-sync-data-confirm-pwd-submit-button = Dale
 
 delete-sync-data-step-2 = Krok 2 z 2
 delete-sync-data-heading = Synchronizowane daty zhašeć?
+delete-sync-data-content = To waše synchronizowane daty ze serwerow { -brand-mozilla } zhaša, nic z wašich gratow. Jeli dale synchronizujeće, budu so waše daty wróćo do serwerow { -brand-mozilla } synchronizować. Synchronizacija wšudźe pokročuje, hdźežkuli sće přizjewjeny.
 # $deviceName (String) - the name of the device the user is currently using
 delete-sync-data-this-device = { $deviceName } (tutón grat)
 # Shown in place of a device name when the device didn't report one
@@ -1040,6 +1041,7 @@ delete-sync-data-back-button-title = Wróćo k nastajenjam
 delete-sync-data-success = Waše synchronizowane daty su so ze serwerow { -brand-mozilla } zhašeli.
 # Shown in Settings after the user deletes their synced data but stays signed in on at least one device
 delete-sync-data-success-still-signed-in = Waše synchronizowane daty su so ze serwerow { -brand-mozilla } zhašeli. Daty budu so wróćo synchronizować, hdźežkuli sće hišće přizjewjeny.
+delete-sync-data-error = Njemóžachmy waše synchronizowane daty ze serwerow { -brand-mozilla } zhašeć. Spytajće pozdźišo hišće raz.
 delete-sync-data-sign-out-error = Waše synchronizowane daty su so ze serwerow { -brand-mozilla } zhašeli. Njemóžachmy na někotrych gratach wotzjewić. Spytajće pozdźišo hišće raz.
 
 ## Display name page
