@@ -629,6 +629,8 @@ dc-learn-more = Dalše informacije
 
 ## Synced data row
 
+dc-subheader-synced-data = Synchronizowane daty
+dc-synced-data-delete-button = Synchronizowane daty zhašeć
 drop-down-menu-title-2 = Meni { -product-mozilla-account(capitalization: "lower", case: "gen") }
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
@@ -639,6 +641,29 @@ drop-down-menu-sign-out-error-2 = Bohužel je při wotzjewjenju problem nastał
 ## Flow Container
 
 flow-container-back = Wróćo
+
+## Delete synced data flow, step 1: confirm password
+
+delete-sync-data-step-1 = Krok 1 z 2
+delete-sync-data-confirm-pwd-heading = Zapodajće swoje hesło z přičinow wěstoty znowa
+delete-sync-data-confirm-pwd-input-label = Zapodajće swoje hesło
+delete-sync-data-confirm-pwd-submit-button = Dale
+
+## Delete synced data flow, step 2: confirm deletion and choose devices to sign out of
+
+delete-sync-data-step-2 = Krok 2 z 2
+delete-sync-data-heading = Synchronizowane daty zhašeć?
+# $deviceName (String) - the name of the device the user is currently using
+delete-sync-data-this-device = { $deviceName } (tutón grat)
+# Shown in place of a device name when the device didn't report one
+delete-sync-data-unknown-device = Njeznaty grat
+# Heading above the list of devices the user can choose to sign out of
+delete-sync-data-sign-out-heading = Wotzjewće so, zo byšće synchronizaciju datow skónčił
+# Shown beside a device the user checked to sign out of
+delete-sync-data-sign-out-badge = Wotzjewić
+delete-sync-data-cancel = Přetorhnyć
+delete-sync-data-delete = Zhašeć
+delete-sync-data-delete-and-sign-out = Zhašeć a wotzjewić
 
 ## FlowRecoveryKeyConfirmPwd - Second view in the PageRecoveryKeyCreate flow
 ## Users see this view when they are generating a new account recovery key
@@ -1006,6 +1031,12 @@ delete-account-password-input =
 delete-account-cancel-button = Přetorhnyć
 delete-account-delete-button-2 = Zhašeć
 
+## Delete synced data flow
+## Reached from the "Synced data" row in Settings > Data Collection and Use.
+
+delete-sync-data-page-title = Synchronizowane daty zhašeć
+delete-sync-data-back-button-title = Wróćo k nastajenjam
+
 ## Display name page
 
 display-name-page-title =
@@ -1281,6 +1312,12 @@ passkey-sub-row-created-date = Wutworjeny: { $createdDate }
 #   $lastUsedDate (String) - a localized date string
 passkey-sub-row-last-used-date = Posledni raz wužity: { $lastUsedDate }
 passkey-sub-row-delete-title = Hesłowy kluč zhašeć
+# Screen reader label for the icon button that deletes a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-delete-label = { $nickname } zhašeć
+# Button to remove a passkey from the user's account, shown on narrow screens
+passkey-sub-row-remove-button = Wotstronić
 passkey-delete-modal-heading = Waš hesłowy kluč zhašeć?
 passkey-delete-modal-content-v3 = Tutón hesłowy kluč so z wašeho konta wotstroni. Dyrbiće so z pomocu hesła, druheho hesłoweho kluča abo zwjazaneho konta přizjewić.
 passkey-delete-modal-cancel-button = Přetorhnyć
@@ -1288,6 +1325,10 @@ passkey-delete-modal-confirm-button = Hesłowy kluč zhašeć
 passkey-delete-success = Hesłowy kluč je so zhašał
 passkey-delete-error = Při zhašenju wašeho hesłoweho kluča je problem nastał. Spytajće za mało mjeńšin hišće raz.
 passkey-sub-row-rename-title = Hesłowy kluč přemjenować
+# Screen reader label for the icon button that renames a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-rename-label = { $nickname } přemjenować
 passkey-rename-modal-heading = Hesłowy kluč přemjenować
 passkey-rename-modal-description = Zapodajće nowe mjeno za tutón hesłowy kluč.
 passkey-rename-input-label = Mjeno hesłoweho kluča
@@ -1324,6 +1365,8 @@ passkey-row-header = Hesłowe kluče
 passkey-row-enabled = Zmóžnjeny
 passkey-row-not-set = Njenastajeny
 passkey-row-action-create = Wutworić
+# Screen reader label for the button that creates a passkey. Must start with the passkey-row-action-create text.
+passkey-row-action-create-label = Hesłowy kluč wutworić
 passkey-row-description = Wosnadńće přizjewjenje a wěsćiše wužiwajo waš telefon abo druhi podpěrany grat, zo byšće so do swojeho konta dóstał.
 # External link to a support article about passkeys.
 passkey-row-info-link-2 = Dalše informacije
