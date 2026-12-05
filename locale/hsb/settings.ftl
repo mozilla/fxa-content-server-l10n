@@ -630,6 +630,8 @@ dc-learn-more = Dalše informacije
 ## Synced data row
 
 dc-subheader-synced-data = Synchronizowane daty
+# <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
+dc-synced-data-content = Zhašejće synchronizowane daty, kotrež su na serwerach { -brand-mozilla } składowane. To daty na wašich gratach awtomatisce njezhaša abo synchronizaciju znjemóžni. Zo byšće rjadował, štož so na tutym graće synchronizuje, <accountSettingsLink>dźiće ke Konto a synchronizacija</accountSettingsLink> w nastajenjach { -brand-firefox }.
 dc-synced-data-delete-button = Synchronizowane daty zhašeć
 drop-down-menu-title-2 = Meni { -product-mozilla-account(capitalization: "lower", case: "gen") }
 # This is displayed in the Settings menu after user's click on their profile icon.
