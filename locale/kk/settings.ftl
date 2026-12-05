@@ -626,6 +626,8 @@ dc-learn-more = Көбірек білу
 ## Synced data row
 
 dc-subheader-synced-data = Синхрондалған деректер
+# <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
+dc-synced-data-content = { -brand-mozilla } серверлерінде сақталған синхрондалған деректерді өшіру. Бұл құрылғыларыңыздағы деректерді автоматты түрде өшірмейді немесе синхрондауды сөндірмейді. Бұл құрылғыда синхрондалатын деректерді басқару үшін, { -brand-firefox } баптауларындағы <accountSettingsLink>Тіркелгі және синхрондау</accountSettingsLink> бөліміне өтіңіз.
 dc-synced-data-delete-button = Синхрондалған деректерді өшіру
 drop-down-menu-title-2 = { -product-mozilla-account } мәзірі
 # This is displayed in the Settings menu after user's click on their profile icon.
@@ -1029,6 +1031,12 @@ delete-account-delete-button-2 = Өшіру
 
 delete-sync-data-page-title = Синхрондалған деректерді өшіру
 delete-sync-data-back-button-title = Баптауларға оралу
+# Shown in Settings after the user deletes their synced data and signs out of every device
+delete-sync-data-success = Сіздің синхрондалған деректеріңіз { -brand-mozilla } серверлерінен өшірілді.
+# Shown in Settings after the user deletes their synced data but stays signed in on at least one device
+delete-sync-data-success-still-signed-in = Сіздің синхрондалған деректеріңіз { -brand-mozilla } серверлерінен өшірілді. Деректер сіз әлі кірген кез келген жерде синхрондалады.
+delete-sync-data-error = Сіздің синхрондалған деректеріңізді { -brand-mozilla } серверлерінен өшіре алмадық. Кейінірек қайталап көріңіз.
+delete-sync-data-sign-out-error = Сіздің синхрондалған деректеріңіз { -brand-mozilla } серверлерінен өшірілді. Кейбір құрылғылардан шыға алмадық. Кейінірек қайталап көріңіз.
 
 ## Display name page
 
@@ -1303,6 +1311,12 @@ passkey-sub-row-created-date = Жасалған: { $createdDate }
 #   $lastUsedDate (String) - a localized date string
 passkey-sub-row-last-used-date = Соңғы рет қолданылған: { $lastUsedDate }
 passkey-sub-row-delete-title = Рұқсат кілтін өшіру
+# Screen reader label for the icon button that deletes a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-delete-label = { $nickname } өшіру
+# Button to remove a passkey from the user's account, shown on narrow screens
+passkey-sub-row-remove-button = Өшіру
 passkey-delete-modal-heading = Рұқсат кілтіңізді өшіру керек пе?
 passkey-delete-modal-content-v3 = Бұл рұқсат кілті сіздің тіркелгіңізден өшіріледі. Пароль, басқа рұқсат кілті немесе байланыстырылған тіркелгі арқылы кіруіңіз керек.
 passkey-delete-modal-cancel-button = Бас тарту
@@ -1310,6 +1324,10 @@ passkey-delete-modal-confirm-button = Рұқсат кілтін өшіру
 passkey-delete-success = Рұқсат кілті өшірілді
 passkey-delete-error = Рұқсат кілтіңізді өшіру кезінде қате орын алды. Бірнеше минуттан кейін қайталап көріңіз.
 passkey-sub-row-rename-title = Рұқсат кілтінің атын өзгерту
+# Screen reader label for the icon button that renames a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-rename-label = { $nickname } атын ауыстыру
 passkey-rename-modal-heading = Рұқсат кілтінің атын өзгерту
 passkey-rename-modal-description = Бұл рұқсат кілті үшін жаңа атын енгізіңіз.
 passkey-rename-input-label = Рұқсат кілтінің аты
@@ -1346,6 +1364,8 @@ passkey-row-header = Рұқсат кілттері
 passkey-row-enabled = Іске қосылған
 passkey-row-not-set = Орнатылмаған
 passkey-row-action-create = Жасау
+# Screen reader label for the button that creates a passkey. Must start with the passkey-row-action-create text.
+passkey-row-action-create-label = Рұқсат кілтін жасау
 passkey-row-description = Тіркелгіңізге кіру үшін телефоныңызды немесе басқа қолдау көрсетілетін құрылғыны пайдаланыңыз. Бұл жүйеге кіру процесін әрі жеңілірек, әрі қауіпсізірек етеді.
 # External link to a support article about passkeys.
 passkey-row-info-link-2 = Көбірек білу
@@ -1669,6 +1689,10 @@ index-email-input =
     .label = Эл. поштаны енгізіңіз
 # When users delete their Mozilla account inside account Settings, they are redirected to this page with a success message
 index-account-delete-success = Тіркелгі сәтті өшірілді
+# When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
+index-delete-sync-data-success = Сіздің синхрондалған деректеріңіз { -brand-mozilla } серверлерінен өшірілді.
+# Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
+index-delete-sync-data-success-still-signed-in = Сіздің синхрондалған деректеріңіз { -brand-mozilla } серверлерінен өшірілді. Деректер сіз әлі кірген кез келген жерде синхрондалады.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Сіздің растау хатыңыз қайтарылды. Эл. пошта адресін қате тердіңіз бе?
 
