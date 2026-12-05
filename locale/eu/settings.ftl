@@ -629,6 +629,7 @@ dc-learn-more = Argibide gehiago
 
 ## Synced data row
 
+dc-subheader-synced-data = Sinkronizatutako datuak
 drop-down-menu-title-2 = { -product-mozilla-account } menua
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
