@@ -629,6 +629,7 @@ dc-learn-more = Dalšne informacije
 
 ## Synced data row
 
+dc-subheader-synced-data = Synchronizěrowane daty
 drop-down-menu-title-2 = Meni { -product-mozilla-account(capitalization: "lower", case: "gen") }
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
