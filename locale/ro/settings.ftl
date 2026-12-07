@@ -119,6 +119,21 @@ firefox-promo-banner-switch-heading = Schimbare rapidă. Acomodare ușoară.
 firefox-promo-banner-switch-description = Când treci la { -brand-firefox }, poți să-ți iei marcajele, parolele, istoricul și multe altele, astfel încât să poți începe navigarea fără probleme.
 firefox-promo-banner-switch-cta = Treci pe { -brand-firefox }
 
+## Footer
+
+# Accessible name of the navigation landmark that holds the footer links
+footer-nav-label = Subsol
+# Link to the Mozilla accounts help site
+footer-help-link = Ajutor
+# Hidden text on the button that opens the language and theme settings. A screen reader says it before the name of the current language.
+footer-preferences-button = Limbă și temă
+# Hidden text on the settings button when it only opens the language setting. A screen reader says it before the name of the current language.
+footer-preferences-button-language = Limbă
+# Hidden text on the settings button when it only opens the theme setting. A screen reader says it before the name of the current theme.
+footer-preferences-button-theme = Temă
+# Label for the group of theme choices: System, Light, Dark
+footer-theme-legend = Temă
+
 ## FormPasswordInlineCriteria
 
 form-password-with-inline-criteria-signup-new-password-label =
@@ -331,6 +346,9 @@ signin-link-damaged-header = Link de confirmare corupt
 # The user followed a link to report an invalid signin attempt that was received by email
 # but the link was damaged (for example mistyped or broken by the email client).
 report-signin-link-damaged-header = Link corupt
+# Browser tab title for the page shown when the user followed a link to report an unauthorized sign-in, but the link was damaged.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+report-signin-link-damaged-page-title = Raportează un link deteriorat
 # The user followed a link received by email, but the link was damaged.
 reset-pwd-link-damaged-message = Linkul pe care ai dat clic avea caractere lipsă și este posibil să fi fost corupt de către clientul de e-mail. Copiază adresa cu grijă și încearcă din nou.
 
@@ -354,6 +372,9 @@ locale-toggle-select-label = Selectează limba
 locale-toggle-browser-default = Implicit în browser
 # Users will see this heading when the URL or network request is malformed, e.g. a query parameter is required and is invalid
 error-bad-request = Cerere nereușită
+# Browser tab title for the page shown when the URL or network request is malformed, e.g. a required query parameter is invalid.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+error-bad-request-page-title = Cerere nereușită
 
 ## PairUnsupportedHint - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device when they open the pairing link
@@ -435,6 +456,15 @@ ready-continue = Continuă
 sign-in-complete-header = Autentificare confirmată
 sign-up-complete-header = Cont confirmat
 primary-email-verified-header = Adresă de e-mail primară confirmată
+# Browser tab title for the page confirming the user’s sign-in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+sign-in-complete-page-title = Autentificare confirmată
+# Browser tab title for the page confirming the user’s new account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+sign-up-complete-page-title = Cont confirmat
+# Browser tab title for the page confirming the user’s primary email address.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+primary-email-verified-page-title = Adresă de e-mail primară confirmată
 
 ## Users see this view when they are generating a new account recovery key
 ## This screen displays the generated key and allows users to download or copy the key
@@ -596,6 +626,7 @@ dc-learn-more = Află mai multe
 
 ## Synced data row
 
+dc-subheader-synced-data = Date sincronizate
 drop-down-menu-title-2 = Meniu { -product-mozilla-account }
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
