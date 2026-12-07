@@ -1636,6 +1636,8 @@ index-email-input =
     .label = Voer uw e-mailadres in
 # When users delete their Mozilla account inside account Settings, they are redirected to this page with a success message
 index-account-delete-success = Account met succes verwijderd
+# Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
+index-delete-sync-data-success-still-signed-in = Uw gesynchroniseerde gegevens zijn van de servers van { -brand-mozilla } verwijderd. Gegevens worden overal waar u nog bent aangemeld opnieuw gesynchroniseerd.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Uw bevestigings-e-mailbericht is zojuist geretourneerd. Hebt u het e-mailadres verkeerd getypt?
 
