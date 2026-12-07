@@ -623,7 +623,7 @@ dc-learn-more = Conocer más
 
 dc-subheader-synced-data = Datos sincronizados
 # <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
-dc-synced-data-content = Eliminar datos sincronizados almacenados en los servidores de { -brand-mozilla }. Esto no eliminará automáticamente los datos en sus dispositivos ni desactivará la sincronización. Para administrar lo que se sincroniza en este dispositivo, <accountSettingsLink>vaya a Cuenta y sincronización</accountSettingsLink> en la configuración de { -brand-firefox }.
+dc-synced-data-content = Eliminar datos sincronizados almacenados en los servidores de { -brand-mozilla }. Esto no eliminará automáticamente los datos en tus dispositivos ni desactivará la sincronización. Para administrar lo que se sincroniza en este dispositivo, <accountSettingsLink>andá a Cuenta y sincronización</accountSettingsLink> en la configuración de { -brand-firefox }.
 dc-synced-data-delete-button = Borrar datos sincronizados
 drop-down-menu-title-2 = Menú de { -product-mozilla-account }
 # This is displayed in the Settings menu after user's click on their profile icon.
@@ -2697,7 +2697,7 @@ signin-reported-header = Gracias por la vigilancia
 signin-reported-message = Nuestro equipo fue notificado. Informes como este nos ayudan a defendernos de los intrusos.
 # Browser tab title for the page confirming the user reported a sign-in attempt that was not them.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-signin-reported-page-title = Inicio informado
+signin-reported-page-title = Inicio de sesión informado
 
 ## SigninTokenCode page
 ## Users see this page during the signin process. In this instance, the confirmation code is
