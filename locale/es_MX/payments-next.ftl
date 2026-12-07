@@ -8,6 +8,10 @@ next-payment-method-header = Elige tu método de pago
 # This message is used to indicate the second step in a multi step process.
 payment-method-header-second-step-next = 2. { next-payment-method-header }
 
+## Page - Upgrade page
+
+upgrade-page-acknowledgment-from-trial = Al cambiar de plan, se terminará de inmediato tu prueba gratuita activa y se aplicará el cobro el nuevo plan hoy.
+
 ## Authentication Error page
 
 checkout-error-boundary-retry-button = Intentar de nuevo
@@ -74,24 +78,21 @@ next-coupon-submit = Aplicar
 
 ##
 
-
-# Component - Header
-
 payments-header-help =
-    .title = Ayuda
-    .aria-label = Ayuda
     .alt = Ayuda
+    .aria-label = Ayuda
+    .title = Ayuda
 payments-header-bento =
-    .title = Productos de { -brand-mozilla }
-    .aria-label = Productos de { -brand-mozilla }
     .alt = Logo de { -brand-mozilla }
+    .aria-label = Productos de { -brand-mozilla }
+    .title = Productos de { -brand-mozilla }
 payments-header-bento-tagline = Más productos de { -brand-mozilla } que protegen tu privacidad
 
 ##
 
 payments-client-loading-spinner =
-    .aria-label = Cargando…
     .alt = Cargando…
+    .aria-label = Cargando…
 
 ## Component - PurchaseDetails
 

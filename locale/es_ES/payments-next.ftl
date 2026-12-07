@@ -20,6 +20,9 @@ next-payment-method-first-approve = Primero tendrás que aprobar tu suscripción
 
 ## Error page
 
+error-page-account-not-found-heading = Cuenta no encontrada.
+error-page-account-not-found-message = La cuenta vinculada a tu sesión no existe. Usa otra cuenta o crea una nueva para suscribirte.
+error-page-account-not-found-continue-button = Continuar
 # $productName (String) - The name of the product to create subscription, e.g. Mozilla VPN
 location-header = Selecciona tu país e introduce tu código postal <p>para continuar con el pago de { $productName }</p>
 location-banner-info = No hemos podido detectar tu ubicación automáticamente
@@ -220,17 +223,14 @@ next-coupon-submit = Aplicar
 
 ##
 
-
-# Component - Header
-
 payments-header-help =
-    .title = Ayuda
-    .aria-label = Ayuda
     .alt = Ayuda
+    .aria-label = Ayuda
+    .title = Ayuda
 payments-header-bento =
-    .title = Productos de { -brand-mozilla }
-    .aria-label = Productos de { -brand-mozilla }
     .alt = Logotipo de { -brand-mozilla }
+    .aria-label = Productos de { -brand-mozilla }
+    .title = Productos de { -brand-mozilla }
 payments-header-bento-close =
     .alt = Cerrar
 payments-header-bento-tagline = Más productos de { -brand-mozilla } que protegen tu privacidad
@@ -257,8 +257,8 @@ interstitial-offer-button-keep-current-interval-monthly = Mantener la suscripci�
 ##
 
 payments-client-loading-spinner =
-    .aria-label = Cargando…
     .alt = Cargando…
+    .aria-label = Cargando…
 
 ## Payment method management page - Stripe
 
