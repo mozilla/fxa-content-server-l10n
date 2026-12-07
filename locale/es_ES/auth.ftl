@@ -381,6 +381,9 @@ subscriptionPaymentProviderCancelled-content-detect = Hemos tenido un problema c
 subscriptionPaymentProviderCancelled-content-reason-1 = Es posible que tu método de pago haya caducado o que tu método de pago actual no esté actualizado.
 # Variables:
 #  $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
+subscriptionReactivation-subject-2 = Se ha reactivado tu suscripción a { $productName }
+# Variables:
+#  $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
 subscriptionReactivation-title = ¡Gracias por reactivar tu suscripción a { $productName }!
 # Variables:
 #  $invoiceTotal (String) - The amount of the subscription invoice, including currency, e.g. $10.00
