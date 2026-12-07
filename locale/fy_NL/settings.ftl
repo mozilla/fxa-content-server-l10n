@@ -1037,6 +1037,8 @@ delete-sync-data-back-button-title = Tebek nei ynstellingen
 delete-sync-data-success = Jo syngronisearre gegevens binne fan de servers fan { -brand-mozilla } fuortsmiten.
 # Shown in Settings after the user deletes their synced data but stays signed in on at least one device
 delete-sync-data-success-still-signed-in = Jo syngronisearre gegevens binne fan de servers fan { -brand-mozilla } fuortsmiten. Gegevens wurde oeral wêr’t jo noch oanmeld binne opnij syngronisearre.
+delete-sync-data-error = Wy koene jo syngronisearre gegevens net fan de servers fan { -brand-mozilla } fuortsmite. Probearje it letter opnij.
+delete-sync-data-sign-out-error = Jo syngronisearre gegevens binne fan de servers fan { -brand-mozilla } fuortmiten. Wy koene op guon apparaten net ôfmelde. Probearje it letter opnij.
 
 ## Display name page
 
@@ -1311,6 +1313,12 @@ passkey-sub-row-created-date = Oanmakke: { $createdDate }
 #   $lastUsedDate (String) - a localized date string
 passkey-sub-row-last-used-date = Lêst brûkt: { $lastUsedDate }
 passkey-sub-row-delete-title = Wachtwurdkaai fuortsmite
+# Screen reader label for the icon button that deletes a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-delete-label = { $nickname } fuortsmite
+# Button to remove a passkey from the user's account, shown on narrow screens
+passkey-sub-row-remove-button = Fuortsmite
 passkey-delete-modal-heading = Jo wachtwurdkaai fuortsmite?
 passkey-delete-modal-content-v3 = Dizze wachtwurdkaai sil fan jo account fuortsmiten wurde. Jo moatte jo oanmelde mei in wachtwurd, in oare wachtwurdkaai of keppele account.
 passkey-delete-modal-cancel-button = Annulearje
@@ -1318,6 +1326,10 @@ passkey-delete-modal-confirm-button = Wachtwurdkaai fuortsmite
 passkey-delete-success = Wachtwurdkaai fuortsmiten
 passkey-delete-error = Der is in probleem bard by it fuortsmiten fan jo wachtwurdkaai. Probearje it oer in pear minuten opnij.
 passkey-sub-row-rename-title = Wachtwurdkaai omneame
+# Screen reader label for the icon button that renames a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-rename-label = { $nickname } omneame
 passkey-rename-modal-heading = Wachtwurdkaai omneame
 passkey-rename-modal-description = Fier in nije namme foar dizze wachtwurdkaai yn.
 passkey-rename-input-label = Wachtwurdkaainamme
@@ -1354,6 +1366,8 @@ passkey-row-header = Wachtwurdkaaien
 passkey-row-enabled = Ynskeakele
 passkey-row-not-set = Net ynsteld
 passkey-row-action-create = Oanmeitsje
+# Screen reader label for the button that creates a passkey. Must start with the passkey-row-action-create text.
+passkey-row-action-create-label = Wachtwurdkaai oanmeitsje
 passkey-row-description = Meitsje oanmelden makliker en feiliger troch jo telefoan of oar stipe apparaat te brûken om tagong te krijen ta jo account.
 # External link to a support article about passkeys.
 passkey-row-info-link-2 = Mear ynfo
@@ -1678,6 +1692,10 @@ index-email-input =
     .label = Fier jo e-mailadres yn
 # When users delete their Mozilla account inside account Settings, they are redirected to this page with a success message
 index-account-delete-success = Account mei sukses fuortsmiten
+# When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
+index-delete-sync-data-success = Jo syngronisearre gegevens binne fan de servers fan { -brand-mozilla } fuortsmiten.
+# Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
+index-delete-sync-data-success-still-signed-in = Jo syngronisearre gegevens binne fan de servers fan { -brand-mozilla } fuortsmiten. Gegevens wurde oeral wêr’t jo noch oanmeld binne opnij syngronisearre.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Jo befêstigings-e-mailberjocht is sakrekt weromkaam. Hawwe jo it e-mailadres ferkeard ynfierd?
 
