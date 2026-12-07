@@ -627,6 +627,10 @@ dc-learn-more = Mear ynfo
 
 ## Synced data row
 
+dc-subheader-synced-data = Syngronisearre gegevens
+# <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
+dc-synced-data-content = Op de servers fan { -brand-mozilla } bewarre syngronisearre gegevens fuortsmite. Hjirtroch wurden net automatysk gegevens op jo apparaten fuortsmiten of syngronisaasje útskeakele. <accountSettingsLink>Gean nei Account en syngronisaasje</accountSettingsLink> yn de { -brand-firefox }-ynstellingen om te behearen wat op dit apparaat syngronisearre wurdt.
+dc-synced-data-delete-button = Syngronisearre gegevens fuortsmite
 drop-down-menu-title-2 = { -product-mozilla-account }-menu
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
@@ -637,6 +641,30 @@ drop-down-menu-sign-out-error-2 = Sorry, der is in probleem bard by it ôfmelden
 ## Flow Container
 
 flow-container-back = Tebek
+
+## Delete synced data flow, step 1: confirm password
+
+delete-sync-data-step-1 = Stap 1 fan 2
+delete-sync-data-confirm-pwd-heading = Fier jo wachtwurd opnij yn foar de feilichheid
+delete-sync-data-confirm-pwd-input-label = Fier jo wachtwurd yn
+delete-sync-data-confirm-pwd-submit-button = Trochgean
+
+## Delete synced data flow, step 2: confirm deletion and choose devices to sign out of
+
+delete-sync-data-step-2 = Stap 2 fan 2
+delete-sync-data-heading = Syngronisearre gegevens fuortsmite?
+delete-sync-data-content = Dit smyt jo syngronisearre gegevens fan de servers fan { -brand-mozilla } fuort, net fan jo apparaten. As syngronisaasje ynskeakele is, sille jo gegevens werom syngronisearje nei de servers fan { -brand-mozilla }. Syngronisaasje sil trochgean, wêr’t jo ek oanmeld binne.
+# $deviceName (String) - the name of the device the user is currently using
+delete-sync-data-this-device = { $deviceName } (dit apparaat)
+# Shown in place of a device name when the device didn't report one
+delete-sync-data-unknown-device = Unbekend apparaat
+# Heading above the list of devices the user can choose to sign out of
+delete-sync-data-sign-out-heading = Meld jo ôf om it syngronisearjen fan gegevens te stopjen
+# Shown beside a device the user checked to sign out of
+delete-sync-data-sign-out-badge = Ofmelde
+delete-sync-data-cancel = Annulearje
+delete-sync-data-delete = Fuortsmite
+delete-sync-data-delete-and-sign-out = Fuortsmite en ôfmelde
 
 ## FlowRecoveryKeyConfirmPwd - Second view in the PageRecoveryKeyCreate flow
 ## Users see this view when they are generating a new account recovery key
@@ -999,6 +1027,16 @@ delete-account-password-input =
     .label = Fier wachtwurd yn
 delete-account-cancel-button = Annulearje
 delete-account-delete-button-2 = Fuortsmite
+
+## Delete synced data flow
+## Reached from the "Synced data" row in Settings > Data Collection and Use.
+
+delete-sync-data-page-title = Syngronisearre gegevens fuortsmite
+delete-sync-data-back-button-title = Tebek nei ynstellingen
+# Shown in Settings after the user deletes their synced data and signs out of every device
+delete-sync-data-success = Jo syngronisearre gegevens binne fan de servers fan { -brand-mozilla } fuortsmiten.
+# Shown in Settings after the user deletes their synced data but stays signed in on at least one device
+delete-sync-data-success-still-signed-in = Jo syngronisearre gegevens binne fan de servers fan { -brand-mozilla } fuortsmiten. Gegevens wurde oeral wêr’t jo noch oanmeld binne opnij syngronisearre.
 
 ## Display name page
 
