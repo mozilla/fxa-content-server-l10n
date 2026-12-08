@@ -640,6 +640,17 @@ flow-container-back = Tapykue
 
 delete-sync-data-step-1 = Ku’e 1 2-gui
 delete-sync-data-confirm-pwd-heading = Ehaijey ne ñe’ẽñemi tekorosãrãve
+delete-sync-data-confirm-pwd-input-label = Ehai ne ñe’ẽñemi
+delete-sync-data-confirm-pwd-submit-button = Eku’ejey
+
+## Delete synced data flow, step 2: confirm deletion and choose devices to sign out of
+
+delete-sync-data-step-2 = Ku’e 2 2-gui
+delete-sync-data-heading = ¿Embogue mba’ekuaarã mbojuehepyre?
+# $deviceName (String) - the name of the device the user is currently using
+delete-sync-data-this-device = { $deviceName } (ko mba’e’oka)
+# Shown in place of a device name when the device didn't report one
+delete-sync-data-unknown-device = Mba’e’oka jekuaa’ỹva
 
 ## FlowRecoveryKeyConfirmPwd - Second view in the PageRecoveryKeyCreate flow
 ## Users see this view when they are generating a new account recovery key
