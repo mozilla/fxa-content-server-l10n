@@ -456,6 +456,12 @@ primary-email-verified-header = Ñanduti veve tuichavéva moneĩmbyre
 # Browser tab title for the page confirming the user’s sign-in.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 sign-in-complete-page-title = Ñemboheraguapy moneĩmbyre
+# Browser tab title for the page confirming the user’s new account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+sign-up-complete-page-title = Mba’ete moneĩmbyre
+# Browser tab title for the page confirming the user’s primary email address.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+primary-email-verified-page-title = Ñanduti veve moneĩmbyre
 
 ## Users see this view when they are generating a new account recovery key
 ## This screen displays the generated key and allows users to download or copy the key
@@ -617,6 +623,8 @@ dc-learn-more = Kuaave
 
 ## Synced data row
 
+dc-subheader-synced-data = Mba’ekuaarã mbojuehepyre
+dc-synced-data-delete-button = Embogue mba’ekuaarã mbojuehepyre
 drop-down-menu-title-2 = { -product-mozilla-account } poravorã
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
@@ -627,6 +635,11 @@ drop-down-menu-sign-out-error-2 = Ore ñyrõ, iñapañuái embotykuévo ne rembi
 ## Flow Container
 
 flow-container-back = Tapykue
+
+## Delete synced data flow, step 1: confirm password
+
+delete-sync-data-step-1 = Ku’e 1 2-gui
+delete-sync-data-confirm-pwd-heading = Ehaijey ne ñe’ẽñemi tekorosãrãve
 
 ## FlowRecoveryKeyConfirmPwd - Second view in the PageRecoveryKeyCreate flow
 ## Users see this view when they are generating a new account recovery key
