@@ -1843,6 +1843,9 @@ auth-totp-code-required-error = Ayvu ñemoneĩgua jerurepyre
 # The "other device" is non-specific and could be a desktop computer, laptop, tablet, mobile phone, etc.
 # Strings within the <span> elements appear as a subheading.
 pair-wait-for-supp-heading-text = Oñemoneĩva’erã <span>pe ambue mba’e’oka guive</span>
+# Browser tab title for the page that asks the user to approve device pairing on their other device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-wait-for-supp-page-title = Emoneĩ ambue mba’e’okápe
 
 ## PairFailure - a view which displays on failure of the device pairing process
 
@@ -2254,12 +2257,18 @@ password-reset-forgot-heading = ¿Nderesaráipa ñe’ẽñemi?
 password-reset-email-input =
     .label = Ehai ne ñandutiveve
 password-reset-submit-button-2 = Ku’ejey
+# Browser tab title for the page where the user starts a password reset by entering their email.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+password-reset-flow-page-title = Embojevyjey ne ñe’ẽñemi
 
 ## ResetPasswordConfirmed
 
 reset-password-complete-header = Oikojeýma ne ñe’ẽñemi
 # $serviceName is a product name such as Monitor, Relay
 reset-password-confirmed-cta = Eku’ejey { $serviceName } ndive
+# Browser tab title for the page confirming that the user’s password was reset.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+reset-password-confirmed-page-title = Oñepyrũma ñe’ẽñemi ñemyatyrõ
 
 ## Reset password recovery method page
 ## This page is shown to users when they are having trouble resetting their
@@ -2279,6 +2288,9 @@ password-reset-recovery-method-code-info =
 # Shown when a backend service fails and a code cannot be sent to the user's recovery phone.
 password-reset-recovery-method-send-code-error-heading = Oiko apañuái emondóvo pe ayvu ne pumbyry jeguerujeyrãme
 password-reset-recovery-method-send-code-error-description = Eha’ã jey ag̃amieve térã eiporu nde ñemoneĩrã jeykekoha ayvu.
+# Browser tab title for the page where the user chooses a recovery method to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+password-reset-recovery-method-page-title = Erujey ñe’ẽñemi mba’eñemi guerujeyrã ndive
 
 ## ResetPasswordRecoveryPhone page
 
@@ -2300,6 +2312,9 @@ reset-password-recovery-phone-code-verification-error-heading = Oiko peteĩ apa�
 reset-password-recovery-phone-general-error-description = Eha’ã jey ag̃amieve.
 reset-password-recovery-phone-invalid-code-error-description = Pe ayvu naiporãi térã ndoikovéima.
 reset-password-recovery-phone-invalid-code-error-link = ¿Eiporu ayvu ñemoneĩrã jeykekoha hendaguépe?
+# Browser tab title for the page where the user enters a code sent to their recovery phone to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+reset-password-recovery-phone-page-title = Erujey ñe’ẽñemi pumbyry guerujeyrã ndive
 reset-password-with-recovery-key-verified-page-title = Ñe’ẽñemi jeguerujeypyre
 reset-password-complete-new-password-saved = ¡Ñe’ẽñemi pyahu ñongatupyre!
 reset-password-complete-recovery-key-created = Mba’ete mba’eñemi guerujeyrã moheñoimbyre. Emboguejy ha eñongatu.
@@ -2307,6 +2322,9 @@ reset-password-complete-recovery-key-download-info =
     Ko mba’eñemi tuichamba’e ojeguerujey
     hag̃ua mba’ekuaarãita nde resaráirõ ñe’ẽñemígui. <b>Emboguejy ha eñongatu tekorosãme
     ko’ag̃a, ndaikatumo’ãigui ejevy ko kuatiaroguépe uperire.</b>
+# Browser tab title for the page where the user adds a hint for their new account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+reset-password-with-recovery-key-verified-hint-page-title = Embojuaju tape mba’eñemi guerujeyrã
 
 ## ServerError page
 ## Shown when the server fails to handle a request
@@ -2703,3 +2721,6 @@ signup-confirmed-sync-page-title = Ñembojuehe hendyhína
 
 update-firefox-heading = Tekotevẽ { -brand-firefox } mbohekopyahu
 update-firefox-download-button = Emboguejy mbohekopyahu ramovegua
+# Browser tab title for the page shown when the browser is too old to use a Mozilla account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+update-firefox-page-title = Tekotevẽ { -brand-firefox } hekopyahu
