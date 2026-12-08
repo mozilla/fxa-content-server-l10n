@@ -2313,6 +2313,9 @@ reset-password-complete-recovery-key-download-info =
 
 server-error-heading = 500 Javy
 server-error-home-button = Ñepyrũ
+# Browser tab title for the page shown when the server fails to handle a request.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+server-error-page-title = Mohendahavusu jejavy
 
 ## CompleteSignin component
 
