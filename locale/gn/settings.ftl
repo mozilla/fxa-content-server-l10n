@@ -651,6 +651,13 @@ delete-sync-data-heading = ¿Embogue mba’ekuaarã mbojuehepyre?
 delete-sync-data-this-device = { $deviceName } (ko mba’e’oka)
 # Shown in place of a device name when the device didn't report one
 delete-sync-data-unknown-device = Mba’e’oka jekuaa’ỹva
+# Heading above the list of devices the user can choose to sign out of
+delete-sync-data-sign-out-heading = Emboty ne rembiapo eheja hag̃ua mba’ekuaarã mbojuehe
+# Shown beside a device the user checked to sign out of
+delete-sync-data-sign-out-badge = Emboty tembiapo
+delete-sync-data-cancel = Eheja
+delete-sync-data-delete = Mboguete
+delete-sync-data-delete-and-sign-out = Emboguete ha emboty jeike
 
 ## FlowRecoveryKeyConfirmPwd - Second view in the PageRecoveryKeyCreate flow
 ## Users see this view when they are generating a new account recovery key
@@ -1007,6 +1014,12 @@ delete-account-password-input =
 delete-account-cancel-button = Heja
 delete-account-delete-button-2 = Mboguete
 
+## Delete synced data flow
+## Reached from the "Synced data" row in Settings > Data Collection and Use.
+
+delete-sync-data-page-title = Embogue mba’ekuaarã mbojuehepyre
+delete-sync-data-back-button-title = Eguevi ñembohekópe
+
 ## Display name page
 
 display-name-page-title =
@@ -1227,6 +1240,9 @@ security-set-password = Emoĩ ñe’ẽñemi embojuehe hag̃ua ha eiporu peteĩv
 security-recent-activity-link = Ejecha mba’ete rembiapo ramoguavéva
 signout-sync-header = Jeikerã opámava
 signout-sync-session-expired = Oĩ ndoikoporãiva. Emboty tembiapo kundahára poravorãme ha ag̃amieve eha’ã jey.
+# Browser tab title for the page telling the user their session expired and they need to sign out from the browser menu.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signout-sync-page-title = Jeikerã opámava
 
 ## SubRow component
 
@@ -1277,12 +1293,22 @@ passkey-sub-row-created-date = Heñói: { $createdDate }
 #   $lastUsedDate (String) - a localized date string
 passkey-sub-row-last-used-date = Jeporu ramovéva: { $lastUsedDate }
 passkey-sub-row-delete-title = Emboguete ñe’ẽñemi
+# Screen reader label for the icon button that deletes a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-delete-label = Mboguete { $nickname }
+# Button to remove a passkey from the user's account, shown on narrow screens
+passkey-sub-row-remove-button = Mboguete
 passkey-delete-modal-heading = ¿Emboguete pe ñe’ẽñemi?
 passkey-delete-modal-cancel-button = Eheja
 passkey-delete-modal-confirm-button = Emboguete ñe’ẽñemi
 passkey-delete-success = Ñe’ẽñemi mboguetepyre
 passkey-delete-error = Iñapysẽ apañuái emboguévo ne ñe’ẽ ñemi jeikeha. Eha’ã jey ag̃amieve.
 passkey-sub-row-rename-title = Emboherajey ñe’ẽ ñemi jeikeha
+# Screen reader label for the icon button that renames a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-rename-label = Mboherajey { $nickname }
 passkey-rename-modal-heading = Emboherajey ñe’ẽ ñemi jeikeha
 passkey-rename-modal-description = Ehai téra ko ñe’ẽ ñemi jeikerãme g̃uarã.
 passkey-rename-input-label = Ñe’ẽ ñemi jeikeha réra
@@ -1319,6 +1345,8 @@ passkey-row-header = Ñe’ẽñemi
 passkey-row-enabled = Myandypyre
 passkey-row-not-set = Heko’ỹva
 passkey-row-action-create = Moheñói
+# Screen reader label for the button that creates a passkey. Must start with the passkey-row-action-create text.
+passkey-row-action-create-label = Emoheñói ñe’ẽ ñimi
 passkey-row-description = Ejapo nde jeike ndahasýi ha tahekorosã eiporúvo pumbyry térã ambue mba’e’oka ojokupytýva eike hag̃ua ne mba’etépe.
 # External link to a support article about passkeys.
 passkey-row-info-link-2 = Eikuaave
@@ -1606,6 +1634,9 @@ connect-another-device-not-now-link = Ani ko’ág̃a
 connect-another-device-android-complete-setup-message = Emoñepyrũ tembiapo { -brand-firefox }-pe Android peg̃uarã embohekopa hag̃ua
 # This is a message for Firefox iOS users, prompting them to complete the process of connecting another device by signing into Firefox for iOS
 connect-another-device-ios-complete-setup-message = Emoñepyrũ tembiapo { -brand-firefox }-pe iOS peg̃uarã embohekopa hag̃ua
+# Browser tab title for the page that invites the user to connect another device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+connect-another-device-page-title = Embojuaju ambue mba’e’oka
 
 ## Cookies disabled page
 ## Users will see this page if they have local storage or cookies disabled.
@@ -1616,6 +1647,9 @@ cookies-disabled-enable-prompt-2 = Emyandy umi kookie ha ñembyatyha pypegua ne 
 cookies-disabled-button-try-again = Eha’ã jey
 # An external link going to: https://support.mozilla.org/kb/cookies-information-websites-store-on-your-computer
 cookies-disabled-learn-more = Kuaave
+# Browser tab title for the page shown when cookies or local storage are disabled in the browser.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+cookies-disabled-page-title = Orekova’erã kookie ha ñembyatyha
 
 ## Index / home page
 
