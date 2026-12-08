@@ -345,7 +345,7 @@ signin-link-damaged-header = Bestätigungslink beschädigt
 report-signin-link-damaged-header = Link beschädigt
 # Browser tab title for the page shown when the user followed a link to report an unauthorized sign-in, but the link was damaged.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-report-signin-link-damaged-page-title = Link als beschädigt melden
+report-signin-link-damaged-page-title = Meldelink beschädigt
 # The user followed a link received by email, but the link was damaged.
 reset-pwd-link-damaged-message = Der Link, den Sie angeklickt haben, war unvollständig und könnte durch Ihr E-Mail-Programm beschädigt worden sein. Achten Sie darauf, dass die Adresse korrekt kopiert wird und versuchen Sie es erneut.
 
@@ -357,7 +357,7 @@ link-expired-new-link-button = Neuen Link erhalten
 ## LinkRememberPassword component
 
 # immediately before remember-password-signin-link
-remember-password-text = Passwort speichern?
+remember-password-text = Kennen Sie Ihr Passwort noch?
 # shown in the password reset flow when the account may have a passkey; immediately before remember-password-signin-link
 remember-password-passkey-text = Haben Sie einen Zugangsschlüssel oder kennen Sie Ihr Passwort?
 # link navigates to the sign in page
@@ -365,7 +365,7 @@ remember-password-signin-link = Anmelden
 
 ## Locale Toggle Component
 
-locale-toggle-select-label = Sprachen auswählen
+locale-toggle-select-label = Sprache auswählen
 locale-toggle-browser-default = Browser-Standard
 # Users will see this heading when the URL or network request is malformed, e.g. a query parameter is required and is invalid
 error-bad-request = Fehlerhafte Anfrage
@@ -439,7 +439,7 @@ promo-banner-dismiss-button =
 
 ## Ready component
 
-ready-complete-set-up-instruction = Vervollständigen Sie die Einrichtung, indem Sie Ihr neuen Passwort auf Ihren anderen { -brand-firefox }-Geräten eingeben.
+ready-complete-set-up-instruction = Vervollständigen Sie die Einrichtung, indem Sie Ihr neues Passwort auf Ihren anderen { -brand-firefox }-Geräten eingeben.
 manage-your-account-button = Benutzerkonto verwalten
 # This is a string that tells the user they can use whatever service prompted them to reset their password or to verify their email
 # Variables:
@@ -612,7 +612,7 @@ cs-scope-firefox-vpn = Integriertes VPN von { -brand-firefox }
 dc-heading = Datenerfassung und -nutzung
 dc-subheader-moz-accounts = { -product-mozilla-accounts }
 dc-subheader-ff-browser = { -brand-firefox }-Browser
-dc-subheader-content-2 = Firefox { -product-mozilla-accounts } erlauben, technische und Interaktionsdaten an { -brand-mozilla } zu senden.
+dc-subheader-content-2 = { -product-mozilla-accounts } erlauben, technische und Interaktionsdaten an { -brand-mozilla } zu senden.
 dc-subheader-ff-content = Um die technischen Einstellungen und Interaktionsdaten Ihres { -brand-firefox }-Browsers zu überprüfen oder zu aktualisieren, öffnen Sie die { -brand-firefox }-Einstellungen und gehen Sie zu Datenschutz und Sicherheit.
 dc-opt-out-success-2 = Widerspruch erfolgreich. { -product-mozilla-accounts } sendet keine technischen oder Interaktionsdaten an { -brand-mozilla }.
 dc-opt-in-success-2 = Vielen Dank! Die Weitergabe dieser Daten hilft uns, { -product-mozilla-accounts } zu verbessern.
