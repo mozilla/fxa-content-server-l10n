@@ -2320,6 +2320,9 @@ confirm-reset-password-otp-submit-button = Eku’ejey
 confirm-reset-password-otp-resend-code-button = Emondojey ayvu
 # Link to cancel the password reset and sign in with a different account
 confirm-reset-password-otp-different-account-link = Eiporu ambuéva mba’ete
+# Browser tab title for the page where the user enters the confirmation code emailed to them to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-reset-password-with-code-page-title = Ehechajey ne ñanduti veve erujey hag̃ua ne ñe’ẽñemi
 
 ## PasswordResetConfirmTotp Page
 
@@ -2330,6 +2333,9 @@ confirm-totp-reset-password-trouble-code = ¿Apañuái emoinge hag̃ua ayvu?
 confirm-totp-reset-password-confirm-button = Moneĩ
 confirm-totp-reset-password-input-label-v2 = Emoinge mba’eñemi 6 taíva
 confirm-totp-reset-password-use-different-account = Eiporu ambuéva mba’ete
+# Browser tab title for the page where the user enters a two-step authentication code to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-totp-reset-password-page-title = Erujey ñe’ẽñemi jeykekoha mokõi jeku’egua ndive
 
 ## ResetPassword start page
 
