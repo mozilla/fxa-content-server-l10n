@@ -2513,6 +2513,9 @@ signin-recovery-code-required-error = Ayvu ñemoneĩrã jeykekoha jerurepyre
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-recovery-code-use-phone-failure = Oiko apañuái emondóvo pe ayvu ne pumbyry jeguerujeyrãme
 signin-recovery-code-use-phone-failure-description = Eha’ã jey ag̃amieve.
+# Browser tab title for the page where the user enters a backup authentication code to sign in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-recovery-code-page-title = Eike ñanduti ykekoha ayvu ndive
 
 ## SigninRecoveryPhone page
 
@@ -2537,11 +2540,17 @@ signin-recovery-phone-invalid-code-error-link = ¿Eiporu ayvu ñemoneĩrã jeyke
 # "Limits" refers to potential restrictions on how often a recovery phone number can be used for signing in within a given time period.
 # If limits are reached, users may have to use an alternate two-step authentication method or wait until the restriction period is over.
 signin-recovery-phone-success-message = Eike porãiterei. Ikatu ojeporu hu’ã meve eipuru jeýramo ne pumbyry guerujeyrã.
+# Browser tab title for the page where the user enters a code sent to their recovery phone to sign in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-recovery-phone-page-title = Eike pumbyry guerujeyrã ndive
 
 ## Signin reported page: this page is shown when a user receives an email notifying them of a new account signin, and the user clicks a button indicating that the signin was not them so that we know it was someone trying to break into their account.
 
 signin-reported-header = Aguyje ne ñangareko rehe
 signin-reported-message = Ore aty oñemomarandu. Marandu’i kóva rehegua ore pytyvõ roñemo’ã hag̃ua iñañávagui.
+# Browser tab title for the page confirming the user reported a sign-in attempt that was not them.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-reported-page-title = Jeike mombe’upyre
 
 ## SigninTokenCode page
 ## Users see this page during the signin process. In this instance, the confirmation code is
@@ -2573,6 +2582,9 @@ signin-token-code-resend-error = Oiko apañuái. Noñemondokuaái mba’eñemi i
 # tab. Firefox will attempt to send the user back to their original tab to use an email mask after
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-token-code-instruction-desktop-relay = { -brand-firefox } orahaukajeýta eimehápe eiporu hag̃ua ñanduti veve rovamo’ãha eñepyrũ rire tembiapo.
+# Browser tab title for the page where the user enters the confirmation code emailed to them to confirm a sign-in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-token-code-page-title = Emoneĩ jeike ñanduti veve ayvu ndive
 
 ## SigninTOTPCode page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
@@ -2597,6 +2609,9 @@ signin-totp-code-required-error = Ayvu ñemoneĩgua jerurepyre
 # tab. Firefox will attempt to send the user back to their original tab to use an email mask after
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-totp-code-desktop-relay = { -brand-firefox } orahaukajeýta eimehápe eiporu hag̃ua ñanduti veve rovamo’ãha eñepyrũ rire tembiapo.
+# Browser tab title for the page where the user enters a two-step authentication code from their authenticator app to sign in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-totp-code-page-title = Eike mokõi jeku’egua ñemoneĩ ndive
 
 ## Signin Unblock Page
 ## Page shown when signin has been blocked by rate limiting (too many requests)
