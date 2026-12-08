@@ -2300,6 +2300,9 @@ confirm-backup-code-reset-password-subheader = Emoinge ayvu ñemoneĩrã jeykeko
 confirm-backup-code-reset-password-instruction = Ehai peteĩva ayvueta ojeporu ha’eñóva eñongatúva embohekóvo ñemoneĩ mokõi jeku’eguáva.
 # Link out to support article: https://support.mozilla.org/kb/what-if-im-locked-out-two-step-authentication
 confirm-backup-code-reset-password-locked-out-link = ¿Rejehejáma okápe?
+# Browser tab title for the page where the user enters a backup authentication code to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-backup-code-reset-password-page-title = Erujey ñe’ẽñemi jeykekoha ayvu ndive
 
 ## Confirm Reset Password With Code
 
