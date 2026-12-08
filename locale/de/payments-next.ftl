@@ -474,8 +474,8 @@ free-trial-success-title =
 free-trial-start-message-daily = Heute ist keine Zahlung erforderlich. Nach Ablauf der kostenlosen Testversion am { $endDate } werden Ihnen { $firstPrice }/Tag berechnet.
 free-trial-start-message-weekly = Heute ist keine Zahlung erforderlich. Ihnen werden { $firstPrice }/Woche nach Ende der kostenlosen Testversion am { $endDate } berechnet.
 free-trial-start-message-monthly = Heute ist keine Zahlung erforderlich. Nach Ende der kostenlosen Testversion am { $endDate } werden Ihnen { $firstPrice }/Monat berechnet.
-free-trial-start-message-halfyearly = Heute ist keine Zahlung erforderlich. Es werden Ihnen { $firstPrice } / 6 Monate nach Ende der kostenlosen Testversion von { $endDate } in Rechnung gestellt.
-free-trial-start-message-yearly = Heute ist keine Zahlung erforderlich. Ihnen werden { $firstPrice }/Jahr nach Ende der kostenlosen Testversion auf { $endDate } in Rechnung gestellt.
+free-trial-start-message-halfyearly = Heute ist keine Zahlung erforderlich. Nach dem Ende der kostenlosen Testversion am { $endDate } werden Ihnen { $amount } pro 6 Monate berechnet.
+free-trial-start-message-yearly = Heute ist keine Zahlung erforderlich. Nach dem Ende der kostenlosen Testversion am { $endDate } werden Ihnen { $amount } pro Jahr berechnet.
 
 ##
 
@@ -486,10 +486,10 @@ free-trial-first-charge-title = Erste Abbuchung: { $endDate }
 ## $endDate (String) - The date of the first charge after the free trial ends
 
 free-trial-first-charge-message-daily = Es werden Ihnen { $firstPrice } am { $endDate } berechnet, dann täglich, bis Sie stornieren.
-free-trial-first-charge-message-weekly = Ihnen werden { $firstPrice } am { $endDate } belastet, und dann wöchentlich, bis Sie stornieren.
+free-trial-first-charge-message-weekly = Ihnen werden { $firstPrice } am { $endDate } berechnet, und dann wöchentlich, bis Sie stornieren.
 free-trial-first-charge-message-monthly = Es werden Ihnen { $firstPrice } am { $endDate } berechnet, dann monatlich, bis Sie stornieren.
 free-trial-first-charge-message-halfyearly = Es werden Ihnen { $firstPrice } am { $endDate } berechnet, dann alle sechs Monate, bis Sie stornieren.
-free-trial-first-charge-message-yearly = Es werden Ihnen { $firstPrice } für { $endDate } berechnet, und dann ein Jahr, bis Sie stornieren.
+free-trial-first-charge-message-yearly = Es werden Ihnen { $firstPrice } am { $endDate } berechnet, dann jährlich, bis Sie stornieren.
 
 ##
 
@@ -526,15 +526,15 @@ signin-form-email-input-invalid = Bitte geben Sie eine gültige E-Mail-Adresse a
 next-new-user-subscribe-product-updates-mdnplus = Ich möchte Neuigkeiten zu Produkten und Updates von { -product-mdn-plus } und { -brand-mozilla } erhalten
 next-new-user-subscribe-product-updates-mozilla = Ich möchte Neuigkeiten zu Produkten von { -brand-mozilla } erhalten
 next-new-user-subscribe-product-updates-snp = Ich möchte Neuigkeiten zu Sicherheit und Datenschutz von { -brand-mozilla } erhalten
-next-new-user-subscribe-product-assurance = Wir verwenden Ihre E-Mail-Adresse nur, um Ihr Konto zu erstellen. Wir verkaufen Sie nie an Dritte.
+next-new-user-subscribe-product-assurance = Wir verwenden Ihre E-Mail-Adresse nur, um Ihr Konto zu erstellen. Wir verkaufen sie nie an Dritte.
 
 ## $productName (String) - The name of the subscribed product.
 
 resubscribe-dialog-title = Möchten Sie weiterhin { $productName } verwenden?
 stay-subscribed-access-will-continue = Ihr Zugriff auf { $productName } bleibt bestehen und Ihr Abrechnungsrhythmus und Ihre Zahlung bleiben gleich.
-subscription-content-button-resubscribe = Dauerauftrag erneuern
-    .aria-label = Dauerauftrag für { $productName } erneuern
-resubscribe-success-dialog-title = Vielen Dank! Alles top! Sie sind fertig!
+subscription-content-button-resubscribe = Abonnement erneuern
+    .aria-label = Abonnement für { $productName } erneuern
+resubscribe-success-dialog-title = Vielen Dank! Alles ist bereit.
 
 ## $nextInvoiceTotal (String) - The total amount of the next invoice, formatted according to the user's locale and currency.
 ## $taxDue (String) - The tax amount of the next invoice, formatted according to the user's locale and currency.
@@ -565,7 +565,7 @@ subscription-content-expires-on-expiry-date = Läuft am { $date } ab
 subscription-content-next-bill = Nächste Rechnung • { $billedOnDate }
 subscription-content-next-bill-with-tax-1 = { $nextInvoiceTotal } + { $taxDue } Steuern
 subscription-content-next-bill-no-tax-1 = { $nextInvoiceTotal }
-subscription-content-button-stay-subscribed = Dauerauftrag beibehalten
+subscription-content-button-stay-subscribed = Abonnement beibehalten
     .aria-label = { $productName } weiterhin abonnieren
 subscription-content-button-cancel-subscription = Dauerauftrag stornieren
     .aria-label = Ihren Dauerauftrag für { $productName } stornieren
