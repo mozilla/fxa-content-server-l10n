@@ -2328,12 +2328,24 @@ complete-signin-error-header = Ñemoneĩha jejavy
 # The user followed a signin confirmation link, but that link is expired and no longer valid
 signin-link-expired-header = Juajuha ñemoneĩha ndoikovéima
 signin-link-expired-message-2 = Pe juajuha eikutuva’ekue ndoikovéima térã ojeporúma.
+# Browser tab title for the page shown when something went wrong while confirming a sign-in from an emailed link.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+complete-signin-error-page-title = Ojavy ñemoneĩ jeike rehegua
+# Browser tab title for the page shown while a sign-in is being confirmed from an emailed link.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+complete-signin-validating-page-title = Tembiapo ñepyrũ ñemoneĩ
 
 ## Signin page
 
+# Browser tab title for the page where the user enters their password to sign in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-password-page-title = Ehai ne ñe’ẽñemi
 # Browser tab title for the sign-in page shown when the user already has a saved session on this device.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 signin-cached-page-title = Eñemboheraguapy
+# Browser tab title for the page where the user picks how to sign in when their account has no password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-alternative-auth-page-title = Eiporavo mba’éichapa eikéta
 # Strings within the <span> elements appear as a subheading.
 signin-password-needed-header-2 = Ehai ñe’ẽñemi <span>ne { -product-mozilla-account }</span> peg̃uarã
 # Submit button label when the sign-in turns Sync on (user was sent here to set up Sync, e.g. from pairing)
@@ -2370,6 +2382,9 @@ report-signin-body = Og̃uahẽ ndéve ñanduti veve peteĩ jeikese ne mba’et�
 report-signin-submit-button = Emomarandu tembiaporã
 report-signin-support-link = ¿Mba’ére oiko ko’ãva?
 report-signin-error = Rombyasy, oiko apañuái emondóvo ne rembiapo.
+# Browser tab title for the page where the user can report a sign-in attempt to their account that they did not make.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+report-signin-page-title = Emomarandu jeike ñemoneĩ’ỹva
 signin-bounced-header = Rombyasy. Rojokóma ne mba’ete.
 # $email (string) - The user's email.
 signin-bounced-message = Ko ñanduti veve ñemoneĩgua romondóva { $email }-pe nog̃uahẽi ha rojokóma mba’ete romo’ã hag̃ua mba’ekuaarã { -brand-firefox } pegua.
@@ -2377,6 +2392,9 @@ signin-bounced-message = Ko ñanduti veve ñemoneĩgua romondóva { $email }-pe 
 signin-bounced-help = Kóva ha’erõ ñanduti veve oikóva, <linkExternal>emombe’u oréve</linkExternal> ha roipytyvõta erekojey hag̃ua ne mba’ete.
 signin-bounced-create-new-account = ¿Ndereguerkovéima ñanduti veve? Emoheñói ipyahúva
 back = Tapykue
+# Browser tab title for the page telling the user their account is locked because a confirmation email sent to them was returned.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-bounced-page-title = Mba’ete jokopyre
 
 ## SigninPasskeyFallback page
 ## Users who authenticate with a passkey to access Sync must also enter their password.
@@ -2397,6 +2415,9 @@ signin-passkey-fallback-unwrap-failed-heading = Pe ñe’ẽ ñemi nombojurujái
 signin-passkey-fallback-unwrap-failed-description = Oĩ osẽ vaíva, upévare eikotevẽta ko’ág̃a ne ñe’ẽñemi.
 # Link in a banner explaining why a passkey couldn’t be used to sign in to sync. Opens a support article about troubleshooting passkeys.
 signin-passkey-fallback-wrap-unusable-link = Eikuaave
+# Browser tab title for the page where the user enters their password after using a passkey to sign in, so they can sync.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-passkey-fallback-page-title = Ehai ñe’ẽñemi embojuehe hag̃ua
 
 ## SigninPasswordlessCode page
 ## Users are prompted to enter a code sent to their email for passwordless authentication.
@@ -2438,6 +2459,12 @@ signup-passwordless-code-subheading = Eñemboheraguapy hag̃ua eikotevẽ jeku�
 # Shown when a user with 2FA enabled tries to use passwordless flow
 # They are redirected to password signin instead
 signin-passwordless-totp-required = Mokõi ñemoneĩ rehegua oñembojurujáma ne mba’etépe. Eike ne ñe’ẽñemi rupive.
+# Browser tab title for the page where the user enters the confirmation code emailed to them to sign in to their account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-passwordless-code-page-title = Eike ñanduti veve ayvu ndive
+# Browser tab title for the page where the user enters the confirmation code emailed to them to sign up for an account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signup-passwordless-code-page-title = Eñemboheraguapy ñanduti veve ayvu ndive
 
 ## Signin recovery method page
 ## This page is shown to users when they are having trouble signing in with
@@ -2457,6 +2484,9 @@ signin-recovery-method-code-info-v2 =
 # Shown when a backend service fails and a code cannot be sent to the user's recovery phone.
 signin-recovery-method-send-code-error-heading = Oiko apañuái emondóvo pe ayvu ne pumbyry jeguerujeyrãme
 signin-recovery-method-send-code-error-description = Eha’ã jey ag̃amieva térã eiporu nde ñemoneĩrã jeykekoha ayvu.
+# Browser tab title for the page where the user chooses a recovery method to sign in when they cannot use their authenticator app.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-recovery-method-page-title = Eike peteĩ jeguerukuaajeyrã ndive
 
 ## SigninRecoveryCode page
 ## Users are prompted to enter a backup authentication code
