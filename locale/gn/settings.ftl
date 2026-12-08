@@ -116,6 +116,21 @@ firefox-promo-banner-switch-heading = Pya’e iñambue. Ndahasýi imohenda.
 firefox-promo-banner-switch-description = Emoambuévo { -brand-firefox }-pe, eguerukuaa nde rechaukaha, ñe’ẽñemi, tembiasakue ha hetave mba’e ikatu hag̃uáicha eñepyrũ eikundaha apañuai’ỹre.
 firefox-promo-banner-switch-cta = Eguerova { -brand-firefox }-pe
 
+## Footer
+
+# Accessible name of the navigation landmark that holds the footer links
+footer-nav-label = Kuatiarogueguygua
+# Link to the Mozilla accounts help site
+footer-help-link = Pytyvõ
+# Hidden text on the button that opens the language and theme settings. A screen reader says it before the name of the current language.
+footer-preferences-button = Ñe’ẽ ha téma
+# Hidden text on the settings button when it only opens the language setting. A screen reader says it before the name of the current language.
+footer-preferences-button-language = Ñe’ẽ
+# Hidden text on the settings button when it only opens the theme setting. A screen reader says it before the name of the current theme.
+footer-preferences-button-theme = Téma
+# Label for the group of theme choices: System, Light, Dark
+footer-theme-legend = Téma
+
 ## FormPasswordInlineCriteria
 
 form-password-with-inline-criteria-signup-new-password-label =
@@ -328,6 +343,9 @@ signin-link-damaged-header = Juajuha hechajeyha oñembyai
 # The user followed a link to report an invalid signin attempt that was received by email
 # but the link was damaged (for example mistyped or broken by the email client).
 report-signin-link-damaged-header = Juajuha ndoikóiva
+# Browser tab title for the page shown when the user followed a link to report an unauthorized sign-in, but the link was damaged.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+report-signin-link-damaged-page-title = Emonbe’u juajuha oĩvaíva
 # The user followed a link received by email, but the link was damaged.
 reset-pwd-link-damaged-message = Pe juajuha eiporavóva ndorekopái tai ha ikatu ne ñanduti veve poruhára ombyai. Emonguatia pe kundaharape mbeguemi ha eha’ã jey uperire.
 
@@ -351,6 +369,9 @@ locale-toggle-select-label = Eiporavo ñe’ẽ
 locale-toggle-browser-default = Kundahára ypyguáva
 # Users will see this heading when the URL or network request is malformed, e.g. a query parameter is required and is invalid
 error-bad-request = Mba’ejerure ojavýva
+# Browser tab title for the page shown when the URL or network request is malformed, e.g. a required query parameter is invalid.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+error-bad-request-page-title = Emba’ejerure vai
 
 ## PairUnsupportedHint - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device when they open the pairing link
@@ -432,6 +453,9 @@ ready-continue = Ku’ejey
 sign-in-complete-header = Tembiapo ñepyrũ moneĩmbyre
 sign-up-complete-header = Mba’ete moneĩmbyre
 primary-email-verified-header = Ñanduti veve tuichavéva moneĩmbyre
+# Browser tab title for the page confirming the user’s sign-in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+sign-in-complete-page-title = Ñemboheraguapy moneĩmbyre
 
 ## Users see this view when they are generating a new account recovery key
 ## This screen displays the generated key and allows users to download or copy the key
