@@ -1811,6 +1811,12 @@ pair-auth-complete-send-tab-heading = Emondokuaáma ndahetái tendayke
 # Variable { $deviceOS } is an operating system short name, for example "iOS", "Android"
 pair-auth-complete-send-tab-device-connected = { $deviceFamily } { $deviceOS }-pe g̃uarã hendyhína.
 pair-auth-complete-send-tab-benefits = Emondokuaa pya’e tendayke ijurujáva, ñe’ẽñemi ha techaukaha mba’e’oka pa’ũme.
+# Browser tab title for the page shown when a device has been connected after pairing.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-auth-complete-page-title = Mba’e’oka ojuajupyréva
+# Browser tab title for the page shown when a device has been connected after pairing started from a send tab button.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-auth-complete-send-tab-page-title = Emondokuaa’áma tendayke
 
 ## AuthTotp page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
@@ -1844,6 +1850,9 @@ pair-wait-for-supp-heading-text = Oñemoneĩva’erã <span>pe ambue mba’e’o
 pair-failure-header-v2 = Ojavy mba’e’oka ñembojuehe
 pair-failure-message-v2 = Noñembohekopái. Emoñepyrũ tembiapo ne ñanduti veve rupive.
 pair-failure-try-again-link = Eha’ã jey
+# Browser tab title for the page shown when device pairing fails.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-failure-page-title = Ojavy mba’e’oka ñembojuehe
 
 ## Pair index page
 
@@ -1903,12 +1912,21 @@ pair-download-step-scan-qr = <b>Jeku’e { $stepNumber }</b>: Emboguejy { -brand
 pair-download-step-continue-sync = <b>Jeku’e { $stepNumber }</b>: Eiporavo “Ku’ejey embojuehe hag̃ua” embojuehe hag̃ua nde jeike { -brand-firefox } pumbyry rupive.
 # Button on the download screen that opens about:preferences for pairing
 pair-continue-to-sync-button = Eku’ejey embojuehe hag̃ua
+# Browser tab title for the page where the user chooses how to connect another device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-choice-page-title = Embojuaju ambue mba’e’oka
+# Browser tab title for the page where the user chooses how to set up another device to send tabs to.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-choice-send-tab-page-title = Emondo tendayke ambue mba’e’okápe
 
 ## PairSuccess - a view which displays  on successful completion of the device pairing process
 
 pair-success-header-2 = Mba’e’oka oikepyréva
 pair-success-message-2 = Embojuehe hekoitépe.
 pair-success-tab-close-message = Ko tendayke { -brand-firefox } ombotýta ijeheguiete.
+# Browser tab title for the page shown when a device has been paired successfully.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-success-page-title = Mba’e’oka oikepyréva
 
 ## SuppAllow page - Part of the device pairing flow
 ## Users see this page when they have started to pair a second (or more) device to their account
@@ -1919,6 +1937,9 @@ pair-success-tab-close-message = Ko tendayke { -brand-firefox } ombotýta ijeheg
 pair-supp-allow-heading-text = Emoneĩ moñondive <span> { $email }</span> peg̃uarã
 pair-supp-allow-confirm-button = Emoneĩ ñemoñondive
 pair-supp-allow-cancel-link = Heja
+# Browser tab title for the page where the user confirms pairing a device with their account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-supp-allow-page-title = Emoneĩ ñembojuehe
 
 ## WaitForAuth page - Part of the devide pairing flow
 ## Users see this page when they have started to pair a second (or more) device to their account
@@ -1950,6 +1971,9 @@ pair-unsupported-learn-more-link-v2 = Eikuaave
 # Matches the legacy Backbone "Oops! Something went wrong." message.
 pair-unsupported-desktop-firefox-fallback-header-v2 = ¡Oops! Oĩ mba’e asẽvaíva.
 pair-unsupported-desktop-firefox-fallback-message-v2 = Emboty ko tendayke ha eha’ã jey.
+# Browser tab title for the page shown to a desktop user who is not using { -brand-firefox } and must switch browsers to pair a device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-unsupported-desktop-non-firefox-page-title = { -brand-firefox } jerurepyre
 
 ## ApproveSignIn page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their computer, which is already signed in, after their
@@ -2005,6 +2029,9 @@ pair2-authority-scan-qr-skip-button = Ehasa ko’ág̃a
 pair2-authority-sync-success-heading-v2 = Ne mba’e’oka ojuajuhína
 # Opens the browser settings that control what is synced
 pair2-authority-sync-success-sync-settings-button-v2 = Eñangareko mbojueherã ñembohekóre
+# Browser tab title for the page shown when a mobile device has been connected and syncing has started.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-sync-success-page-title = Mba’e’oka oikepyréva
 
 ## TimeoutAndCancel page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their computer when pairing stopped without succeeding,
