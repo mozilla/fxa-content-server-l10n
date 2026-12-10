@@ -621,7 +621,7 @@ dc-learn-more = En savoir plus
 
 dc-subheader-synced-data = Données synchronisées
 # <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
-dc-synced-data-content = Supprimez les données synchronisées stockées sur les serveurs de { -brand-mozilla }. Cette action ne supprimera pas automatiquement les données sur vos appareils et ne désactivera pas la synchronisation. Pour gérer ce qui est synchronisé sur cet appareil, <accountSettingsLink>accéder à Compte et synchronisation</accountSettingsLink> dans les paramètres de { -brand-firefox }.
+dc-synced-data-content = Supprime les données synchronisées stockées sur les serveurs de { -brand-mozilla }. Cela ne supprimera pas automatiquement les données de vos appareils et ne désactivera pas la synchronisation. Pour choisir les données à synchroniser sur cet appareil, <accountSettingsLink>accédez à Compte et synchronisation</accountSettingsLink> dans les paramètres de { -brand-firefox }.
 dc-synced-data-delete-button = Supprimer les données synchronisées
 drop-down-menu-title-2 = Menu { -product-mozilla-account(capitalization: "uppercase") }
 # This is displayed in the Settings menu after user's click on their profile icon.
