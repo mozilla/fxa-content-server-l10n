@@ -59,21 +59,18 @@ datablock-copy-success =
     { $count ->
         [one] Kód skopírovaný
         [few] Kódy skopírované
-        [many] Kódy skopírované
        *[other] Kódy skopírované
     }
 datablock-download-success =
     { $count ->
         [one] Kód stiahnutý
         [few] Kódy stiahnuté
-        [many] Kódy stiahnuté
        *[other] Kódy stiahnuté
     }
 datablock-print-success =
     { $count ->
         [one] Kód vytlačený
         [few] Kódy vytlačené
-        [many] Kódy vytlačené
        *[other] Kódy vytlačené
     }
 
@@ -776,7 +773,6 @@ flow-setup-2fa-inline-complete-backup-code-info =
     { $count ->
         [one] { $count } zostávajúci kód
         [few] { $count } zostávajúce kódy
-        [many] { $count } zostávajúcich kódov
        *[other] { $count } zostávajúcich kódov
     }
 flow-setup-2fa-inline-complete-backup-code-description = Toto je najbezpečnejší spôsob obnovenia prístupu, ak sa nemôžete prihlásiť pomocou mobilného zariadenia alebo overovacej aplikácie.
@@ -872,7 +868,6 @@ modal-mfa-protected-instruction =
     { $expirationTime ->
         [one] V priebehu { $expirationTime } minúty zadajte kód, ktorý bol odoslaný na e‑mailovú adresu <email>{ $email }</email>.
         [few] V priebehu { $expirationTime } minút zadajte kód, ktorý bol odoslaný na e‑mailovú adresu <email>{ $email }</email>.
-        [many] V priebehu { $expirationTime } minút zadajte kód, ktorý bol odoslaný na e‑mailovú adresu <email>{ $email }</email>.
        *[other] V priebehu { $expirationTime } minút zadajte kód, ktorý bol odoslaný na e‑mailovú adresu <email>{ $email }</email>.
     }
 modal-mfa-protected-input-label = Zadajte šesťmiestny kód
