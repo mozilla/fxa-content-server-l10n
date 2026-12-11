@@ -140,7 +140,6 @@ subscription-charges-repeating-discount-plaintext =
     { $discountDuration ->
         [one] { $discountDuration }-mesačná zľava: { $invoiceDiscountAmount }
         [few] { $discountDuration }-mesačná zľava: { $invoiceDiscountAmount }
-        [many] { $discountDuration }-mesačná zľava: { $invoiceDiscountAmount }
        *[other] { $discountDuration }-mesačná zľava: { $invoiceDiscountAmount }
     }
 subscription-charges-discount = Zľava
