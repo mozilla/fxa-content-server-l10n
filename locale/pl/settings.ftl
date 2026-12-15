@@ -100,6 +100,12 @@ device-info-browser-device = { $browserName } na urządzeniu { $deviceName }
 # The IP address is a string of numbers separated by periods (e.g., 192.158.1.38)
 device-info-ip-address = Adres IP: { $ipAddress }
 
+## Firefox Promo Banner component
+## Shown at the top of settings to promote installing Firefox on mobile (when
+## the user is on Firefox) or switching to Firefox (on other browsers).
+
+firefox-promo-banner-mobile-cta = Połącz urządzenie
+
 ## Footer
 
 # Accessible name of the navigation landmark that holds the footer links
@@ -209,12 +215,18 @@ checkmark-success-icon-aria-label =
 # Used to indicate a check mark for an enabled state/option
 checkmark-enabled-icon-aria-label =
     .aria-label = Włączone
+# Used to indicate that an action will navigate forward or open a detail view
+chevron-right-icon-aria-label =
+    .aria-label = Szewron w prawo
 # Used on X icon to dismiss a message such as an alert or banner
 close-icon-aria-label =
     .aria-label = Zamknij komunikat
 # Used to decorate a code you enter for verification purposes
 code-icon-aria-label =
     .aria-label = Kod
+# Used to decorate an edit or rename control
+edit-icon-aria-label =
+    .aria-label = Edytuj
 error-icon-aria-label =
     .aria-label = Błąd
 # Used as information icon for informative messaging
@@ -1153,6 +1165,7 @@ row-defaults-status = Brak
 ## UnitRowPasskey
 
 passkey-row-header = Klucze dostępu
+passkey-row-description = Loguj się na konto łatwiej i bezpieczniej za pomocą telefonu lub innego obsługiwanego urządzenia.
 
 ## Account recovery key sub-section on main Settings page
 
