@@ -36,6 +36,13 @@ button-passkey-signin = Zaloguj się za pomocą klucza dostępu
 # no passkeys are available).
 button-passkey-signin-loading = Bezpieczne logowanie…
 
+## Dark mode toggle
+
+dark-mode-toggle-light = Jasny
+dark-mode-toggle-dark = Ciemny
+dark-mode-toggle-system = Motyw systemu
+dark-mode-toggle-label = Przełącz motyw
+
 ## Tooltip notifications for actions performed on account recovery keys or one-time use codes
 
 datablock-download =
@@ -104,7 +111,10 @@ device-info-ip-address = Adres IP: { $ipAddress }
 ## Shown at the top of settings to promote installing Firefox on mobile (when
 ## the user is on Firefox) or switching to Firefox (on other browsers).
 
+firefox-promo-banner-mobile-description = Synchronizuj karty, zakładki i hasła między urządzeniami. Wszystkie dane pozostają przy tym bezpiecznie zaszyfrowane.
 firefox-promo-banner-mobile-cta = Połącz urządzenie
+firefox-promo-banner-switch-description = Po przejściu na { -brand-firefox(case: "acc") } możesz przenieść zakładki, hasła, historię i inne dane, by od razu zacząć przeglądać internet.
+firefox-promo-banner-switch-cta = Przejdź na { -brand-firefox(case: "acc") }
 
 ## Footer
 
@@ -546,6 +556,7 @@ dc-learn-more = Więcej informacji
 
 ## Synced data row
 
+dc-subheader-synced-data = Synchronizowane dane
 drop-down-menu-title-2 = Menu { -product-mozilla-account(capitalization: "lower", case: "gen") }
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
@@ -927,6 +938,10 @@ display-name-success-alert-2 = Zaktualizowano wyświetlaną nazwę
 
 page-passkey-add-cancel = Anuluj
 
+## Success / Error messages (shown in alert bar after returning to settings)
+
+page-passkey-add-success = Utworzono klucz dostępu
+
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
 ## These are displayed as a list with the date when the event occured
@@ -1165,6 +1180,9 @@ row-defaults-status = Brak
 ## UnitRowPasskey
 
 passkey-row-header = Klucze dostępu
+passkey-row-action-create = Utwórz
+# Screen reader label for the button that creates a passkey. Must start with the passkey-row-action-create text.
+passkey-row-action-create-label = Utwórz klucz dostępu
 passkey-row-description = Loguj się na konto łatwiej i bezpieczniej za pomocą telefonu lub innego obsługiwanego urządzenia.
 
 ## Account recovery key sub-section on main Settings page
