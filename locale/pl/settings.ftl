@@ -557,6 +557,9 @@ dc-learn-more = Więcej informacji
 ## Synced data row
 
 dc-subheader-synced-data = Synchronizowane dane
+# <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
+dc-synced-data-content = Usuń zsynchronizowane dane przechowywane na serwerach { -brand-mozilla(case: "gen") }. Nie spowoduje to automatycznego usunięcia danych z urządzeń ani wyłączenia synchronizacji. Aby wybrać dane synchronizowane na tym urządzeniu, w ustawieniach przeglądarki { -brand-firefox } <accountSettingsLink>otwórz panel „Konto i synchronizacja”</accountSettingsLink>.
+dc-synced-data-delete-button = Usuń zsynchronizowane dane
 drop-down-menu-title-2 = Menu { -product-mozilla-account(capitalization: "lower", case: "gen") }
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
@@ -567,6 +570,11 @@ drop-down-menu-sign-out-error-2 = Przepraszamy, wystąpił problem z wylogowani
 ## Flow Container
 
 flow-container-back = Wstecz
+
+## Delete synced data flow, step 2: confirm deletion and choose devices to sign out of
+
+delete-sync-data-heading = Czy usunąć zsynchronizowane dane?
+delete-sync-data-content = Spowoduje to usunięcie zsynchronizowanych danych z serwerów { -brand-mozilla(case: "gen") }, ale nie z Twoich urządzeń. Jeśli synchronizacja jest włączona, dane zostaną ponownie przesłane na serwery { -brand-mozilla(case: "gen") }. Synchronizacja będzie kontynuowana na wszystkich urządzeniach, na których jesteś zalogowany.
 
 ## FlowRecoveryKeyConfirmPwd - Second view in the PageRecoveryKeyCreate flow
 ## Users see this view when they are generating a new account recovery key
@@ -922,6 +930,17 @@ delete-account-password-input =
     .label = Wpisz hasło
 delete-account-cancel-button = Anuluj
 delete-account-delete-button-2 = Usuń
+
+## Delete synced data flow
+## Reached from the "Synced data" row in Settings > Data Collection and Use.
+
+delete-sync-data-page-title = Usuń zsynchronizowane dane
+# Shown in Settings after the user deletes their synced data and signs out of every device
+delete-sync-data-success = Twoje zsynchronizowane dane zostały usunięte z serwerów { -brand-mozilla(case: "gen") }.
+# Shown in Settings after the user deletes their synced data but stays signed in on at least one device
+delete-sync-data-success-still-signed-in = Twoje zsynchronizowane dane zostały usunięte z serwerów { -brand-mozilla(case: "gen") }. Zostaną ponownie zsynchronizowane z urządzeń, na których nadal jesteś zalogowany.
+delete-sync-data-error = Nie udało się usunąć zsynchronizowanych danych z serwerów { -brand-mozilla(case: "gen") }. Spróbuj ponownie później.
+delete-sync-data-sign-out-error = Twoje zsynchronizowane dane zostały usunięte z serwerów { -brand-mozilla(case: "gen") }. Nie udało się wylogować z niektórych urządzeń. Spróbuj ponownie później.
 
 ## Display name page
 
@@ -1414,6 +1433,10 @@ index-email-input =
     .label = Wpisz adres e-mail
 # When users delete their Mozilla account inside account Settings, they are redirected to this page with a success message
 index-account-delete-success = Pomyślnie usunięto konto
+# When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
+index-delete-sync-data-success = Twoje zsynchronizowane dane zostały usunięte z serwerów { -brand-mozilla(case: "gen") }.
+# Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
+index-delete-sync-data-success-still-signed-in = Twoje zsynchronizowane dane zostały usunięte z serwerów { -brand-mozilla(case: "gen") }. Zostaną ponownie zsynchronizowane z urządzeń, na których nadal jesteś zalogowany.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Wiadomość z potwierdzeniem została zwrócona. Błąd w adresie e-mail?
 
