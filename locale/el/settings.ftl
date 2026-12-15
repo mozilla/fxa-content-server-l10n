@@ -2454,6 +2454,9 @@ signin-passkey-fallback-unwrap-failed-heading = Το κλειδί πρόσβασ
 signin-passkey-fallback-unwrap-failed-description = Κάτι πήγε στραβά, επομένως θα χρειαστείτε τον κωδικό πρόσβασής σας αυτήν τη φορά.
 # Link in a banner explaining why a passkey couldn’t be used to sign in to sync. Opens a support article about troubleshooting passkeys.
 signin-passkey-fallback-wrap-unusable-link = Μάθετε περισσότερα
+# Browser tab title for the page where the user enters their password after using a passkey to sign in, so they can sync.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-passkey-fallback-page-title = Εισαγάγετε τον κωδικό πρόσβασής σας για συγχρονισμό
 
 ## SigninPasswordlessCode page
 ## Users are prompted to enter a code sent to their email for passwordless authentication.
@@ -2662,6 +2665,9 @@ signin-unblock-desktop-relay = Το { -brand-firefox } θα προσπαθήσε
 ## ConfirmSignupCode page
 ## Users see this page after they have initiated account sign up,
 
+# Browser tab title for the page where the user enters the confirmation code emailed to them to finish signing up.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-signup-code-page-title-2 = Επιβεβαίωση email
 # String within the <span> element appears on a separate line
 # If more appropriate in a locale, the string within the <span>, "for your { -product-mozilla-account }"
 # can stand alone as "{ -product-mozilla-account }"
