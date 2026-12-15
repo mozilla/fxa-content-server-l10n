@@ -353,6 +353,13 @@ locale-toggle-browser-default = Domyślny język przeglądarki
 # Users will see this heading when the URL or network request is malformed, e.g. a query parameter is required and is invalid
 error-bad-request = Błędne żądanie
 
+## PairUnsupportedHint - Part of the desktop-to-mobile pairing flow
+## Users see this on their mobile device when they open the pairing link
+## outside the Firefox app. It tells them how to finish pairing in Firefox.
+
+# Opens a Mozilla support article about connecting a device without a QR code
+pair-unsupported-hint-learn-more-link = Więcej informacji
+
 ## PasswordStrengthInline component
 ## These strings are conditions that need to be met to qualify as a strong password
 
@@ -571,10 +578,23 @@ drop-down-menu-sign-out-error-2 = Przepraszamy, wystąpił problem z wylogowani
 
 flow-container-back = Wstecz
 
+## Delete synced data flow, step 1: confirm password
+
+delete-sync-data-step-1 = 1. krok z 2
+delete-sync-data-confirm-pwd-heading = Wpisz hasło ponownie w celach bezpieczeństwa
+delete-sync-data-confirm-pwd-input-label = Wpisz hasło
+delete-sync-data-confirm-pwd-submit-button = Kontynuuj
+
 ## Delete synced data flow, step 2: confirm deletion and choose devices to sign out of
 
+delete-sync-data-step-2 = 2. krok z 2
 delete-sync-data-heading = Czy usunąć zsynchronizowane dane?
 delete-sync-data-content = Spowoduje to usunięcie zsynchronizowanych danych z serwerów { -brand-mozilla(case: "gen") }, ale nie z Twoich urządzeń. Jeśli synchronizacja jest włączona, dane zostaną ponownie przesłane na serwery { -brand-mozilla(case: "gen") }. Synchronizacja będzie kontynuowana na wszystkich urządzeniach, na których jesteś zalogowany.
+# Shown in place of a device name when the device didn't report one
+delete-sync-data-unknown-device = Nierozpoznane urządzenie
+delete-sync-data-cancel = Anuluj
+delete-sync-data-delete = Usuń
+delete-sync-data-delete-and-sign-out = Usuń i wyloguj się
 
 ## FlowRecoveryKeyConfirmPwd - Second view in the PageRecoveryKeyCreate flow
 ## Users see this view when they are generating a new account recovery key
@@ -1175,6 +1195,9 @@ passkey-sub-row-created-date = Utworzono: { $createdDate }
 # Variables:
 #   $lastUsedDate (String) - a localized date string
 passkey-sub-row-last-used-date = Ostatnio użyto: { $lastUsedDate }
+# Button to remove a passkey from the user's account, shown on narrow screens
+passkey-sub-row-remove-button = Usuń
+passkey-delete-modal-heading = Czy usunąć klucz dostępu?
 passkey-delete-modal-cancel-button = Anuluj
 passkey-rename-cancel-button = Anuluj
 
@@ -1716,6 +1739,8 @@ pair2-authority-download-firefox-cta = Pobierz przeglądarkę { -brand-firefox }
 ## Users see this on their computer once the mobile device has been paired.
 ## It confirms that sync is on and links to sync settings.
 
+# "Syncing" here means copying data between the user's devices
+pair2-authority-sync-success-description-v2 = Synchronizacja jest w toku. Wyświetlenie zsynchronizowanych danych może chwilę potrwać. W tym czasie możesz kontynuować przeglądanie.
 # Browser tab title for the page shown when a mobile device has been connected and syncing has started.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 pair2-authority-sync-success-page-title = Połączono urządzenie
@@ -1732,6 +1757,14 @@ pair2-authority-timeout-and-cancel-sync-settings-button = Ustawienia synchroniza
 # Browser tab title for the page shown on the computer when the device pairing attempt timed out.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 pair2-authority-timeout-and-cancel-timeout-page-title = Upłynął limit czasu połączenia
+
+## ApproveSignIn page - Part of the desktop-to-mobile pairing flow
+## Users see this on their mobile device after scanning the pairing QR code
+## shown on their computer. It waits for them to approve the sign-in on the
+## computer, and shows that computer's details so they can verify the request.
+
+# Dismisses the pairing attempt
+pair2-supplicant-approve-sign-in-cancel-button = Anuluj
 
 ## ConnectThisDevice page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device after scanning the pairing QR code
@@ -1785,6 +1818,8 @@ pair2-supplicant-ready-to-scan-page-title = Gotowy do skanowania
 ## Users see this on their mobile device once pairing has completed: the device
 ## is signed in and syncing with the computer they paired it with.
 
+# "Syncing" here means copying data between the user's devices
+pair2-supplicant-sync-success-description-v2 = Synchronizacja jest w toku. Wyświetlenie zsynchronizowanych danych może chwilę potrwać. W tym czasie możesz kontynuować przeglądanie.
 # Browser tab title for the page shown on the mobile device when it has been connected and syncing has started.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 pair2-supplicant-sync-success-page-title = Połączono urządzenie
@@ -2003,6 +2038,8 @@ reset-password-complete-recovery-key-download-info =
 ## ServerError page
 ## Shown when the server fails to handle a request
 
+server-error-heading = Błąd 500
+server-error-description = Coś się nie powiodło. Zostaliśmy o tym powiadomieni i zaraz się tym zajmiemy.
 # Browser tab title for the page shown when the server fails to handle a request.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 server-error-page-title = Błąd serwera
@@ -2280,3 +2317,8 @@ signup-confirmed-sync-description-v2 = Twoje hasła, adresy, zakładki, historia
 signup-confirmed-sync-add-device-link = Dodaj następne urządzenie
 signup-confirmed-sync-manage-sync-button = Zarządzaj synchronizacją
 signup-confirmed-sync-set-password-success-banner = Utworzono hasło synchronizacji
+
+## UpdateFirefox page
+## Shown when the browser is too old to use a Mozilla account
+
+update-firefox-download-button = Pobierz najnowszą wersję
