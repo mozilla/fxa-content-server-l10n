@@ -8,6 +8,8 @@
 
 # Label of a badge that marks a feature as in beta
 badge-beta = Beta
+# Label of a badge that marks a feature as new
+badge-new = Nova
 
 ## Banner component
 
@@ -793,6 +795,10 @@ submit-display-name = Spremi
 cancel-display-name = Odustani
 display-name-success-alert-2 = Prikazano ime je aktualizirano
 
+## Success / Error messages (shown in alert bar after returning to settings)
+
+page-passkey-add-error-system-v3 = Postavljanje pristupnog ključa se nije moglo dovršiti. Pokušaj kasnije ponovo.
+
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
 ## These are displayed as a list with the date when the event occured
@@ -1012,6 +1018,8 @@ se-remove-email =
 se-refresh-email =
     .title = Osvježi e-poštu
 se-unverified-2 = nepotvrđeno
+# Badge shown next to a secondary email that is not confirmed yet
+se-unverified-3 = Nepotvrđeno
 se-resend-code-2 =
     Potrebna je potvrda. <button>Ponovo pošalji kod za potvrdu</button>
     ako nije u tvom ulaznom sandučiću niti u sandučiću neželjenih e-mailova.
