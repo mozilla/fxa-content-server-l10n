@@ -1027,6 +1027,12 @@ delete-account-delete-button-2 = Slett
 
 delete-sync-data-page-title = Slett synkroniserte data
 delete-sync-data-back-button-title = Tilbake til innstillinger
+# Shown in Settings after the user deletes their synced data and signs out of every device
+delete-sync-data-success = Dine synkroniserte data er slettet fra serverne til { -brand-mozilla }.
+# Shown in Settings after the user deletes their synced data but stays signed in on at least one device
+delete-sync-data-success-still-signed-in = Dine synkroniserte data er slettet fra serverne til { -brand-mozilla }. Dataene vil bli synkronisert tilbake der du fortsatt er logget på.
+delete-sync-data-error = Vi kunne ikke slette de synkroniserte dataene dine fra serverne til { -brand-mozilla }. Prøv på nytt senere.
+delete-sync-data-sign-out-error = Dine synkroniserte data er slettet fra serverne til { -brand-mozilla }. Vi kunne ikke logge av enkelte enheter. Prøv på nytt senere.
 
 ## Display name page
 
@@ -1248,6 +1254,9 @@ security-set-password = Angi et passord for å synkronisere og bruke visse sikke
 security-recent-activity-link = Vis nylig kontoaktivitet
 signout-sync-header = Økten har utløpt
 signout-sync-session-expired = Beklager, noe gikk galt. Logg ut fra nettlesermenyen og prøv på nytt.
+# Browser tab title for the page telling the user their session expired and they need to sign out from the browser menu.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signout-sync-page-title = Økten har utløpt
 
 ## SubRow component
 
@@ -1298,6 +1307,12 @@ passkey-sub-row-created-date = Opprettet: { $createdDate }
 #   $lastUsedDate (String) - a localized date string
 passkey-sub-row-last-used-date = Sist brukt: { $lastUsedDate }
 passkey-sub-row-delete-title = Slett passnøkkel
+# Screen reader label for the icon button that deletes a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-delete-label = Fjern { $nickname }
+# Button to remove a passkey from the user's account, shown on narrow screens
+passkey-sub-row-remove-button = Fjern
 passkey-delete-modal-heading = Slette passnøkkelen din?
 passkey-delete-modal-content-v3 = Denne passnøkkelen vil bli fjernet fra kontoen din. Du må logge på med et passord, en annen passnøkkel eller en tilknyttet konto.
 passkey-delete-modal-cancel-button = Avbryt
@@ -1305,6 +1320,10 @@ passkey-delete-modal-confirm-button = Slett passnøkkel
 passkey-delete-success = Passnøkkel slettet
 passkey-delete-error = Det oppstod et problem med å slette passnøkkelen din. Prøv igjen om noen minutter.
 passkey-sub-row-rename-title = Endre navn på passnøkkel
+# Screen reader label for the icon button that renames a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-rename-label = Gi nytt navn til { $nickname }
 passkey-rename-modal-heading = Endre navn på passnøkkel
 passkey-rename-modal-description = Skriv inn et nytt navn for denne passnøkkelen.
 passkey-rename-input-label = Passnøkkelnavn
@@ -1341,6 +1360,8 @@ passkey-row-header = Passnøkkler
 passkey-row-enabled = Påslått
 passkey-row-not-set = Ikke angitt
 passkey-row-action-create = Opprett
+# Screen reader label for the button that creates a passkey. Must start with the passkey-row-action-create text.
+passkey-row-action-create-label = Opprett passnøkkel
 passkey-row-description = Gjør innlogging enklere og sikrere ved å bruke telefonen din eller en annen støttet enhet for å få tilgang til kontoen din.
 # External link to a support article about passkeys.
 passkey-row-info-link-2 = Les mer
@@ -1618,6 +1639,9 @@ connect-another-device-not-now-link = Ikke nå
 connect-another-device-android-complete-setup-message = Logg inn på { -brand-firefox } for Android for å fullføre oppsettet.
 # This is a message for Firefox iOS users, prompting them to complete the process of connecting another device by signing into Firefox for iOS
 connect-another-device-ios-complete-setup-message = Logg inn på { -brand-firefox } for iOS for å fullføre oppsettet.
+# Browser tab title for the page that invites the user to connect another device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+connect-another-device-page-title = Koble til en annen enhet
 
 ## Cookies disabled page
 ## Users will see this page if they have local storage or cookies disabled.
@@ -1628,9 +1652,15 @@ cookies-disabled-enable-prompt-2 = Slå på infokapsler og lokal lagring i nettl
 cookies-disabled-button-try-again = Prøv igjen
 # An external link going to: https://support.mozilla.org/kb/cookies-information-websites-store-on-your-computer
 cookies-disabled-learn-more = Les mer
+# Browser tab title for the page shown when cookies or local storage are disabled in the browser.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+cookies-disabled-page-title = Infokapsler og lokal lagring kreves
 
 ## Index / home page
 
+# Browser tab title for the page where the user enters their email to sign in or create an account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+index-page-title = Logg inn eller opprett en konto
 index-header = Skriv inn e-postadressen din
 index-sync-header = Fortsett til din { -product-mozilla-account }
 index-sync-subheader = Synkroniser passordene, fanene og bokmerkene dine overalt hvor du bruker { -brand-firefox }.
@@ -1645,6 +1675,10 @@ index-email-input =
     .label = Skriv inn e-postadressen din
 # When users delete their Mozilla account inside account Settings, they are redirected to this page with a success message
 index-account-delete-success = Kontoen er nå slettet
+# When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
+index-delete-sync-data-success = Dine synkroniserte data er slettet fra serverne til { -brand-mozilla }.
+# Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
+index-delete-sync-data-success-still-signed-in = Dine synkroniserte data er slettet fra serverne til { -brand-mozilla }. Dataene vil bli synkronisert tilbake der du fortsatt er logget på.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Bekreftelsesmeldingen kom i retur. Feilstavet e-postadresse?
 
@@ -1678,6 +1712,12 @@ inline-recovery-key-setup-download-header = Sikre kontoen din
 inline-recovery-key-setup-download-subheader = Last ned og oppbevar den nå
 inline-recovery-key-setup-download-info = Oppbevar denne nøkkelen et sted du husker — du vil ikke kunne komme tilbake til denne siden senere.
 inline-recovery-key-setup-hint-header = Sikkerhetsanbefaling
+# Browser tab title for the page where the user creates an account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-key-setup-create-page-title = Opprett en kontogjenopprettingsnøkkel
+# Browser tab title for the page where the user downloads their account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-key-setup-download-page-title = Last ned kontogjenopprettingsnøkkelen
 
 ## InlineTotpSetup page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
@@ -1784,6 +1824,9 @@ pair-wait-for-supp-heading-text = Godkjenning kreves nå <span>fra den andre enh
 pair-failure-header-v2 = Enhetsparing mislyktes
 pair-failure-message-v2 = Konfigurasjonen kunne ikke fullføres. Logg inn med e-postadressen din.
 pair-failure-try-again-link = Prøv igjen
+# Browser tab title for the page shown when device pairing fails.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-failure-page-title = Enhetsparing mislyktes
 
 ## Pair index page
 
@@ -1843,12 +1886,24 @@ pair-download-step-scan-qr = <b>Trinn { $stepNumber }</b>: Last ned { -brand-fir
 pair-download-step-continue-sync = <b>Trinn { $stepNumber }</b>: Velg «Fortsett til synkroniseringe» for å synkronisere { -brand-firefox }-opplevelsen på mobilenheten din.
 # Button on the download screen that opens about:preferences for pairing
 pair-continue-to-sync-button = Fortsett til synkronisering
+# Browser tab title for the page where the user chooses how to connect another device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-choice-page-title = Koble til en annen enhet
+# Browser tab title for the page where the user chooses how to set up another device to send tabs to.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-choice-send-tab-page-title = Send faner til en annen enhet
+# Browser tab title for the page that explains how to download { -brand-firefox } on a mobile device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-download-page-title = Last ned { -brand-firefox } for mobil
 
 ## PairSuccess - a view which displays  on successful completion of the device pairing process
 
 pair-success-header-2 = Enhet tilkoblet
 pair-success-message-2 = Paring vellykket.
 pair-success-tab-close-message = Denne fanen vil bli lukket automatisk av { -brand-firefox }.
+# Browser tab title for the page shown when a device has been paired successfully.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-success-page-title = Enhet tilkoblet
 
 ## SuppAllow page - Part of the device pairing flow
 ## Users see this page when they have started to pair a second (or more) device to their account
@@ -1859,6 +1914,9 @@ pair-success-tab-close-message = Denne fanen vil bli lukket automatisk av { -bra
 pair-supp-allow-heading-text = Bekreft paring <span>for { $email }</span>
 pair-supp-allow-confirm-button = Bekreft paring
 pair-supp-allow-cancel-link = Avbryt
+# Browser tab title for the page where the user confirms pairing a device with their account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-supp-allow-page-title = Bekreft paring
 
 ## WaitForAuth page - Part of the devide pairing flow
 ## Users see this page when they have started to pair a second (or more) device to their account
@@ -1867,6 +1925,9 @@ pair-supp-allow-cancel-link = Avbryt
 # The "other device" is non-specific and could be a desktop computer, laptop, tablet, mobile phone, etc.
 # Strings within the <span> elements appear as a subheading.
 pair-wait-for-auth-heading-text = Godkjenning kreves nå <span>fra den andre enheten din</span>
+# Browser tab title for the page that asks the user to approve device pairing on their other device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-wait-for-auth-page-title = Godkjenn på den andre enheten din
 
 ## PairUnsupported - a view which is shown when the user tries to scan the pairing QR code any way other than through a Firefox app
 
