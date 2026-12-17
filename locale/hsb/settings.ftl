@@ -1447,6 +1447,8 @@ se-remove-email =
 se-refresh-email =
     .title = E-mejlowu adresu aktualizować
 se-unverified-2 = njewobkrućeny
+# Badge shown next to a secondary email that is not confirmed yet
+se-unverified-3 = Njewobkrućeny
 se-resend-code-2 =
     Wobkručenje trěbne. <button>Sćelće wobkrućenski kod znowa</button>,
     jeli we wašim rjadowaku póstoweho dochada abo w spamowym rjadowaku njeje.
@@ -1549,6 +1551,8 @@ auth-error-218 = Njeje móžno wobnowjenski telefon wotstronić, awtentifikacisk
 auth-error-219 = Tute telefonowe čisło je so z přewjele kontami zregistrowało. Prošu spytajće druhe čisło.
 auth-error-224 = Hesłowy kluč njeje so namakał
 auth-error-225 = Hesłowy kluč je hižo zregistrowany
+# "one" means one of the user's existing passkeys, which they can delete in account settings.
+auth-error-226-2 = Limit za hesłowe kluče je docpěty. Zhašejće jedyn, zo byšće druhi wutworił.
 auth-error-227 = Awtentifikacija hesłoweho kluča njeje so poradźiła
 auth-error-228 = Registracija hesłoweho kluča njeje so poradźiła
 auth-error-233 = Zo byšće hesłowy kluč wutworił, konfigurujće zawěru wobrazowki, PIN, porstowy wotćišć abo wobličowe spóznaće na swojim graće abo wěstotnym kluču. Spytajće potom hišće raz.
@@ -1583,10 +1587,35 @@ oauth-error-1000 = Něšto je so nimokuliło. Prošu začińće tutón rajtark a
 ## Passkey error messages
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
+# Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
+passkey-registration-canceled-v3 = Konfiguracija hesłoweho kluča je so přetorhnyła. Spytajće hišće raz.
+# Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
+# Also shown as an error when the authenticator stopped responding partway through setup.
+passkey-registration-error-try-again = Konfiguracija hesłoweho kluča njeda so dokónčić. Spytajće hišće raz.
+# Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
+# report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-not-allowed-existing-v2 = Konfiguracija hesłoweho kluča njeda so dokónčić. Tutón hesłowy kluč je snano hižo zregistrowany.
+# Shown as a warning when the browser prompt was left open until it expired.
+passkey-registration-error-timeout-v2 = Konfiguracija hesłoweho kluča je čas překročiła. Spytajće hišće raz.
+# Shown before setup starts, when the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-registration-error-not-supported-v3 = Waš wobhladowak abo grat snano hesłowe kluče njepodpěruje.
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = Dalše informacije
+# Shown when passkey setup fails and retrying is unlikely to help.
+passkey-registration-error-could-not-complete-v2 = Konfiguracija hesłoweho kluča njeda so dokónčić.
 # Link label appended after a passkey setup error message, opens a SUMO support article.
 passkey-registration-error-could-not-complete-link = Dalše informacije
+# Shown when this device already holds a passkey for this account.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-invalid-state-v2 = Konfiguracija hesłoweho kluča njeda so dokónčić. Tutón hesłowy kluč je hižo zregistrowany.
+# Shown when the chosen authenticator (for example, a security key or password manager) can’t meet the passkey requirements.
+# "Authenticator" means whatever stores the passkey (a device, security key, or password manager),
+# not an authenticator app that generates two-step authentication codes.
+passkey-registration-error-constraint-v2 = Konfiguracija hesłoweho kluča njeda so dokónčić. Spytajće z druhim srědkom awtentifikacije hišće raz.
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = Přizjewjenje z hesłowym klučom njeje móžne
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
@@ -1597,6 +1626,13 @@ passkey-authentication-trouble-description = Spytajće hišće raz abo wužiwaj�
 passkey-authentication-trouble-link = Kak so hesłowe kluče wužiwaja
 # Shown in a warning (not error) banner when the passkey sign-in ceremony times out.
 passkey-authentication-error-timeout-v2 = Přizjewjenje z hesłowym klučom je čas překročił. Spytajće hišće raz.
+# Shown when the user tries to sign in with a passkey and the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-authentication-error-not-supported-v3 = Waš wobhladowak abo grat snano hesłowe kluče njepodpěruje.
+# Shown when the passkey the user picked no longer exists on their account
+# (for example, they deleted it in account settings but it is still on their device).
+# "method" means another sign-in option on the page, such as a password.
+passkey-authentication-error-not-found-v2 = Hesłowy kluč njeje so spóznał. Spytajće so z druhej metodu přizjewić.
 
 ## Connect Another Device page
 

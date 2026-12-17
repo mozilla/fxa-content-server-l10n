@@ -272,9 +272,9 @@ postAddPasskey-learn-more = Weitere Informationen
 postAddPasskey-requested-from = Sie haben dies angefordert von:
 postAddPasskey-action = Benutzerkonto verwalten
 postAddPassword-subject = Passwort erstellt
-postAddPassword-preview = Sie können sich jetzt mit Ihrem Passwort anmelden
+postAddPassword-preview = Ab sofort können Sie sich mit Ihrem Passwort anmelden
 postAddPassword-title = Sie haben ein Passwort erstellt
-postAddPassword-description = Sie können sich jetzt mit Ihrem Passwort bei Ihrem { -product-mozilla-account } anmelden.
+postAddPassword-description = Ab sofort können Sie sich mit Ihrem Passwort bei Ihrem { -product-mozilla-account } anmelden.
 # Colon is followed by user device info on a separate line (e.g., "Firefox Nightly on Mac OSX 10.11")
 postAddPassword-requested-from = Sie haben dies angefordert von:
 postAddPassword-action = Benutzerkonto verwalten
