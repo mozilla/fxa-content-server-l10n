@@ -275,6 +275,13 @@ postAddPasskey-sync-note = Prošu dźiwajće na to, zo waše hesło je dale trě
 postAddPasskey-learn-more = Dalše informacije
 postAddPasskey-requested-from = Sće to požadał wot:
 postAddPasskey-action = Konto rjadować
+postAddPassword-subject = Hesło je so wutworiło
+postAddPassword-preview = Móžeće so nětko ze swojim hesłom přizjewić
+postAddPassword-title = Sće hesło wutworił
+postAddPassword-description = Móžeće jo nětko swoje hesło wužiwać, zo byšće so pola swojeho konta { -product-mozilla-account } přizjewił.
+# Colon is followed by user device info on a separate line (e.g., "Firefox Nightly on Mac OSX 10.11")
+postAddPassword-requested-from = Sće to požadał wot:
+postAddPassword-action = Konto rjadować
 postAddRecoveryPhone-subject = Wobnowjenski telefon přidaty
 postAddRecoveryPhone-preview = Konto so přez dwukročelowu awtentifikaciju škita
 postAddRecoveryPhone-title-v2 = Sće čisło wobnowjenskeho telefona přidał

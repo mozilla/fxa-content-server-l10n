@@ -193,6 +193,12 @@ subscription-management-explore-vpn-name = { -product-mozilla-vpn }
 subscription-management-explore-vpn-description = לגלוש, לצפות בתכנים ולעבוד דרך שרתים ביותר מ־30 מדינות, עם חיבור אינטרנט מאובטח שפותח בפניך אפשרויות חדשות.
 subscription-management-explore-vpn-button = עיון ב־{ -product-mozilla-vpn }
 subscription-management-explore-relay-name = { -product-firefox-relay }
+subscription-management-explore-relay-description = הגנה על כתובת הדוא״ל האמיתית שלך כדי לשמור על השליטה בתיבת הדואר הנכנס שלך.
+subscription-management-explore-relay-button = עיון ב־{ -product-firefox-relay }
+subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
+subscription-management-explore-mdn-plus-description = משאבים למפתחים, שנוצרו בידי מפתחים. תמיכה ב־{ -product-mdn } והתאמה אישית שלו באמצעות אוספים, התראות וסביבות התנסות בקוד.
+# Button that links to the MDN Plus page, where people can support MDN
+subscription-management-explore-mdn-plus-button = תמיכה ב־{ -product-mdn }
 error-payment-method-banner-title-expired-card = כרטיס שפג תוקפו
 error-payment-method-banner-message-add-new-card = יש להוסיף כרטיס חדש או אמצעי תשלום כדי למנוע הפרעה למינויים שלך.
 error-payment-method-banner-label-update-payment-method = עדכון אמצעי התשלום

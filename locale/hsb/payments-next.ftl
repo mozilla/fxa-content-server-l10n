@@ -159,6 +159,7 @@ subscription-management-jump-to-heading = Skočić k
 subscription-management-nav-free-trials = Darmotne testowe časy
 subscription-management-nav-payment-details = Płaćenske podrobnosće
 subscription-management-nav-active-subscriptions = Aktiwne abonementy
+subscription-management-nav-explore-products = Produkty { -brand-mozilla } wuslědźić
 subscription-management-payment-details-heading = Płaćenske podrobnosće
 subscription-management-email-label = E-mejlowa adresa
 subscription-management-credit-balance-label = Kreditne saldo
@@ -189,6 +190,20 @@ subscription-management-iap-sub-expires-on-expiry-date = Spadnje { $date }
 # $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
 subscription-management-button-manage-subscription-aria = Abonement za { $productName } rjadować
 subscription-management-button-manage-subscription-1 = Abonement zrjadować
+# Heading for a section that lists other Mozilla products the customer can explore
+subscription-management-explore-products-heading = Produkty { -brand-mozilla } wuslědźić
+# Accessible label for the list of Mozilla products the customer can explore
+subscription-management-explore-products-aria = Produkty { -brand-mozilla }, kotrež so maja wuslědźić
+subscription-management-explore-vpn-name = { -product-mozilla-vpn }
+subscription-management-explore-vpn-description = Přehladujće, streamujće a sčińće dźěło na serwerach we wjace hač 30 krajach za wěsty internetny zwisk z nowej perspektiwu.
+subscription-management-explore-vpn-button = { -product-mozilla-vpn } wuslědźić
+subscription-management-explore-relay-name = { -product-firefox-relay }
+subscription-management-explore-relay-description = Škitajće swoju woprawdźitu e-mejlowu adresu, zo byšće swój póstowy dochad lěpje kontrolował.
+subscription-management-explore-relay-button = { -product-firefox-relay } wuslědźić
+subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
+subscription-management-explore-mdn-plus-description = Resursy za wuwiwarjow, wot wuwiwarjow. Podpěrajće { -product-mdn } a přiswojće sej ze zběrkami, zdźělenkami a hrajkanišćemi.
+# Button that links to the MDN Plus page, where people can support MDN
+subscription-management-explore-mdn-plus-button = { -product-mdn } podpěrać
 error-payment-method-banner-title-expired-card = Spadnjena karta
 error-payment-method-banner-message-add-new-card = Přidajće nowu kartu abo płaćensku metodu, zo byšće přetorhnjenje swojich abonementow wobešoł.
 error-payment-method-banner-label-update-payment-method = Płaćensku metodu aktualizować
