@@ -1020,7 +1020,6 @@ page-passkey-add-cancel = ביטול
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = מפתח הגישה נוצר
-page-passkey-add-error-system-v2 = הייתה בעיה ביצירת מפתח הגישה שלך. נא לנסות שוב מאוחר יותר.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
@@ -1463,7 +1462,6 @@ auth-error-216 = הושגה מכסת הודעות הטקסט
 auth-error-219 = מספר טלפון זה נרשם עם יותר מדי חשבונות. נא לנסות מספר אחר.
 auth-error-224 = מפתח הגישה לא נמצא
 auth-error-225 = מפתח הגישה כבר רשום
-auth-error-226 = הגעת למכסת מפתחות הגישה
 auth-error-227 = אימות מפתח הגישה נכשל
 auth-error-228 = רישום מפתח הגישה נכשל
 auth-error-233 = כדי ליצור מפתח גישה, יש להגדיר נעילת מסך, קוד סודי, טביעת אצבע או זיהוי פנים במכשיר או במפתח האבטחה שלך, ולאחר מכן לנסות שוב.
@@ -1497,69 +1495,20 @@ oauth-error-1000 = משהו השתבש. נא לסגור לשונית זו ולנ
 ## Passkey error messages
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
-# User cancelled or dismissed the browser prompt, or the authenticator could not satisfy the options
-passkey-registration-error-not-allowed = הגדרת מפתח הגישה נכשלה או שאינה זמינה. נא לנסות שוב או לבחור בשיטה אחרת.
-# Shown on NotAllowedError when the account already has passkeys (excludeCredentials was sent).
-# Firefox collapses user-cancel and duplicate-authenticator into the same error, but duplicate is
-# the far more likely cause when the user has existing passkeys, so we state it plainly.
-passkey-registration-error-not-allowed-existing = הגדרת מפתחות גישה אינה זמינה במכשיר זה. ייתכן שהמכשיר כבר נרשם או שתהליך ההגדרה בוטל.
-# The ceremony timed out before the user responded
-passkey-registration-error-timeout = הגדרת מפתח הגישה בוטלה. נא לנסות שוב.
-passkey-registration-canceled-v2 = זמן ההמתנה להגדרת מפתח הגישה פג או שהתהליך בוטל.
-# Link label appended after passkey-registration-canceled-v2, opens a SUMO support article.
-passkey-registration-canceled-link = מידע נוסף
-# Browser or platform does not support passkeys or the requested options (e.g., user verification, discoverable credential).
-passkey-registration-error-not-supported-v2 = הדפדפן או המכשיר שלך אינם תומכים במפתחות גישה (passkeys).
-# Link label appended after passkey-registration-error-not-supported-v2, opens a SUMO support article.
+# Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = מידע נוסף
-# Generic fallback shown when passkey setup fails for an indeterminate reason.
-# Keep the tone neutral; do not imply the device is unsupported or that the user cancelled.
-# "method" here means an alternative way to create the passkey (e.g. another password manager or security key), not a different account or sign-in option.
-passkey-registration-error-could-not-complete = לא ניתן היה להשלים את הגדרת מפתח הגישה. נא לנסות שיטה או מכשיר אחרים.
-# Link label appended after passkey-registration-error-could-not-complete, opens a SUMO support article.
+# Link label appended after a passkey setup error message, opens a SUMO support article.
 passkey-registration-error-could-not-complete-link = מידע נוסף
-# RP ID / origin mismatch, or insecure context (e.g., embedded iframe, wrong domain)
-passkey-registration-error-security = לא ניתן להגדיר מפתחות גישה בדף זה. יש להשתמש באתר המאובטח ולנסות שוב.
-# A credential for this RP already exists on the authenticator (excludeCredentials match)
-passkey-registration-error-invalid-state = מפתח גישה זה כבר רשום. יש להשתמש בו כדי להיכנס, או להוסיף מפתח גישה אחר.
-# Authenticator I/O failure (e.g., security key disconnected mid-ceremony)
-passkey-registration-error-not-readable = לא הצלחנו לגשת ליישומון המאמת. נא לנסות שוב או לבחור בשיטה אחרת.
-# Attestation constraints or device-specific restrictions can't be met
-passkey-registration-error-constraint = הגדרת מפתח הגישה אינה זמינה עם מכשיר זה. נא לנסות שיטה או מכשיר אחרים.
-# Catch-all for unexpected errors during registration (TypeError, DataError, EncodingError, OperationError, UnknownError)
-passkey-registration-error-unexpected = הגדרת מפתח הגישה נכשלה. נא לנסות שוב או לבחור בשיטה אחרת.
-# Shown as a warning (not error) banner when a passkey sign-in is cancelled, no passkey is
-# available on this device, or the authenticator can't satisfy the request. Copy stays neutral and
-# points the user to another way to sign in.
+# Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = לא ניתן היה להיכנס עם מפתח גישה
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
 # passkey; "another sign-in option" means one of the other sign-in methods offered alongside it.
 passkey-authentication-trouble-description = נא לנסות שוב או להשתמש באפשרות כניסה אחרת.
-# Label for the support link in the passkey sign-in trouble message; opens a SUMO article about
-# using passkeys.
+# Label for the support link in passkey sign-in warning and error messages; opens a SUMO article
+# about using passkeys.
 passkey-authentication-trouble-link = כיצד להשתמש במפתחות גישה
-# User cancelled or dismissed the browser prompt, or no passkey is available / verification failed
-passkey-authentication-error-not-allowed = הכניסה באמצעות מפתח הגישה נכשלה או שאינה זמינה. נא לנסות שוב או לבחור בשיטה אחרת.
-# User already registered a device
-passkey-authentication-error-not-allowed-existing = הגדרת מפתח הגישה אינה זמינה עם מכשיר זה. נא לנסות שוב או לבחור בשיטה אחרת.
-# The ceremony timed out before the user responded
-passkey-authentication-error-timeout = תם הזמן שהוקצב לבקשת מפתח הגישה. נא לנסות שוב.
 # Shown in a warning (not error) banner when the passkey sign-in ceremony times out.
 passkey-authentication-error-timeout-v2 = תם הזמן שהוקצב לכניסה עם מפתח גישה. נא לנסות שוב.
-# Browser or platform does not support passkeys
-passkey-authentication-error-not-supported-v2 = הדפדפן או המכשיר שלך אינם תומכים במפתחות גישה (passkeys).
-# RP ID / origin mismatch, or insecure context (e.g., embedded iframe)
-passkey-authentication-error-security = לא ניתן להשתמש במפתחות גישה בדף זה. יש לוודא שהינך באתר המאובטח הנכון ולנסות שוב.
-# Unexpected credential state during authentication
-passkey-authentication-error-invalid-state = משהו השתבש עם מפתח הגישה שלך. נא לנסות שוב או להשתמש בשיטת כניסה אחרת.
-# Authenticator I/O failure (e.g., security key disconnected mid-ceremony)
-passkey-authentication-error-not-readable = לא הצלחנו לגשת ליישומון המאמת. נא לנסות שוב או להשתמש בשיטת כניסה אחרת.
-# Catch-all for unexpected errors during authentication (TypeError, DataError, EncodingError, ConstraintError, OperationError, UnknownError)
-passkey-authentication-error-unexpected = משהו השתבש. נא לנסות שוב או לבחור בשיטת כניסה אחרת.
-# Server returned 404 PASSKEY_NOT_FOUND — the assertion was for a credential
-# that no longer exists on the account (e.g., the user deleted the passkey
-# from their account but the authenticator still has the credential).
-passkey-authentication-error-not-found = מפתח הגישה לא מזוהה. נא להשתמש בשיטת כניסה אחרת.
 
 ## Connect Another Device page
 

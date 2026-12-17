@@ -340,18 +340,12 @@ next-coupon-submit = Použít
 
 free-trial-content-trial-expires = Vaše bezplatná zkušební verze vyprší dne { $date }.
 free-trial-content-trial-cancelled = Vaše bezplatná zkušební verze byla zrušena.
-
-# Charge info strings - with tax, per interval
-
 free-trial-content-charge-info-with-tax-day = Po skončení bezplatné zkušební doby dne { $date } vám bude účtována částka { $amount } + { $tax } za den.
 free-trial-content-charge-info-with-tax-week = Po skončení bezplatné zkušební doby dne { $date } vám bude účtována částka { $amount } + { $tax } za týden.
 free-trial-content-charge-info-with-tax-month = Po skončení bezplatné zkušební doby dne { $date } vám bude každý měsíc účtována částka { $amount } + { $tax } (včetně daně).
 free-trial-content-charge-info-with-tax-halfyear = Po skončení bezplatné zkušební doby dne { $date } vám bude každých šest měsíců účtována částka { $amount } + { $tax } (včetně daně).
 free-trial-content-charge-info-with-tax-year = Po skončení bezplatné zkušební doby dne { $date } vám bude účtována částka { $amount } + { $tax } za rok.
 free-trial-content-charge-info-with-tax-default = Po skončení bezplatné zkušební doby dne { $date } vám bude účtována částka { $amount } + { $tax } (včetně daně).
-
-# Charge info strings - no tax, per interval
-
 free-trial-content-charge-info-no-tax-day = Po skončení bezplatné zkušební doby dne { $date } vám bude účtováno { $amount } za den.
 free-trial-content-charge-info-no-tax-week = Po skončení bezplatné zkušební doby dne { $date } vám bude účtováno { $amount } za týden.
 free-trial-content-charge-info-no-tax-month = Po skončení bezplatné zkušební doby dne { $date } vám bude účtována částka { $amount } měsíčně.
@@ -385,17 +379,14 @@ free-trial-content-link-view-invoice-aria = Zobrazit fakturu za { $productName }
 free-trial-content-trial-ended = Vaše bezplatná zkušební verze skončila dne <bold>{ $date }</bold>.
 free-trial-content-could-not-process-payment = Vaši platbu se nám nepodařilo zpracovat. Chcete-li obnovit přístup, aktualizujte svůj způsob platby. Zpracování může trvat až 24 hodin a doba zpracování se může lišit v závislosti na bance nebo způsobu platby.
 free-trial-content-button-update-payment = Aktualizovat platební metodu
-
-# Component - Header
-
 payments-header-help =
-    .title = Nápověda
-    .aria-label = Nápověda
     .alt = Nápověda
+    .aria-label = Nápověda
+    .title = Nápověda
 payments-header-bento =
-    .title = Produkty { -brand-mozilla }
-    .aria-label = Produkty { -brand-mozilla }
     .alt = Logo { -brand-mozilla }
+    .aria-label = Produkty { -brand-mozilla }
+    .title = Produkty { -brand-mozilla }
 payments-header-bento-close =
     .alt = Zavřít
 payments-header-bento-tagline = Další produkty od { -brand-mozilla(case: "gen") }, které chrání vaše soukromí
@@ -406,7 +397,7 @@ payments-header-bento-firefox-relay = { -product-firefox-relay }
 payments-header-bento-vpn = { -product-mozilla-vpn }
 payments-header-bento-made-by-mozilla = Od { -brand-mozilla(case: "gen") }
 payments-header-avatar =
-    .title = Nabídka { -product-mozilla-account(case: "gen", capitalization: "lower") }
+    .title = Nabídka { -product-mozilla-account(capitalization: "lower", case: "gen") }
 payments-header-avatar-icon =
     .alt = Profilový obrázek účtu
 payments-header-avatar-expanded-signed-in-as = Přihlášen(a) jako
@@ -435,8 +426,8 @@ interstitial-offer-button-keep-subscription = Ponechat předplatné
 ##
 
 payments-client-loading-spinner =
-    .aria-label = Načítání…
     .alt = Načítání…
+    .aria-label = Načítání…
 
 ## Payment method management page - Stripe
 

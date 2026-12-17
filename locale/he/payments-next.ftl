@@ -336,18 +336,12 @@ next-coupon-submit = החלה
 
 free-trial-content-trial-expires = תקופת הניסיון החינמית שלך תפוג בתאריך { $date }.
 free-trial-content-trial-cancelled = תקופת הניסיון החינמית שלך בוטלה.
-
-# Charge info strings - with tax, per interval
-
 free-trial-content-charge-info-with-tax-day = יבוצע חיוב של { $amount } + מס בסך { $tax } ליום אחרי שתקופת הניסיון החינמית תסתיים בתאריך { $date }.
 free-trial-content-charge-info-with-tax-week = יבוצע חיוב של { $amount } + מס בסך { $tax } לשבוע אחרי שתקופת הניסיון החינמית תסתיים בתאריך { $date }.
 free-trial-content-charge-info-with-tax-month = יבוצע חיוב של { $amount } + מס בסך { $tax } לחודש אחרי שתקופת הניסיון החינמית תסתיים בתאריך { $date }.
 free-trial-content-charge-info-with-tax-halfyear = יבוצע חיוב של { $amount } + מס בסך { $tax } ל־6 חודשים אחרי שתקופת הניסיון החינמית תסתיים בתאריך { $date }.
 free-trial-content-charge-info-with-tax-year = יבוצע חיוב של { $amount } + מס בסך { $tax } שנה אחרי שתקופת הניסיון החינמית תסתיים בתאריך { $date }.
 free-trial-content-charge-info-with-tax-default = יבוצע חיוב של { $amount } + מס בסך { $tax } אחרי שתקופת הניסיון החינמית תסתיים בתאריך { $date }.
-
-# Charge info strings - no tax, per interval
-
 free-trial-content-charge-info-no-tax-day = יבוצע חיוב של { $amount } ליום אחרי שתקופת הניסיון החינמית תסתיים בתאריך { $date }.
 free-trial-content-charge-info-no-tax-week = יבוצע חיוב של { $amount } לשבוע אחרי שתקופת הניסיון החינמית תסתיים בתאריך { $date }.
 free-trial-content-charge-info-no-tax-month = יבוצע חיוב של { $amount } לחודש אחרי שתקופת הניסיון החינמית תסתיים בתאריך { $date }.
@@ -381,17 +375,14 @@ free-trial-content-link-view-invoice-aria = הצגת חשבונית עבור { $
 free-trial-content-trial-ended = תקופת הניסיון החינמית שלך פגה בתאריך <bold>{ $date }</bold>.
 free-trial-content-could-not-process-payment = לא הצלחנו לעבד את התשלום שלך. יש לעדכן את אמצעי התשלום שלך כדי לשחזר את הגישה. העיבוד עשוי להימשך עד 24 שעות, ומשך הזמן עשוי להשתנות בהתאם לבנק או לאמצעי התשלום.
 free-trial-content-button-update-payment = עדכון אמצעי התשלום
-
-# Component - Header
-
 payments-header-help =
-    .title = עזרה
-    .aria-label = עזרה
     .alt = עזרה
+    .aria-label = עזרה
+    .title = עזרה
 payments-header-bento =
-    .title = מוצרי { -brand-mozilla }
-    .aria-label = מוצרי { -brand-mozilla }
     .alt = הסמל של { -brand-mozilla }
+    .aria-label = מוצרי { -brand-mozilla }
+    .title = מוצרי { -brand-mozilla }
 payments-header-bento-close =
     .alt = סגירה
 payments-header-bento-tagline = מוצרים נוספים מ־{ -brand-mozilla } שמגנים על הפרטיות שלך
@@ -431,8 +422,8 @@ interstitial-offer-button-keep-subscription = להשאיר את המינוי
 ##
 
 payments-client-loading-spinner =
-    .aria-label = בטעינה…
     .alt = בטעינה…
+    .aria-label = בטעינה…
 
 ## Payment method management page - Stripe
 

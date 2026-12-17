@@ -1066,7 +1066,6 @@ page-passkey-add-cancel = Prekliči
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = Ključ za dostop ustvarjen
-page-passkey-add-error-system-v2 = Pri ustvarjanju ključa za dostop je prišlo do težave. Poskusite znova pozneje.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
@@ -1541,7 +1540,6 @@ auth-error-218 = Telefonske številke za obnovitev ni mogoče odstraniti, ker ma
 auth-error-219 = To telefonsko številko je registriralo preveč računov. Poskusite z drugo številko.
 auth-error-224 = Ključa za dostop ni bilo mogoče najti
 auth-error-225 = Ključ za dostop je že registriran
-auth-error-226 = Dosežena je omejitev ključev za dostop
 auth-error-227 = Overjanje s ključem za dostop ni uspelo
 auth-error-228 = Registracija ključa za dostop ni uspela
 auth-error-233 = Če želite ustvariti geslo, nastavite zaklepanje zaslona, PIN, prstni odtis ali prepoznavanje obraza v napravi ali varnostni ključ. Nato poskusite znova.
@@ -1576,69 +1574,20 @@ oauth-error-1000 = Nekaj je šlo narobe. Zaprite ta zavihek in poskusite znova.
 ## Passkey error messages
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
-# User cancelled or dismissed the browser prompt, or the authenticator could not satisfy the options
-passkey-registration-error-not-allowed = Nastavitev ključa za dostop ni uspela ali ni na voljo. Poskusite znova ali izberite drugo metodo.
-# Shown on NotAllowedError when the account already has passkeys (excludeCredentials was sent).
-# Firefox collapses user-cancel and duplicate-authenticator into the same error, but duplicate is
-# the far more likely cause when the user has existing passkeys, so we state it plainly.
-passkey-registration-error-not-allowed-existing = Nastavitev gesla ni na voljo za to napravo. Naprava je že registrirana ali pa je bil postopek nastavitve preklican.
-# The ceremony timed out before the user responded
-passkey-registration-error-timeout = Nastavitev ključa za dostop je bila preklicana. Poskusite znova.
-passkey-registration-canceled-v2 = Nastavitev gesla je potekla ali je bila preklicana.
-# Link label appended after passkey-registration-canceled-v2, opens a SUMO support article.
-passkey-registration-canceled-link = Več o tem
-# Browser or platform does not support passkeys or the requested options (e.g., user verification, discoverable credential).
-passkey-registration-error-not-supported-v2 = Vaš brskalnik ali naprava ne podpira ključev za dostop.
-# Link label appended after passkey-registration-error-not-supported-v2, opens a SUMO support article.
+# Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = Več o tem
-# Generic fallback shown when passkey setup fails for an indeterminate reason.
-# Keep the tone neutral; do not imply the device is unsupported or that the user cancelled.
-# "method" here means an alternative way to create the passkey (e.g. another password manager or security key), not a different account or sign-in option.
-passkey-registration-error-could-not-complete = Nastavitev gesla ni bila končana. Poskusite z drugo metodo ali napravo.
-# Link label appended after passkey-registration-error-could-not-complete, opens a SUMO support article.
+# Link label appended after a passkey setup error message, opens a SUMO support article.
 passkey-registration-error-could-not-complete-link = Več o tem
-# RP ID / origin mismatch, or insecure context (e.g., embedded iframe, wrong domain)
-passkey-registration-error-security = Na tej strani ni mogoče nastaviti gesel. Uporabite varno spletno mesto in poskusite znova.
-# A credential for this RP already exists on the authenticator (excludeCredentials match)
-passkey-registration-error-invalid-state = To geslo je že registrirano. Uporabite ga za prijavo ali dodajanje drugega gesla.
-# Authenticator I/O failure (e.g., security key disconnected mid-ceremony)
-passkey-registration-error-not-readable = Nismo mogli dostopati do overitelja. Poskusite znova ali izberite drugo metodo.
-# Attestation constraints or device-specific restrictions can't be met
-passkey-registration-error-constraint = Nastavitev gesla ni na voljo za to napravo. Poskusite z drugo metodo ali napravo.
-# Catch-all for unexpected errors during registration (TypeError, DataError, EncodingError, OperationError, UnknownError)
-passkey-registration-error-unexpected = Nastavitev gesla ni uspela. Poskusite znova ali izberite drugo metodo.
-# Shown as a warning (not error) banner when a passkey sign-in is cancelled, no passkey is
-# available on this device, or the authenticator can't satisfy the request. Copy stays neutral and
-# points the user to another way to sign in.
+# Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = Prijava z geslom ni mogoča
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
 # passkey; "another sign-in option" means one of the other sign-in methods offered alongside it.
 passkey-authentication-trouble-description = Poskusite znova ali uporabite drugo možnost prijave.
-# Label for the support link in the passkey sign-in trouble message; opens a SUMO article about
-# using passkeys.
+# Label for the support link in passkey sign-in warning and error messages; opens a SUMO article
+# about using passkeys.
 passkey-authentication-trouble-link = Kako uporabljati gesla
-# User cancelled or dismissed the browser prompt, or no passkey is available / verification failed
-passkey-authentication-error-not-allowed = Prijava z geslom je spodletela ali pa je nedosegljiva. Poskusite znova ali izberite drugo metodo.
-# User already registered a device
-passkey-authentication-error-not-allowed-existing = Nastavitev gesla ni na voljo za to napravo. Poskusite znova ali izberite drug način.
-# The ceremony timed out before the user responded
-passkey-authentication-error-timeout = Časovna omejitev za zahtevanje gesla je potekla. Prosimo, poskusite znova.
 # Shown in a warning (not error) banner when the passkey sign-in ceremony times out.
 passkey-authentication-error-timeout-v2 = Čas za prijavo z geslom je potekel. Poskusite znova.
-# Browser or platform does not support passkeys
-passkey-authentication-error-not-supported-v2 = Vaš brskalnik ali naprava ne podpira ključev za dostop.
-# RP ID / origin mismatch, or insecure context (e.g., embedded iframe)
-passkey-authentication-error-security = Gesli na tej strani ni mogoče uporabiti. Preverite, ali ste na pravem varnem spletnem mestu, in poskusite znova.
-# Unexpected credential state during authentication
-passkey-authentication-error-invalid-state = Pri uporabi ključa za dostop je prišlo do napake. Poskusite znova ali uporabite drug način prijave.
-# Authenticator I/O failure (e.g., security key disconnected mid-ceremony)
-passkey-authentication-error-not-readable = Nismo mogli dostopati do overitelja. Poskusite znova ali uporabite drug način prijave.
-# Catch-all for unexpected errors during authentication (TypeError, DataError, EncodingError, ConstraintError, OperationError, UnknownError)
-passkey-authentication-error-unexpected = Nekaj je šlo narobe. Poskusite znova ali izberite drug način prijave.
-# Server returned 404 PASSKEY_NOT_FOUND — the assertion was for a credential
-# that no longer exists on the account (e.g., the user deleted the passkey
-# from their account but the authenticator still has the credential).
-passkey-authentication-error-not-found = Ključ za dostop ni prepoznan. Uporabite drug način prijave.
 
 ## Connect Another Device page
 

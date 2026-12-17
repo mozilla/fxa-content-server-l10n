@@ -345,18 +345,12 @@ next-coupon-submit = Nałožić
 
 free-trial-content-trial-expires = Waš darmotny testowy čas { $date } spadnje.
 free-trial-content-trial-cancelled = Waš darmotny testowy čas je so wupowědźił.
-
-# Charge info strings - with tax, per interval
-
 free-trial-content-charge-info-with-tax-day = Po kóncu darmotneho testoweho časa  { $date } so wam suma { $amount } + { $tax } dawka na dźeń wobličuje.
 free-trial-content-charge-info-with-tax-week = Po kóncu darmotneho testoweho časa  { $date } so wam suma { $amount } + { $tax } dawka na tydźeń wobličuje.
 free-trial-content-charge-info-with-tax-month = Po kóncu darmotneho testoweho časa  { $date } so wam suma { $amount } + { $tax } dawka na měsac wobličuje.
 free-trial-content-charge-info-with-tax-halfyear = Po kóncu darmotneho testoweho časa  { $date } so wam suma { $amount } + { $tax } dawka kóžde šěsć měsacow wobličuje.
 free-trial-content-charge-info-with-tax-year = Po kóncu darmotneho testoweho časa  { $date } so wam suma { $amount } + { $tax } dawka na lěto wobličuje.
 free-trial-content-charge-info-with-tax-default = Po kóncu darmotneho testoweho časa  { $date } so wam suma { $amount } + { $tax } dawka wobličuje.
-
-# Charge info strings - no tax, per interval
-
 free-trial-content-charge-info-no-tax-day = Po kóncu darmotneho testoweho časa  { $date } so wam suma { $amount } na dźeń wobličuje.
 free-trial-content-charge-info-no-tax-week = Po kóncu darmotneho testoweho časa  { $date } so wam suma { $amount } na tydźeń wobličuje.
 free-trial-content-charge-info-no-tax-month = Po kóncu darmotneho testoweho časa  { $date } so wam suma { $amount } na měsac wobličuje.
@@ -390,17 +384,14 @@ free-trial-content-link-view-invoice-aria = Zličbowanku za { $productName } wob
 free-trial-content-trial-ended = Waš darmotny test je <bold>{ $date }</bold> spadnył.
 free-trial-content-could-not-process-payment = Njemóžachmy waše płaćenje předźěłać. Aktualizujće swoju płaćensku metodu, zo byšće přistup wobnowił. Předźěłanje móže do 24 hodźin trać a móže po bance abo płaćenskej metodźe wariěrować.
 free-trial-content-button-update-payment = Płaćensku metodu aktualizować
-
-# Component - Header
-
 payments-header-help =
-    .title = Pomoc
-    .aria-label = Pomoc
     .alt = Pomoc
+    .aria-label = Pomoc
+    .title = Pomoc
 payments-header-bento =
-    .title = Produkty { -brand-mozilla }
-    .aria-label = Produkty { -brand-mozilla }
     .alt = Logo { -brand-mozilla }
+    .aria-label = Produkty { -brand-mozilla }
+    .title = Produkty { -brand-mozilla }
 payments-header-bento-close =
     .alt = Začinić
 payments-header-bento-tagline = Dalše produkty wot { -brand-mozilla }, kotrež wašu priwatnosć škitaja
@@ -411,7 +402,7 @@ payments-header-bento-firefox-relay = { -product-firefox-relay }
 payments-header-bento-vpn = { -product-mozilla-vpn }
 payments-header-bento-made-by-mozilla = Wot { -brand-mozilla } wuwity
 payments-header-avatar =
-    .title = Meni { -product-mozilla-account(case: "gen", capitalization: "lower") }
+    .title = Meni { -product-mozilla-account(capitalization: "lower", case: "gen") }
 payments-header-avatar-icon =
     .alt = Kontowy profilowy wobraz
 payments-header-avatar-expanded-signed-in-as = Přizjewjeny jako
@@ -440,8 +431,8 @@ interstitial-offer-button-keep-subscription = Abonement wobchować
 ##
 
 payments-client-loading-spinner =
-    .aria-label = Začituje so…
     .alt = Začituje so…
+    .aria-label = Začituje so…
 
 ## Payment method management page - Stripe
 

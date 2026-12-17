@@ -342,18 +342,12 @@ next-coupon-submit = Alkalmaz
 
 free-trial-content-trial-expires = Az ingyenes próbaidőszak lejár: { $date }.
 free-trial-content-trial-cancelled = Az ingyenes próbaidőszak le lett mondva.
-
-# Charge info strings - with tax, per interval
-
 free-trial-content-charge-info-with-tax-day = Napi { $amount } + { $tax } adó összeg lesz kiszámlázva az ingyenes próbaidőszak vége után: { $date }.
 free-trial-content-charge-info-with-tax-week = Heti { $amount } + { $tax } adó összeg lesz kiszámlázva az ingyenes próbaidőszak vége után: { $date }.
 free-trial-content-charge-info-with-tax-month = Havi { $amount } + { $tax } adó összeg lesz kiszámlázva az ingyenes próbaidőszak vége után: { $date }.
 free-trial-content-charge-info-with-tax-halfyear = Hat havonta { $amount } + { $tax } adó összeg lesz kiszámlázva az ingyenes próbaidőszak vége után: { $date }.
 free-trial-content-charge-info-with-tax-year = Évi { $amount } + { $tax } adó összeg lesz kiszámlázva az ingyenes próbaidőszak vége után: { $date }.
 free-trial-content-charge-info-with-tax-default = { $amount } + { $tax } adó összeg lesz kiszámlázva az ingyenes próbaidőszak vége után: { $date }.
-
-# Charge info strings - no tax, per interval
-
 free-trial-content-charge-info-no-tax-day = Napi { $amount } lesz kiszámlázva az ingyenes próbaidőszak vége után: { $date }.
 free-trial-content-charge-info-no-tax-week = Heti { $amount } lesz kiszámlázva az ingyenes próbaidőszak vége után: { $date }.
 free-trial-content-charge-info-no-tax-month = Havi { $amount } lesz kiszámlázva az ingyenes próbaidőszak vége után: { $date }.
@@ -387,17 +381,14 @@ free-trial-content-link-view-invoice-aria = { $productName } számla megtekinté
 free-trial-content-trial-ended = Az ingyenes próbaidőszak ekkor ért véget: <bold>{ $date }</bold>.
 free-trial-content-could-not-process-payment = Nem tudtuk feldolgozni a fizetését. Frissítse a fizetési módot a hozzáférés helyreállításához. A feldolgozás akár 24 órát is igénybe vehet, amely bankonként és fizetési módonként változhat.
 free-trial-content-button-update-payment = Fizetési mód frissítése
-
-# Component - Header
-
 payments-header-help =
-    .title = Súgó
-    .aria-label = Súgó
     .alt = Súgó
+    .aria-label = Súgó
+    .title = Súgó
 payments-header-bento =
-    .title = { -brand-mozilla } termékek
-    .aria-label = { -brand-mozilla } termékek
     .alt = { -brand-mozilla } logó
+    .aria-label = { -brand-mozilla } termékek
+    .title = { -brand-mozilla } termékek
 payments-header-bento-close =
     .alt = Bezárás
 payments-header-bento-tagline = A { -brand-mozilla } további termékei, amelyek védik a magánszféráját
@@ -437,8 +428,8 @@ interstitial-offer-button-keep-subscription = Előfizetés megtartása
 ##
 
 payments-client-loading-spinner =
-    .aria-label = Betöltés…
     .alt = Betöltés…
+    .aria-label = Betöltés…
 
 ## Payment method management page - Stripe
 

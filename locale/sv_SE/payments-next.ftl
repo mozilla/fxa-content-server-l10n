@@ -340,18 +340,12 @@ next-coupon-submit = Tillämpa
 
 free-trial-content-trial-expires = Din kostnadsfria provperiod upphör { $date }.
 free-trial-content-trial-cancelled = Din kostnadsfria provperiod har avbrutits.
-
-# Charge info strings - with tax, per interval
-
 free-trial-content-charge-info-with-tax-day = Du kommer att debiteras { $amount } + { $tax } skatt per dag efter att den kostnadsfria provperioden upphör den { $date }.
 free-trial-content-charge-info-with-tax-week = Du kommer att debiteras { $amount } + { $tax } skatt per vecka efter att den kostnadsfria provperioden upphör den { $date }.
 free-trial-content-charge-info-with-tax-month = Du kommer att debiteras { $amount } + { $tax } skatt per månad efter att den kostnadsfria provperioden upphör den { $date }.
 free-trial-content-charge-info-with-tax-halfyear = Du kommer att debiteras { $amount } + { $tax } skatt var sjätte månad efter att den kostnadsfria provperioden upphör den { $date }.
 free-trial-content-charge-info-with-tax-year = Du kommer att debiteras { $amount } + { $tax } skatt per år efter att den kostnadsfria provperioden upphör den { $date }.
 free-trial-content-charge-info-with-tax-default = Du kommer att debiteras { $amount } + { $tax } skatt efter att den kostnadsfria provperioden upphör den { $date }.
-
-# Charge info strings - no tax, per interval
-
 free-trial-content-charge-info-no-tax-day = Du debiteras { $amount } per dag efter att den kostnadsfria provperioden upphör den { $date }.
 free-trial-content-charge-info-no-tax-week = Du debiteras { $amount } per vecka efter att den kostnadsfria provperioden upphör den { $date }.
 free-trial-content-charge-info-no-tax-month = Du debiteras { $amount } per månad efter att den kostnadsfria provperioden upphör den { $date }.
@@ -385,17 +379,14 @@ free-trial-content-link-view-invoice-aria = Visa faktura för { $productName }
 free-trial-content-trial-ended = Din kostnadsfria provperiod upphörde den <bold>{ $date }</bold>.
 free-trial-content-could-not-process-payment = Vi kunde inte behandla din betalning. Uppdatera din betalningsmetod för att återställa åtkomsten. Bearbetningen kan ta upp till 24 timmar och kan variera beroende på bank eller betalningsmetod.
 free-trial-content-button-update-payment = Uppdatera betalningsmetod
-
-# Component - Header
-
 payments-header-help =
-    .title = Hjälp
-    .aria-label = Hjälp
     .alt = Hjälp
+    .aria-label = Hjälp
+    .title = Hjälp
 payments-header-bento =
-    .title = { -brand-mozilla } produkter
-    .aria-label = { -brand-mozilla } produkter
     .alt = { -brand-mozilla } logotyp
+    .aria-label = { -brand-mozilla } produkter
+    .title = { -brand-mozilla } produkter
 payments-header-bento-close =
     .alt = Stäng
 payments-header-bento-tagline = Fler produkter från { -brand-mozilla } som skyddar din integritet
@@ -435,8 +426,8 @@ interstitial-offer-button-keep-subscription = Behåll prenumeration
 ##
 
 payments-client-loading-spinner =
-    .aria-label = Laddar…
     .alt = Laddar…
+    .aria-label = Laddar…
 
 ## Payment method management page - Stripe
 

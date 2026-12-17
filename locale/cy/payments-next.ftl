@@ -340,18 +340,12 @@ next-coupon-submit = Gosod
 
 free-trial-content-trial-expires = Daw eich profi am ddim i ben ar { $date }.
 free-trial-content-trial-cancelled = Mae eich profi am ddim wedi'i ddiddymu.
-
-# Charge info strings - with tax, per interval
-
 free-trial-content-charge-info-with-tax-day = Bydd { $amount } + { $tax } o dreth yn cael ei godi arnoch y diwrnod ar ôl i'r profi am ddim ddod i ben ar { $date }.
 free-trial-content-charge-info-with-tax-week = Bydd { $amount } + { $tax } o dreth yn cael ei godi arnoch yr wythnos ar ôl i'r profi am ddim ddod i ben ar { $date }.
 free-trial-content-charge-info-with-tax-month = Bydd { $amount } + { $tax } o dreth yn cael ei godi arnoch y mis ar ôl i'r profi am ddim ddod i ben ar { $date }.
 free-trial-content-charge-info-with-tax-halfyear = Bydd { $amount } + { $tax } o dreth yn cael ei godi arnoch bob chwe mis ar ôl i'r profi am ddim ddod i ben ar { $date }.
 free-trial-content-charge-info-with-tax-year = Bydd { $amount } + { $tax } o dreth y flwyddyn yn cael ei godi arnoch ar ôl i'r profi am ddim ddod i ben ar { $date }.
 free-trial-content-charge-info-with-tax-default = Bydd { $amount } + { $tax } o dreth yn cael ei godi arnoch ar ôl i'r profi am ddim ddod i ben ar { $date }.
-
-# Charge info strings - no tax, per interval
-
 free-trial-content-charge-info-no-tax-day = Bydd { $amount } yn cael ei godi arnoch y diwrnod ar ôl i'r profi am ddim ddod i ben ar { $date }.
 free-trial-content-charge-info-no-tax-week = Bydd { $amount } yn cael ei godi arnoch yr wythnos ar ôl i'r profi am ddim ddod i ben ar { $date }.
 free-trial-content-charge-info-no-tax-month = Bydd { $amount } yn cael ei godi arnoch y mis ar ôl i'r profi am ddim ddod i ben ar { $date }.
@@ -385,17 +379,14 @@ free-trial-content-link-view-invoice-aria = Gweld anfoneb { $productName }
 free-trial-content-trial-ended = Daeth eich profi am ddim i ben ar <bold>{ $date }</bold>.
 free-trial-content-could-not-process-payment = Doedd dim modd brosesu eich taliad. Diweddarwch eich dull talu i adfer mynediad. Gall prosesu gymryd hyd at 24 awr a gall amrywio yn ôl banc neu ddull talu.
 free-trial-content-button-update-payment = Diweddaru'r dull talu
-
-# Component - Header
-
 payments-header-help =
-    .title = Cymorth
-    .aria-label = Cymorth
     .alt = Cymorth
+    .aria-label = Cymorth
+    .title = Cymorth
 payments-header-bento =
-    .title = Cynnyrch { -brand-mozilla }
-    .aria-label = Cynnyrch { -brand-mozilla }
     .alt = Logo { -brand-mozilla }
+    .aria-label = Cynnyrch { -brand-mozilla }
+    .title = Cynnyrch { -brand-mozilla }
 payments-header-bento-close =
     .alt = Cau
 payments-header-bento-tagline = Rhagor o gynnyrch { -brand-mozilla } sy'n diogelu'ch preifatrwydd
@@ -435,8 +426,8 @@ interstitial-offer-button-keep-subscription = Cadw'r tanysgrifiad
 ##
 
 payments-client-loading-spinner =
-    .aria-label = Yn Llwytho…
     .alt = Yn Llwytho…
+    .aria-label = Yn Llwytho…
 
 ## Payment method management page - Stripe
 
