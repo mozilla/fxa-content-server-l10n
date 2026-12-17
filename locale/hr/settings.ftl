@@ -3,6 +3,12 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Badge component
+## A small inline label for a short status or descriptor.
+
+# Label of a badge that marks a feature as in beta
+badge-beta = Beta
+
 ## Banner component
 
 resend-code-success-banner-heading = Na tvoju e-mail adresu je poslan novi kod.
