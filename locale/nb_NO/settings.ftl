@@ -1718,6 +1718,12 @@ inline-recovery-key-setup-create-page-title = Opprett en kontogjenopprettingsnø
 # Browser tab title for the page where the user downloads their account recovery key.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 inline-recovery-key-setup-download-page-title = Last ned kontogjenopprettingsnøkkelen
+# Browser tab title for the page where the user saves their backup authentication codes.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-download-codes-page-title = Lagre reservekodene dine
+# Browser tab title for the page where the user confirms one of their backup authentication codes.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-confirm-code-page-title = Bekreft en reservekode
 
 ## InlineTotpSetup page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
@@ -2283,7 +2289,7 @@ confirm-backup-code-reset-password-instruction = Skriv inn en av engangskodene d
 confirm-backup-code-reset-password-locked-out-link = Er du utestengt?
 # Browser tab title for the page where the user enters a backup authentication code to reset their password.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-confirm-backup-code-reset-password-page-title = Tilbakestill passord med en sikkerhetskode
+confirm-backup-code-reset-password-page-title = Nullstill passordet med en reservekode
 
 ## Confirm Reset Password With Code
 
@@ -2383,6 +2389,9 @@ reset-password-complete-recovery-key-download-info =
 server-error-heading = Feil 500
 server-error-description = Oi da, noe gikk galt. Vi har fått beskjed om problemet og skal jobbe med å løse det.
 server-error-home-button = Hjem
+# Browser tab title for the page shown when the server fails to handle a request.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+server-error-page-title = Serverfeil
 
 ## CompleteSignin component
 
@@ -2547,6 +2556,9 @@ signin-recovery-code-required-error = Reserve-autentiseringskode påkrevd
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-recovery-code-use-phone-failure = Det oppstod et problem da en kode skulle sendes til gjenopprettingstelefonen din
 signin-recovery-code-use-phone-failure-description = Prøv igjen senere.
+# Browser tab title for the page where the user enters a backup authentication code to sign in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-recovery-code-page-title = Logg inn med en reservekode
 
 ## SigninRecoveryPhone page
 
