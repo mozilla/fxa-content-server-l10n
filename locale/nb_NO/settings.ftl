@@ -343,6 +343,9 @@ signin-link-damaged-header = Bekreftelseslenken er skadet
 # The user followed a link to report an invalid signin attempt that was received by email
 # but the link was damaged (for example mistyped or broken by the email client).
 report-signin-link-damaged-header = Ødelagt lenke
+# Browser tab title for the page shown when the user followed a link to report an unauthorized sign-in, but the link was damaged.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+report-signin-link-damaged-page-title = Rapporter ødelagt lenke
 # The user followed a link received by email, but the link was damaged.
 reset-pwd-link-damaged-message = Lenken du klikket på mangler noen tegn, og kan ha blitt forandret av e-postklienten. Sjekk at du kopierte riktig, og prøv igjen.
 
@@ -366,6 +369,9 @@ locale-toggle-select-label = Velg språk
 locale-toggle-browser-default = Nettleser-standard
 # Users will see this heading when the URL or network request is malformed, e.g. a query parameter is required and is invalid
 error-bad-request = Ugyldig forespørsel
+# Browser tab title for the page shown when the URL or network request is malformed, e.g. a required query parameter is invalid.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+error-bad-request-page-title = Ugyldig forespørsel
 
 ## PairUnsupportedHint - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device when they open the pairing link
@@ -447,6 +453,15 @@ ready-continue = Fortsett
 sign-in-complete-header = Innlogging bekreftet
 sign-up-complete-header = Konto bekreftet
 primary-email-verified-header = Primær e-postadresse bekreftet
+# Browser tab title for the page confirming the user’s sign-in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+sign-in-complete-page-title = Innlogging bekreftet
+# Browser tab title for the page confirming the user’s new account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+sign-up-complete-page-title = Konto bekreftet
+# Browser tab title for the page confirming the user’s primary email address.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+primary-email-verified-page-title = Primær e-postadresse bekreftet
 
 ## Users see this view when they are generating a new account recovery key
 ## This screen displays the generated key and allows users to download or copy the key
@@ -606,6 +621,10 @@ dc-learn-more = Les mer
 
 ## Synced data row
 
+dc-subheader-synced-data = Synkroniserte data
+# <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
+dc-synced-data-content = Slett synkroniserte data som er lagret på { -brand-mozilla } sine servere. Dette vil ikke automatisk slette data på enhetene dine eller slå av synkronisering. For å behandle hva som synkroniseres på denne enheten, <accountSettingsLink>gå til «Konto og synkroniser»</accountSettingsLink> i { -brand-firefox } Innstillinger.
+dc-synced-data-delete-button = Slett synkroniserte data
 drop-down-menu-title-2 = { -product-mozilla-account }-meny
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
@@ -616,6 +635,30 @@ drop-down-menu-sign-out-error-2 = Beklager, det oppstod et problem med å logge 
 ## Flow Container
 
 flow-container-back = Tilbake
+
+## Delete synced data flow, step 1: confirm password
+
+delete-sync-data-step-1 = Trinn 1 av 2
+delete-sync-data-confirm-pwd-heading = Skriv inn passordet ditt på nytt av sikkerhetshensyn
+delete-sync-data-confirm-pwd-input-label = Skriv inn passordet
+delete-sync-data-confirm-pwd-submit-button = Fortsett
+
+## Delete synced data flow, step 2: confirm deletion and choose devices to sign out of
+
+delete-sync-data-step-2 = Trinn 2 av 2
+delete-sync-data-heading = Slette synkroniserte data?
+delete-sync-data-content = Dette sletter de synkroniserte dataene dine fra serverne til { -brand-mozilla }, ikke fra enhetene dine. Hvis synkronisering er aktivert, synkroniseres dataene dine tilbake til serverne til { -brand-mozilla }. Synkronisering fortsetter uansett hvor du er logget på.
+# $deviceName (String) - the name of the device the user is currently using
+delete-sync-data-this-device = { $deviceName } (denne enheten)
+# Shown in place of a device name when the device didn't report one
+delete-sync-data-unknown-device = Ukjent enhet
+# Heading above the list of devices the user can choose to sign out of
+delete-sync-data-sign-out-heading = Logg ut for å stoppe synkronisering av data
+# Shown beside a device the user checked to sign out of
+delete-sync-data-sign-out-badge = Logg ut
+delete-sync-data-cancel = Avbryt
+delete-sync-data-delete = Slett
+delete-sync-data-delete-and-sign-out = Slett og logg ut
 
 ## FlowRecoveryKeyConfirmPwd - Second view in the PageRecoveryKeyCreate flow
 ## Users see this view when they are generating a new account recovery key
@@ -828,6 +871,8 @@ modal-mfa-protected-confirm-button = Bekreft
 modal-mfa-protected-code-expired = Har koden utløpt?
 # Link to resend a new code to the user's email.
 modal-mfa-protected-resend-code-link = Send ny kode på e-post.
+# Error shown when the code is correct but the device clock is too far ahead of the server time.
+modal-mfa-protected-clock-skew-error = Klokken på enheten din er feil. Korriger dato og klokkeslett på enheten, og prøv deretter på nytt.
 
 ## Modal Verify Session
 
@@ -976,6 +1021,12 @@ delete-account-password-input =
     .label = Skriv inn passord
 delete-account-cancel-button = Avbryt
 delete-account-delete-button-2 = Slett
+
+## Delete synced data flow
+## Reached from the "Synced data" row in Settings > Data Collection and Use.
+
+delete-sync-data-page-title = Slett synkroniserte data
+delete-sync-data-back-button-title = Tilbake til innstillinger
 
 ## Display name page
 
