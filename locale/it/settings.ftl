@@ -9,7 +9,7 @@
 # Label of a badge that marks a feature as in beta
 badge-beta = Beta
 # Label of a badge that marks a feature as new
-badge-new = Nuovo
+badge-new = Novità
 
 ## Banner component
 
@@ -1522,7 +1522,7 @@ auth-error-219 = Questo numero di telefono è stato registrato con troppi accoun
 auth-error-224 = Passkey non trovata
 auth-error-225 = Passkey già registrata
 # "one" means one of the user's existing passkeys, which they can delete in account settings.
-auth-error-226-2 = Raggiunto il limite di passkey. Eliminane uno per crearne un altro.
+auth-error-226-2 = Hai raggiunto il limite di passkey. Eliminane una per crearne un'altra.
 auth-error-227 = Autenticazione con passkey non riuscita
 auth-error-228 = Registrazione passkey non riuscita
 auth-error-233 = Per creare una passkey, configura un blocco schermo, un PIN, l’impronta digitale o il riconoscimento facciale sul tuo dispositivo o sulla chiave di sicurezza. Poi riprova.
@@ -1558,7 +1558,7 @@ oauth-error-1000 = Si è verificato un problema. Chiudi questa scheda e riprova.
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
 # Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
-passkey-registration-canceled-v3 = Configurazione passkey annullata. Riprova.
+passkey-registration-canceled-v3 = Configurazione della passkey annullata. Riprova.
 # Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
 # Also shown as an error when the authenticator stopped responding partway through setup.
 passkey-registration-error-try-again = Impossibile completare la configurazione della passkey. Riprova.
@@ -1568,7 +1568,7 @@ passkey-registration-error-try-again = Impossibile completare la configurazione 
 # device or password manager already holds for the account.
 passkey-registration-error-not-allowed-existing-v2 = Impossibile completare la configurazione della passkey. Questa passkey potrebbe essere già registrata.
 # Shown as a warning when the browser prompt was left open until it expired.
-passkey-registration-error-timeout-v2 = Timeout configurazione passkey scaduto. Riprova.
+passkey-registration-error-timeout-v2 = Tempo scaduto per la configurazione della passkey. Riprova.
 # Shown before setup starts, when the browser reports no passkey support.
 # "may" expresses uncertainty, not permission.
 passkey-registration-error-not-supported-v3 = Il browser o il dispositivo in uso potrebbero non supportare le passkey.
@@ -1602,7 +1602,7 @@ passkey-authentication-error-not-supported-v3 = Il browser o il dispositivo in u
 # Shown when the passkey the user picked no longer exists on their account
 # (for example, they deleted it in account settings but it is still on their device).
 # "method" means another sign-in option on the page, such as a password.
-passkey-authentication-error-not-found-v2 = Chiave di accesso non riconosciuta. Prova ad accedere con un metodo diverso.
+passkey-authentication-error-not-found-v2 = Passkey non riconosciuta. Prova ad accedere con un altro metodo.
 
 ## Connect Another Device page
 
