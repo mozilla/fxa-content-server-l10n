@@ -3,6 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Badge component
+## A small inline label for a short status or descriptor.
+
+# Label of a badge that marks a feature as in beta
+badge-beta = Beta
+# Label of a badge that marks a feature as new
+badge-new = Nowy
+
 ## Banner component
 
 resend-code-success-banner-heading = Nowy kod jo se pósłał na wašu e-mailowu adresu.
@@ -1066,6 +1074,7 @@ page-passkey-add-cancel = Pśetergnuś
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = Gronidłowy kluc jo se napórał
+page-passkey-add-error-system-v3 = Konfiguracija gronidłowego kluca njedajo se dokóńcyś. Wopytajśo pózdźej hyšći raz.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
@@ -1438,6 +1447,8 @@ se-remove-email =
 se-refresh-email =
     .title = E-mailowu adresu aktualizěrowaś
 se-unverified-2 = njewobkšuśony
+# Badge shown next to a secondary email that is not confirmed yet
+se-unverified-3 = Njewobkšuśony
 se-resend-code-2 =
     Wobkšuśenje trjebne. <button>Sćelśo wobkšuśeński kod znowego</button>,
     jolic njejo we wašom zarědniku dochada pósta abo w spamowem zarědniku.
@@ -1540,6 +1551,8 @@ auth-error-218 = Njejo móžno wótnowjeński telefon wótwónoźeś, awtentifik
 auth-error-219 = Toś ten telefonowy numer jo se zregistrěrował z pśewjele kontami. Pšosym wopytajśo drugi numer.
 auth-error-224 = Gronidłowy kluc njejo se namakał
 auth-error-225 = Gronidłowy kluc jo južo zregistrěrowany
+# "one" means one of the user's existing passkeys, which they can delete in account settings.
+auth-error-226-2 = Limit za gronidłowe kluce jo dojśpity. Wulašujśo jaden, aby drugi napórał.
 auth-error-227 = Awtentifikacija gronidłowego kluca njejo se raźiła
 auth-error-228 = Registracija gronidłowego kluca njejo se raźiła
 auth-error-233 = Aby gronidłowy kluc napórał, konfigurěrujśo zawěru wobrazowki, PIN, palcowy wótśišć abo woblicowe spóznaśe na swójom rěźe abo wěstotnem klucu. Wopytajśo pón hyšći raz.
@@ -1574,10 +1587,31 @@ oauth-error-1000 = Něco njejo se raźiło. Pšosym zacyńśo toś ten rejtarik 
 ## Passkey error messages
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
+# Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
+passkey-registration-canceled-v3 = Konfiguracija gronidłowego kluca jo se pśetergnuła. Wopytajśo hyšći raz.
+# Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
+# Also shown as an error when the authenticator stopped responding partway through setup.
+passkey-registration-error-try-again = Konfiguracija gronidłowego kluca njedajo se dokóńcyś. Wopytajśo pózdźej.
+# Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
+# report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-not-allowed-existing-v2 = Konfiguracija gronidłowego kluca njedajo se dokóńcyś. Toś ten gronidłowy kluc jo snaź južo zregistrěrowany.
+# Shown as a warning when the browser prompt was left open until it expired.
+passkey-registration-error-timeout-v2 = Konfiguracija gronidłowego kluca jo pśekšocyła cas. Wopytajśo hyšći raz.
+# Shown before setup starts, when the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-registration-error-not-supported-v3 = Waš wobglědowak abo rěd gronidłowy kluce snaź njepódpěra.
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = Dalšne informacije
+# Shown when passkey setup fails and retrying is unlikely to help.
+passkey-registration-error-could-not-complete-v2 = Konfiguracija gronidłowego kluca njedajo se dokóńcyś.
 # Link label appended after a passkey setup error message, opens a SUMO support article.
 passkey-registration-error-could-not-complete-link = Dalšne informacije
+# Shown when this device already holds a passkey for this account.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-invalid-state-v2 = Konfiguracija gronidłowego kluca njedajo se dokóńcyś. Toś ten gronidłowy kluc jo južo zregistrěrowany.
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = Pśizjawjenje z gronidłowym klucom njejo móžne
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the

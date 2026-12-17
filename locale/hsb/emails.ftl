@@ -278,7 +278,7 @@ postAddPasskey-action = Konto rjadować
 postAddPassword-subject = Hesło je so wutworiło
 postAddPassword-preview = Móžeće so nětko ze swojim hesłom přizjewić
 postAddPassword-title = Sće hesło wutworił
-postAddPassword-description = Móžeće jo nětko swoje hesło wužiwać, zo byšće so pola swojeho konta { -product-mozilla-account } přizjewił.
+postAddPassword-description = Móžeće nětko swoje hesło wužiwać, zo byšće so pola swojeho konta { -product-mozilla-account } přizjewił.
 # Colon is followed by user device info on a separate line (e.g., "Firefox Nightly on Mac OSX 10.11")
 postAddPassword-requested-from = Sće to požadał wot:
 postAddPassword-action = Konto rjadować

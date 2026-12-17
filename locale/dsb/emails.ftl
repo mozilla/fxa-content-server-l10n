@@ -278,6 +278,10 @@ postAddPasskey-action = Konto zastojaś
 postAddPassword-subject = Gronidło jo se napórało
 postAddPassword-preview = Móžośo se něnto ze swójim gronidłom pśizjawiś
 postAddPassword-title = Sćo napórał gronidło
+postAddPassword-description = Móžośo něnto swójo gronidło wužywaś, aby se pla wašogo konta { -product-mozilla-account } pśizjawił.
+# Colon is followed by user device info on a separate line (e.g., "Firefox Nightly on Mac OSX 10.11")
+postAddPassword-requested-from = Sćo póžedał to wót:
+postAddPassword-action = Konto zastojaś
 postAddRecoveryPhone-subject = Wótnowjeński telefon pśidany
 postAddRecoveryPhone-preview = Konto se pśez dwójokšacowu awtentifikaciju šćita
 postAddRecoveryPhone-title-v2 = Sćo pśidał numer wótnowjeńskego telefona
