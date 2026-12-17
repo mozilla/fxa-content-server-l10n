@@ -273,6 +273,13 @@ postAddPasskey-sync-note = Upozorňujeme, že pro přístup k vašim synchronizo
 postAddPasskey-learn-more = Zjistit více
 postAddPasskey-requested-from = Požádali jste o to z:
 postAddPasskey-action = Správa účtu
+postAddPassword-subject = Heslo vytvořeno
+postAddPassword-preview = Nyní se můžete přihlašovat svým heslem
+postAddPassword-title = Vytvořili jste heslo
+postAddPassword-description = Nyní se můžete ke svému { -product-mozilla-account } přihlašovat pomocí hesla.
+# Colon is followed by user device info on a separate line (e.g., "Firefox Nightly on Mac OSX 10.11")
+postAddPassword-requested-from = Vyžádali jste o to z:
+postAddPassword-action = Správa účtu
 postAddRecoveryPhone-subject = Telefon pro obnovení byl přidán
 postAddRecoveryPhone-preview = Účet chráněn pomocí dvoufázového ověřování
 postAddRecoveryPhone-title-v2 = Přidali jste telefonní číslo pro obnovení

@@ -3,6 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Badge component
+## A small inline label for a short status or descriptor.
+
+# Label of a badge that marks a feature as in beta
+badge-beta = Beta
+# Label of a badge that marks a feature as new
+badge-new = Nuovo
+
 ## Banner component
 
 resend-code-success-banner-heading = È stato inviato un nuovo codice alla tua email.
@@ -1052,6 +1060,7 @@ page-passkey-add-cancel = Annulla
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = Passkey creata
+page-passkey-add-error-system-v3 = Impossibile completare la configurazione della passkey. Riprova più tardi.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
@@ -1414,6 +1423,8 @@ se-remove-email =
 se-refresh-email =
     .title = Aggiorna l’email
 se-unverified-2 = non confermato
+# Badge shown next to a secondary email that is not confirmed yet
+se-unverified-3 = Non confermato
 se-resend-code-2 = Da confermare. <button>Invia di nuovo il codice di conferma</button> se non lo trovi nella casella di posta in arrivo o nello spam.
 # Button to make secondary email the primary
 se-make-primary = Rendi principale
@@ -1510,6 +1521,8 @@ auth-error-218 = Impossibile rimuovere il telefono per il recupero dell’accoun
 auth-error-219 = Questo numero di telefono è stato registrato con troppi account. Prova con un numero diverso.
 auth-error-224 = Passkey non trovata
 auth-error-225 = Passkey già registrata
+# "one" means one of the user's existing passkeys, which they can delete in account settings.
+auth-error-226-2 = Raggiunto il limite di passkey. Eliminane uno per crearne un altro.
 auth-error-227 = Autenticazione con passkey non riuscita
 auth-error-228 = Registrazione passkey non riuscita
 auth-error-233 = Per creare una passkey, configura un blocco schermo, un PIN, l’impronta digitale o il riconoscimento facciale sul tuo dispositivo o sulla chiave di sicurezza. Poi riprova.
@@ -1544,10 +1557,35 @@ oauth-error-1000 = Si è verificato un problema. Chiudi questa scheda e riprova.
 ## Passkey error messages
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
+# Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
+passkey-registration-canceled-v3 = Configurazione passkey annullata. Riprova.
+# Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
+# Also shown as an error when the authenticator stopped responding partway through setup.
+passkey-registration-error-try-again = Impossibile completare la configurazione della passkey. Riprova.
+# Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
+# report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-not-allowed-existing-v2 = Impossibile completare la configurazione della passkey. Questa passkey potrebbe essere già registrata.
+# Shown as a warning when the browser prompt was left open until it expired.
+passkey-registration-error-timeout-v2 = Timeout configurazione passkey scaduto. Riprova.
+# Shown before setup starts, when the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-registration-error-not-supported-v3 = Il browser o il dispositivo in uso potrebbero non supportare le passkey.
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = Ulteriori informazioni
+# Shown when passkey setup fails and retrying is unlikely to help.
+passkey-registration-error-could-not-complete-v2 = Impossibile completare la configurazione della passkey.
 # Link label appended after a passkey setup error message, opens a SUMO support article.
 passkey-registration-error-could-not-complete-link = Ulteriori informazioni
+# Shown when this device already holds a passkey for this account.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-invalid-state-v2 = Impossibile completare la configurazione della passkey. Questa passkey è già registrata.
+# Shown when the chosen authenticator (for example, a security key or password manager) can’t meet the passkey requirements.
+# "Authenticator" means whatever stores the passkey (a device, security key, or password manager),
+# not an authenticator app that generates two-step authentication codes.
+passkey-registration-error-constraint-v2 = Impossibile completare la configurazione della passkey. Riprova con un altro autenticatore.
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = Impossibile accedere con una passkey
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
@@ -1558,6 +1596,13 @@ passkey-authentication-trouble-description = Riprova o utilizza un’altra opzio
 passkey-authentication-trouble-link = Come utilizzare le passkey
 # Shown in a warning (not error) banner when the passkey sign-in ceremony times out.
 passkey-authentication-error-timeout-v2 = Tempo esaurito per l’accesso con passkey. Riprova.
+# Shown when the user tries to sign in with a passkey and the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-authentication-error-not-supported-v3 = Il browser o il dispositivo in uso potrebbero non supportare le passkey.
+# Shown when the passkey the user picked no longer exists on their account
+# (for example, they deleted it in account settings but it is still on their device).
+# "method" means another sign-in option on the page, such as a password.
+passkey-authentication-error-not-found-v2 = Chiave di accesso non riconosciuta. Prova ad accedere con un metodo diverso.
 
 ## Connect Another Device page
 

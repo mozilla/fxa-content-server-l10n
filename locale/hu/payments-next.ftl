@@ -158,6 +158,7 @@ subscription-management-jump-to-heading = Ugrás ide:
 subscription-management-nav-free-trials = Ingyenes próbaidőszakok
 subscription-management-nav-payment-details = Fizetési részletek
 subscription-management-nav-active-subscriptions = Aktív előfizetések
+subscription-management-nav-explore-products = Fedezzen fel { -brand-mozilla } terméket
 subscription-management-payment-details-heading = Fizetési részletek
 subscription-management-email-label = E-mail
 subscription-management-credit-balance-label = Egyenleg
@@ -188,6 +189,20 @@ subscription-management-iap-sub-expires-on-expiry-date = Lejár: { $date }
 # $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
 subscription-management-button-manage-subscription-aria = { $productName } előfizetés kezelése
 subscription-management-button-manage-subscription-1 = Előfizetés kezelése
+# Heading for a section that lists other Mozilla products the customer can explore
+subscription-management-explore-products-heading = Fedezzen fel { -brand-mozilla } terméket
+# Accessible label for the list of Mozilla products the customer can explore
+subscription-management-explore-products-aria = { -brand-mozilla } felfedezendő termék
+subscription-management-explore-vpn-name = { -product-mozilla-vpn }
+subscription-management-explore-vpn-description = Szörföljön, nézzen közvetítést és dolgozzon biztonságos internetkapcsolaton a több mint 30 országban található kiszolgálók segítségével.
+subscription-management-explore-vpn-button = { -product-mozilla-vpn } felfedezése
+subscription-management-explore-relay-name = { -product-firefox-relay }
+subscription-management-explore-relay-description = Védje valódi e-mail-címét, hogy könnyebben kezelje postaládáját.
+subscription-management-explore-relay-button = { -product-firefox-relay } felfedezése
+subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
+subscription-management-explore-mdn-plus-description = Erőforrások fejlesztőknek, fejlesztőktől. Támogassa a(z) { -product-mdn } programot, készítse el a sajátjává gyűjteményekkel, értesítésekkel és játszóterekkel.
+# Button that links to the MDN Plus page, where people can support MDN
+subscription-management-explore-mdn-plus-button = Támogatás: { -product-mdn }
 error-payment-method-banner-title-expired-card = Lejárt kártya
 error-payment-method-banner-message-add-new-card = Adjon hozzá új kártyát vagy fizetési módot, hogy elkerülje az előfizetések megszakadását.
 error-payment-method-banner-label-update-payment-method = Fizetési mód frissítése

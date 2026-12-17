@@ -154,6 +154,7 @@ subscription-management-jump-to-heading = מעבר אל
 subscription-management-nav-free-trials = תקופות ניסיון חינמיות
 subscription-management-nav-payment-details = פרטי תשלום
 subscription-management-nav-active-subscriptions = מינויים פעילים
+subscription-management-nav-explore-products = עיון במוצרי { -brand-mozilla }
 subscription-management-payment-details-heading = פרטי תשלום
 subscription-management-email-label = דוא״ל
 subscription-management-credit-balance-label = יתרת זכות
@@ -184,6 +185,14 @@ subscription-management-iap-sub-expires-on-expiry-date = יפוג בתאריך {
 # $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
 subscription-management-button-manage-subscription-aria = ניהול מינוי עבור { $productName }
 subscription-management-button-manage-subscription-1 = ניהול מינויי
+# Heading for a section that lists other Mozilla products the customer can explore
+subscription-management-explore-products-heading = עיון במוצרי { -brand-mozilla }
+# Accessible label for the list of Mozilla products the customer can explore
+subscription-management-explore-products-aria = מוצרי { -brand-mozilla } שכדאי לעיין בהם
+subscription-management-explore-vpn-name = { -product-mozilla-vpn }
+subscription-management-explore-vpn-description = לגלוש, לצפות בתכנים ולעבוד דרך שרתים ביותר מ־30 מדינות, עם חיבור אינטרנט מאובטח שפותח בפניך אפשרויות חדשות.
+subscription-management-explore-vpn-button = עיון ב־{ -product-mozilla-vpn }
+subscription-management-explore-relay-name = { -product-firefox-relay }
 error-payment-method-banner-title-expired-card = כרטיס שפג תוקפו
 error-payment-method-banner-message-add-new-card = יש להוסיף כרטיס חדש או אמצעי תשלום כדי למנוע הפרעה למינויים שלך.
 error-payment-method-banner-label-update-payment-method = עדכון אמצעי התשלום

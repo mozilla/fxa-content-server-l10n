@@ -156,6 +156,7 @@ subscription-management-jump-to-heading = Přejít na
 subscription-management-nav-free-trials = Zkušební verze zdarma
 subscription-management-nav-payment-details = Detaily platby
 subscription-management-nav-active-subscriptions = Aktivní předplatná
+subscription-management-nav-explore-products = Prozkoumejte { -brand-mozilla } produkty
 subscription-management-payment-details-heading = Detaily platby
 subscription-management-email-label = E-mail
 subscription-management-credit-balance-label = Zůstatek kreditu
@@ -186,6 +187,20 @@ subscription-management-iap-sub-expires-on-expiry-date = Vyprší dne { $date }
 # $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
 subscription-management-button-manage-subscription-aria = Spravovat předplatné pro { $productName }
 subscription-management-button-manage-subscription-1 = Spravovat předplatné
+# Heading for a section that lists other Mozilla products the customer can explore
+subscription-management-explore-products-heading = Prozkoumejte { -brand-mozilla } produkty
+# Accessible label for the list of Mozilla products the customer can explore
+subscription-management-explore-products-aria = { -brand-mozilla } produkty k prozkoumání
+subscription-management-explore-vpn-name = { -product-mozilla-vpn }
+subscription-management-explore-vpn-description = Brouzdejte, streamujte nebo pracujte na internetu díky serverům, které vám zajistí bezpečné připojení k internetu, umístěných ve více než 30 zemích.
+subscription-management-explore-vpn-button = Prozkoumat { -product-mozilla-vpn }
+subscription-management-explore-relay-name = { -product-firefox-relay }
+subscription-management-explore-relay-description = Chraňte svou skutečnou e-mailovou adresu, abyste měli svou doručenou poštu pod kontrolou.
+subscription-management-explore-relay-button = Prozkoumat { -product-firefox-relay }
+subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
+subscription-management-explore-mdn-plus-description = Zdroje pro vývojáře, od vývojářů. Podpořte aplikaci { -product-mdn } a přizpůsobte si jej pomocí sbírek, upozornění a hřišť.
+# Button that links to the MDN Plus page, where people can support MDN
+subscription-management-explore-mdn-plus-button = Podpora { -product-mdn }
 error-payment-method-banner-title-expired-card = Platnost karty skončila
 error-payment-method-banner-message-add-new-card = Abyste se vyhnuli přerušení svých předplatných, přidejte novou kartu nebo platební metodu.
 error-payment-method-banner-label-update-payment-method = Aktualizovat platební metodu

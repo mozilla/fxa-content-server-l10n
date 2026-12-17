@@ -3,6 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Badge component
+## A small inline label for a short status or descriptor.
+
+# Label of a badge that marks a feature as in beta
+badge-beta = Beta
+# Label of a badge that marks a feature as new
+badge-new = Neu
+
 ## Banner component
 
 resend-code-success-banner-heading = Ein neuer Code wurde an Ihre E-Mail-Adresse gesendet.
@@ -1054,6 +1062,7 @@ page-passkey-add-cancel = Abbrechen
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = Zugangsschlüssel erstellt
+page-passkey-add-error-system-v3 = Die Einrichtung des Zugangsschlüssels konnte nicht abgeschlossen werden. Versuchen Sie es später erneut.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
@@ -1422,6 +1431,8 @@ se-remove-email =
 se-refresh-email =
     .title = E-Mail-Adresse aktualisieren
 se-unverified-2 = unbestätigt
+# Badge shown next to a secondary email that is not confirmed yet
+se-unverified-3 = Unbestätigt
 se-resend-code-2 =
     Bestätigung erforderlich. <button>Senden Sie den Bestätigungscode erneut</button>,
     wenn er sich nicht in Ihrem Posteingang oder Spam-Ordner befindet.
@@ -1524,6 +1535,8 @@ auth-error-218 = Die Telefonnummer für die Wiederherstellung konnte nicht entfe
 auth-error-219 = Diese Telefonnummer wurde mit zu vielen Konten registriert. Bitte versuchen Sie es mit einer anderen Nummer.
 auth-error-224 = Zugangsschlüssel nicht gefunden
 auth-error-225 = Zugangsschlüssel bereits registriert
+# "one" means one of the user's existing passkeys, which they can delete in account settings.
+auth-error-226-2 = Hauptschlüssel-Limit erreicht. Löschen Sie eine, um eine andere zu erstellen.
 auth-error-227 = Authentifizierung mit Zugangsschlüssel fehlgeschlagen
 auth-error-228 = Registrierung des Zugangsschlüssels fehlgeschlagen
 auth-error-233 = Um einen Zugangsschlüssel zu erstellen, richten Sie eine Display-Sperre, eine PIN, einen Fingerabdruck oder eine Gesichtserkennung auf Ihrem Gerät oder Sicherheitsschlüssel ein. Versuchen Sie es dann erneut.
@@ -1558,10 +1571,35 @@ oauth-error-1000 = Etwas ist schiefgegangen. Bitte schließen Sie diesen Tab und
 ## Passkey error messages
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
+# Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
+passkey-registration-canceled-v3 = Einrichtung des Zugangsschlüssels abgebrochen. Erneut versuchen
+# Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
+# Also shown as an error when the authenticator stopped responding partway through setup.
+passkey-registration-error-try-again = Die Einrichtung des Zugangsschlüssels konnte nicht abgeschlossen werden. Erneut versuchen
+# Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
+# report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-not-allowed-existing-v2 = Die Einrichtung des Zugangsschlüssels konnte nicht abgeschlossen werden. Dieser Zugangsschlüssel ist möglicherweise bereits registriert.
+# Shown as a warning when the browser prompt was left open until it expired.
+passkey-registration-error-timeout-v2 = Zeitüberschreitung beim Einrichten des Hauptschlüssels. Erneut versuchen
+# Shown before setup starts, when the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-registration-error-not-supported-v3 = Ihr Browser oder Gerät unterstützt möglicherweise keine Zugangsschlüssel.
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = Weitere Informationen
+# Shown when passkey setup fails and retrying is unlikely to help.
+passkey-registration-error-could-not-complete-v2 = Die Einrichtung des Zugangsschlüssels konnte nicht abgeschlossen werden.
 # Link label appended after a passkey setup error message, opens a SUMO support article.
 passkey-registration-error-could-not-complete-link = Weitere Informationen
+# Shown when this device already holds a passkey for this account.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-invalid-state-v2 = Die Einrichtung des Zugangsschlüssels konnte nicht abgeschlossen werden. Dieser Zugangsschlüssel ist bereits registriert.
+# Shown when the chosen authenticator (for example, a security key or password manager) can’t meet the passkey requirements.
+# "Authenticator" means whatever stores the passkey (a device, security key, or password manager),
+# not an authenticator app that generates two-step authentication codes.
+passkey-registration-error-constraint-v2 = Die Einrichtung des Zugangsschlüssels konnte nicht abgeschlossen werden. Versuchen Sie es erneut mit einem anderen Authenticator.
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = Anmeldung mit Zugangsschlüssel fehlgeschlagen
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
@@ -1572,6 +1610,13 @@ passkey-authentication-trouble-description = Versuchen Sie es erneut, oder verwe
 passkey-authentication-trouble-link = Wie man Zugangsschlüssel verwendet
 # Shown in a warning (not error) banner when the passkey sign-in ceremony times out.
 passkey-authentication-error-timeout-v2 = Zeitüberschreitung bei der Anmeldung mit Zugangsschlüssel. Versuchen Sie es erneut.
+# Shown when the user tries to sign in with a passkey and the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-authentication-error-not-supported-v3 = Ihr Browser oder Gerät unterstützt möglicherweise keine Zugangsschlüssel.
+# Shown when the passkey the user picked no longer exists on their account
+# (for example, they deleted it in account settings but it is still on their device).
+# "method" means another sign-in option on the page, such as a password.
+passkey-authentication-error-not-found-v2 = Zugangsschlüssel nicht erkannt. Versuchen Sie, sich mit einer anderen Methode anzumelden.
 
 ## Connect Another Device page
 

@@ -3,6 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Badge component
+## A small inline label for a short status or descriptor.
+
+# Label of a badge that marks a feature as in beta
+badge-beta = Beta
+# Label of a badge that marks a feature as new
+badge-new = Novo
+
 ## Banner component
 
 resend-code-success-banner-heading = Na vaš e-poštni naslov je bila poslana nova koda.
@@ -1066,6 +1074,7 @@ page-passkey-add-cancel = Prekliči
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = Ključ za dostop ustvarjen
+page-passkey-add-error-system-v3 = Nastavitev gesla ni bila končana. Poskusite znova pozneje.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
@@ -1438,6 +1447,8 @@ se-remove-email =
 se-refresh-email =
     .title = Osveži e-poštni naslov
 se-unverified-2 = nepotrjeno
+# Badge shown next to a secondary email that is not confirmed yet
+se-unverified-3 = Nepotrjeno
 se-resend-code-2 =
     Potrebna je potrditev. <button>Ponovno pošlji potrditveno kodo</button>,
     če ni prispela med prejeto ali neželeno pošto.
@@ -1540,6 +1551,8 @@ auth-error-218 = Telefonske številke za obnovitev ni mogoče odstraniti, ker ma
 auth-error-219 = To telefonsko številko je registriralo preveč računov. Poskusite z drugo številko.
 auth-error-224 = Ključa za dostop ni bilo mogoče najti
 auth-error-225 = Ključ za dostop je že registriran
+# "one" means one of the user's existing passkeys, which they can delete in account settings.
+auth-error-226-2 = Dosežena omejitev gesel. Izbrišite enega, da ustvarite drugega.
 auth-error-227 = Overjanje s ključem za dostop ni uspelo
 auth-error-228 = Registracija ključa za dostop ni uspela
 auth-error-233 = Če želite ustvariti geslo, nastavite zaklepanje zaslona, PIN, prstni odtis ali prepoznavanje obraza v napravi ali varnostni ključ. Nato poskusite znova.
@@ -1574,10 +1587,35 @@ oauth-error-1000 = Nekaj je šlo narobe. Zaprite ta zavihek in poskusite znova.
 ## Passkey error messages
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
+# Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
+passkey-registration-canceled-v3 = Nastavitev gesla preklicana. Poskusite znova.
+# Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
+# Also shown as an error when the authenticator stopped responding partway through setup.
+passkey-registration-error-try-again = Nastavitev gesla ni bila končana. Poskusite znova.
+# Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
+# report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-not-allowed-existing-v2 = Nastavitev gesla ni bila končana. To geslo je morda že registrirano.
+# Shown as a warning when the browser prompt was left open until it expired.
+passkey-registration-error-timeout-v2 = Nastavitev gesla je potekla. Poskusite znova.
+# Shown before setup starts, when the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-registration-error-not-supported-v3 = Vaš brskalnik ali naprava morda ne podpirata gesel.
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = Več o tem
+# Shown when passkey setup fails and retrying is unlikely to help.
+passkey-registration-error-could-not-complete-v2 = Nastavitev gesla ni bila končana.
 # Link label appended after a passkey setup error message, opens a SUMO support article.
 passkey-registration-error-could-not-complete-link = Več o tem
+# Shown when this device already holds a passkey for this account.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-invalid-state-v2 = Nastavitev gesla ni bila končana. To geslo je že registrirano.
+# Shown when the chosen authenticator (for example, a security key or password manager) can’t meet the passkey requirements.
+# "Authenticator" means whatever stores the passkey (a device, security key, or password manager),
+# not an authenticator app that generates two-step authentication codes.
+passkey-registration-error-constraint-v2 = Nastavitev gesla ni bila končana. Poskusite znova z drugim overiteljem.
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = Prijava z geslom ni mogoča
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
@@ -1588,6 +1626,13 @@ passkey-authentication-trouble-description = Poskusite znova ali uporabite drugo
 passkey-authentication-trouble-link = Kako uporabljati gesla
 # Shown in a warning (not error) banner when the passkey sign-in ceremony times out.
 passkey-authentication-error-timeout-v2 = Čas za prijavo z geslom je potekel. Poskusite znova.
+# Shown when the user tries to sign in with a passkey and the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-authentication-error-not-supported-v3 = Vaš brskalnik ali naprava morda ne podpirata gesel.
+# Shown when the passkey the user picked no longer exists on their account
+# (for example, they deleted it in account settings but it is still on their device).
+# "method" means another sign-in option on the page, such as a password.
+passkey-authentication-error-not-found-v2 = Geslo ni prepoznano. Poskusite se prijaviti na drug način.
 
 ## Connect Another Device page
 

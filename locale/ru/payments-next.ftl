@@ -156,6 +156,7 @@ subscription-management-jump-to-heading = Перейти к
 subscription-management-nav-free-trials = Бесплатные пробные подписки
 subscription-management-nav-payment-details = Детали оплаты
 subscription-management-nav-active-subscriptions = Активные подписки
+subscription-management-nav-explore-products = Ознакомьтесь с продуктами { -brand-mozilla }
 subscription-management-payment-details-heading = Детали оплаты
 subscription-management-email-label = Эл. почта
 subscription-management-credit-balance-label = Кредитный баланс
@@ -186,6 +187,20 @@ subscription-management-iap-sub-expires-on-expiry-date = Истекает { $dat
 # $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
 subscription-management-button-manage-subscription-aria = Управление подпиской на { $productName }
 subscription-management-button-manage-subscription-1 = Управление подпиской
+# Heading for a section that lists other Mozilla products the customer can explore
+subscription-management-explore-products-heading = Ознакомьтесь с продуктами { -brand-mozilla }
+# Accessible label for the list of Mozilla products the customer can explore
+subscription-management-explore-products-aria = Продукты { -brand-mozilla } для ознакомления
+subscription-management-explore-vpn-name = { -product-mozilla-vpn }
+subscription-management-explore-vpn-description = Пользуйтесь интернетом, смотрите потоковое видео и работайте через серверы более чем в 30 странах, обеспечивая безопасное интернет-соединение и открывая новые возможности.
+subscription-management-explore-vpn-button = Познакомьтесь с { -product-mozilla-vpn }
+subscription-management-explore-relay-name = { -product-firefox-relay }
+subscription-management-explore-relay-description = Защитите свой настоящий адрес электронной почты, чтобы лучше контролировать входящие сообщения.
+subscription-management-explore-relay-button = Познакомьтесь с { -product-firefox-relay }
+subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
+subscription-management-explore-mdn-plus-description = Ресурсы для разработчиков, созданные разработчиками. Поддержите { -product-mdn } и настройте его под себя с помощью коллекций, уведомлений и песочниц.
+# Button that links to the MDN Plus page, where people can support MDN
+subscription-management-explore-mdn-plus-button = Поддержать { -product-mdn }
 error-payment-method-banner-title-expired-card = Просроченная карта
 error-payment-method-banner-message-add-new-card = Добавьте новую карту или способ оплаты, чтобы не прерывать ваши подписки.
 error-payment-method-banner-label-update-payment-method = Обновить способ оплаты

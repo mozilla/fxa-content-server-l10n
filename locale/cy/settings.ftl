@@ -3,6 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Badge component
+## A small inline label for a short status or descriptor.
+
+# Label of a badge that marks a feature as in beta
+badge-beta = Beta
+# Label of a badge that marks a feature as new
+badge-new = Newydd
+
 ## Banner component
 
 resend-code-success-banner-heading = Anfonwyd cod newydd i'ch e-bost.
@@ -1074,6 +1082,7 @@ page-passkey-add-cancel = Diddymu
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = Cyfrinallwedd wedi'i greu
+page-passkey-add-error-system-v3 = Ni fu modd cwblhau gosod y tocyn. Ceisiwch eto yn nes ymlaen.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
@@ -1450,6 +1459,8 @@ se-remove-email =
 se-refresh-email =
     .title = Adnewyddu e-bost
 se-unverified-2 = heb ei gadarnhau
+# Badge shown next to a secondary email that is not confirmed yet
+se-unverified-3 = Heb ei gadarnhau
 se-resend-code-2 =
     Mae angen cadarnhau. <button>Ail anfonwch y cod cadarnhau</button>
     os nad yw yn eich blwch derbyn neu'ch ffolder sbam.
@@ -1548,6 +1559,8 @@ auth-error-218 = Methu tynnu ffôn adfer, codau dilysu wrth gefn ar goll.
 auth-error-219 = Mae'r rhif ffôn hwn wedi'i gofrestru gyda gormod o gyfrifon. Rhowch gynnig ar rif gwahanol.
 auth-error-224 = Heb ddod o hyd i'r cyfrinallwedd
 auth-error-225 = Cyfrinallwedd eisoes wedi'i gofrestru
+# "one" means one of the user's existing passkeys, which they can delete in account settings.
+auth-error-226-2 = Cyrhaeddwyd terfyn y tocyn. Dileu un i greu un arall.
 auth-error-227 = Wedi methu dilysu'r cyfrinallwedd
 auth-error-228 = Wedi methu cofrestri'r cyfrinallwedd
 auth-error-233 = I greu cyfrinallwedd, gosodwch glo sgrin, PIN, ôl bys, neu adnabod wyneb ar eich dyfais neu allwedd ddiogelwch. Yna ceisiwch eto.
@@ -1582,10 +1595,35 @@ oauth-error-1000 = Aeth rhywbeth o'i le. Caewch y tab hwn a cheisio eto.
 ## Passkey error messages
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
+# Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
+passkey-registration-canceled-v3 = Canslo gosodiad paskey. Ceisiwch eto.
+# Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
+# Also shown as an error when the authenticator stopped responding partway through setup.
+passkey-registration-error-try-again = Ni fu modd cwblhau gosod y tocyn. Ceisiwch eto.
+# Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
+# report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-not-allowed-existing-v2 = Ni fu modd cwblhau gosod y tocyn. Mae'n bosibl bod y cyfrinair hwn eisoes wedi'i gofrestru.
+# Shown as a warning when the browser prompt was left open until it expired.
+passkey-registration-error-timeout-v2 = Daeth y terfyn amser ar gyfer gosod paskey. Ceisiwch eto.
+# Shown before setup starts, when the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-registration-error-not-supported-v3 = Mae'n bosibl na fydd eich porwr neu ddyfais yn cynnal allweddi cyfrin.
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = Dysgu rhagor
+# Shown when passkey setup fails and retrying is unlikely to help.
+passkey-registration-error-could-not-complete-v2 = Ni fu modd cwblhau gosod y tocyn.
 # Link label appended after a passkey setup error message, opens a SUMO support article.
 passkey-registration-error-could-not-complete-link = Dysgu rhagor
+# Shown when this device already holds a passkey for this account.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-invalid-state-v2 = Ni fu modd cwblhau gosod y tocyn. Mae'r cyfrinair hwn eisoes wedi'i gofrestru.
+# Shown when the chosen authenticator (for example, a security key or password manager) can’t meet the passkey requirements.
+# "Authenticator" means whatever stores the passkey (a device, security key, or password manager),
+# not an authenticator app that generates two-step authentication codes.
+passkey-registration-error-constraint-v2 = Ni fu modd cwblhau gosod y tocyn. Ceisiwch eto gyda dilysydd gwahanol.
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = Methu mewngofnodi gyda chyfrinallwedd
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
@@ -1596,6 +1634,13 @@ passkey-authentication-trouble-description = Ceisiwch eto neu ddefnyddio dewis m
 passkey-authentication-trouble-link = Sut i ddefnyddio cyfrinallweddi
 # Shown in a warning (not error) banner when the passkey sign-in ceremony times out.
 passkey-authentication-error-timeout-v2 = Daeth terfyn amser ar gyfer mewngofnodi gyda'r cyfrinallwedd. Ceisiwch eto.
+# Shown when the user tries to sign in with a passkey and the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-authentication-error-not-supported-v3 = Mae'n bosibl na fydd eich porwr neu ddyfais yn cynnal allweddi cyfrin.
+# Shown when the passkey the user picked no longer exists on their account
+# (for example, they deleted it in account settings but it is still on their device).
+# "method" means another sign-in option on the page, such as a password.
+passkey-authentication-error-not-found-v2 = Paskey heb ei adnabod. Ceisiwch fewngofnodi gyda dull gwahanol.
 
 ## Connect Another Device page
 

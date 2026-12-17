@@ -3,6 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Badge component
+## A small inline label for a short status or descriptor.
+
+# Label of a badge that marks a feature as in beta
+badge-beta = Бета
+# Label of a badge that marks a feature as new
+badge-new = Новое
+
 ## Banner component
 
 resend-code-success-banner-heading = Новый код был отправлен на вашу электронную почту.
@@ -1059,6 +1067,7 @@ page-passkey-add-cancel = Отменить
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = Ключ доступа создан
+page-passkey-add-error-system-v3 = Установка ключа доступа не может быть завершена. Подождите некоторое время и попробуйте снова.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
