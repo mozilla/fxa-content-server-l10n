@@ -156,7 +156,7 @@ subscription-management-jump-to-heading = Saltar para
 subscription-management-nav-free-trials = Testes gratuitos
 subscription-management-nav-payment-details = Detalhes de pagamento
 subscription-management-nav-active-subscriptions = Subscrições ativas
-subscription-management-nav-explore-products = Explorar { -brand-mozilla } produtos
+subscription-management-nav-explore-products = Explore os produtos da { -brand-mozilla }
 subscription-management-payment-details-heading = Detalhes de pagamento
 subscription-management-email-label = E-mail
 subscription-management-credit-balance-label = Saldo de crédito
@@ -188,9 +188,9 @@ subscription-management-iap-sub-expires-on-expiry-date = Expira a { $date }
 subscription-management-button-manage-subscription-aria = Gerir subscrição para { $productName }
 subscription-management-button-manage-subscription-1 = Gerir subscrição
 # Heading for a section that lists other Mozilla products the customer can explore
-subscription-management-explore-products-heading = Explorar { -brand-mozilla } produtos
+subscription-management-explore-products-heading = Explore os produtos da { -brand-mozilla }
 # Accessible label for the list of Mozilla products the customer can explore
-subscription-management-explore-products-aria = { -brand-mozilla } produtos para explorar
+subscription-management-explore-products-aria = Produtos da { -brand-mozilla } para explorar
 subscription-management-explore-vpn-name = { -product-mozilla-vpn }
 subscription-management-explore-vpn-description = Navegue, transmita e trabalhe em servidores disponíveis em mais de 30 países, para uma ligação segura com a Internet e com uma nova perspetiva.
 subscription-management-explore-vpn-button = Explorar { -product-mozilla-vpn }

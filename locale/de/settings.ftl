@@ -1332,16 +1332,17 @@ passkey-sub-row-rename-title = Passkey umbenennen
 # Variables:
 #   $nickname (String) - the name the user gave the passkey
 passkey-sub-row-rename-label = { $nickname } umbenennen
-passkey-rename-modal-description = Geben Sie einen neuen Namen für diesen Zugangsschlüssel ein.
-passkey-rename-input-label = Name des Zugangsschlüssels
+passkey-rename-modal-heading = Passkey umbenennen
+passkey-rename-modal-description = Geben Sie einen neuen Namen für diesen Passkey ein.
+passkey-rename-input-label = Name des Passkeys
 passkey-rename-save-button = Speichern
 passkey-rename-cancel-button = Abbrechen
-passkey-rename-error-empty = Geben Sie einen Namen für diesen Zugangsschlüssel ein
+passkey-rename-error-empty = Geben Sie einen Namen für diesen Passkey ein
 passkey-rename-error-too-long = Der Name muss weniger als 256 Zeichen enthalten.
 passkey-rename-error-invalid = Nur Buchstaben, Zahlen, Satzzeichen und Symbole sind erlaubt.
-passkey-rename-error-duplicate = Ein Zugangsschlüssel mit diesem Namen existiert bereits
-passkey-rename-success = Zugangsschlüssel umbenannt
-passkey-rename-error = Beim Umbenennen Ihres Zugangsschlüssels ist ein Fehler aufgetreten. Versuchen Sie es in ein paar Minuten erneut.
+passkey-rename-error-duplicate = Ein Passkey mit diesem Namen existiert bereits
+passkey-rename-success = Passkey umbenannt
+passkey-rename-error = Beim Umbenennen Ihres Passkeys ist ein Fehler aufgetreten. Versuchen Sie es in ein paar Minuten erneut.
 
 ## Switch component
 
@@ -1363,12 +1364,12 @@ row-defaults-status = Keine
 
 ## UnitRowPasskey
 
-passkey-row-header = Zugangsschlüssel
+passkey-row-header = Passkeys
 passkey-row-enabled = Aktiviert
 passkey-row-not-set = Nicht festgelegt
 passkey-row-action-create = Erstellen
 # Screen reader label for the button that creates a passkey. Must start with the passkey-row-action-create text.
-passkey-row-action-create-label = Zugangsschlüssel erstellen
+passkey-row-action-create-label = Passkey erstellen
 passkey-row-description = Machen Sie die Anmeldung einfacher und sicherer, indem Sie Ihr Mobiltelefon oder ein anderes unterstütztes Gerät zur Anmeldung bei Ihrem Konto verwenden.
 # External link to a support article about passkeys.
 passkey-row-info-link-2 = Weitere Informationen
@@ -1377,11 +1378,11 @@ passkey-row-info-link-2 = Weitere Informationen
 #   $count (Number) - the maximum number of passkeys allowed (defaults to 10 allowed)
 passkey-row-max-limit-banner =
     { $count ->
-        [one] Sie haben alle { $count } Zugangsschlüssel verwendet. Löschen Sie einen Zugangsschlüssel, um einen neuen zu erstellen.
-       *[other] Sie haben alle { $count } Zugangsschlüssel verwendet. Löschen Sie einen Zugangsschlüssel, um einen neuen zu erstellen.
+        [one] Sie haben alle { $count } Passkeys verwendet. Löschen Sie einen Passkey, um einen neuen zu erstellen.
+       *[other] Sie haben alle { $count } Passkeys verwendet. Löschen Sie einen Passkeys, um einen neuen zu erstellen.
     }
 # Tooltip shown on the disabled Create button when the passkey limit is reached
-passkey-row-max-limit-disabled-reason = Sie haben die maximale Anzahl an Zugangsschlüsseln erreicht.
+passkey-row-max-limit-disabled-reason = Sie haben die maximale Anzahl an Passkeys erreicht.
 
 ## Account recovery key sub-section on main Settings page
 
@@ -1532,14 +1533,14 @@ auth-error-215 = Die Telefonnummer zur Wiederherstellung existiert nicht
 auth-error-216 = Obergrenze für Textnachrichten erreicht
 auth-error-218 = Die Telefonnummer für die Wiederherstellung konnte nicht entfernt werden, da Sicherungs-Authentifizierungscodes fehlen.
 auth-error-219 = Diese Telefonnummer wurde mit zu vielen Konten registriert. Bitte versuchen Sie es mit einer anderen Nummer.
-auth-error-224 = Zugangsschlüssel nicht gefunden
-auth-error-225 = Zugangsschlüssel bereits registriert
+auth-error-224 = Passkey nicht gefunden
+auth-error-225 = Passkey bereits registriert
 # "one" means one of the user's existing passkeys, which they can delete in account settings.
 auth-error-226-2 = Passkey-Limit erreicht. Löschen Sie einen vorhandenen Passkey, um einen neuen zu erstellen.
-auth-error-227 = Authentifizierung mit Zugangsschlüssel fehlgeschlagen
-auth-error-228 = Registrierung des Zugangsschlüssels fehlgeschlagen
-auth-error-233 = Um einen Zugangsschlüssel zu erstellen, richten Sie eine Display-Sperre, eine PIN, einen Fingerabdruck oder eine Gesichtserkennung auf Ihrem Gerät oder Sicherheitsschlüssel ein. Versuchen Sie es dann erneut.
-auth-error-238 = Verifizierung des Zugangsschlüssels fehlgeschlagen
+auth-error-227 = Authentifizierung mit Passkey fehlgeschlagen
+auth-error-228 = Registrierung des Passkeys fehlgeschlagen
+auth-error-233 = Um einen Passkey zu erstellen, richten Sie eine Display-Sperre, eine PIN, einen Fingerabdruck oder eine Gesichtserkennung auf Ihrem Gerät oder Sicherheitsschlüssel ein. Versuchen Sie es dann erneut.
+auth-error-238 = Verifizierung des Passkeys fehlgeschlagen
 auth-error-239 = Leider konnten wir Ihr Konto nicht löschen. Bitte versuchen Sie es erneut oder wenden Sie sich an den Support, wenn das Problem weiterhin besteht.
 auth-error-240 = Dieses Konto wurde deaktiviert
 auth-error-999 = Unerwarteter Fehler
@@ -1600,18 +1601,18 @@ passkey-registration-error-invalid-state-v2 = Die Einrichtung des Passkeys konnt
 # not an authenticator app that generates two-step authentication codes.
 passkey-registration-error-constraint-v2 = Die Einrichtung des Passkeys konnte nicht abgeschlossen werden. Versuchen Sie es mit einem anderen Authentifikator erneut.
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
-passkey-authentication-trouble-heading = Anmeldung mit Zugangsschlüssel fehlgeschlagen
+passkey-authentication-trouble-heading = Anmeldung mit Passkeys fehlgeschlagen
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
 # passkey; "another sign-in option" means one of the other sign-in methods offered alongside it.
 passkey-authentication-trouble-description = Versuchen Sie es erneut, oder verwenden Sie eine andere Anmeldeoption.
 # Label for the support link in passkey sign-in warning and error messages; opens a SUMO article
 # about using passkeys.
-passkey-authentication-trouble-link = Wie man Zugangsschlüssel verwendet
+passkey-authentication-trouble-link = Wie man Passkeys verwendet
 # Shown in a warning (not error) banner when the passkey sign-in ceremony times out.
-passkey-authentication-error-timeout-v2 = Zeitüberschreitung bei der Anmeldung mit Zugangsschlüssel. Versuchen Sie es erneut.
+passkey-authentication-error-timeout-v2 = Zeitüberschreitung bei der Anmeldung mit Passkey. Versuchen Sie es erneut.
 # Shown when the user tries to sign in with a passkey and the browser reports no passkey support.
 # "may" expresses uncertainty, not permission.
-passkey-authentication-error-not-supported-v3 = Ihr Browser oder Gerät unterstützt möglicherweise keine Zugangsschlüssel.
+passkey-authentication-error-not-supported-v3 = Ihr Browser oder Gerät unterstützt möglicherweise keine Passkeys.
 # Shown when the passkey the user picked no longer exists on their account
 # (for example, they deleted it in account settings but it is still on their device).
 # "method" means another sign-in option on the page, such as a password.
@@ -1693,20 +1694,20 @@ inline-passwordless-sync-setup-page-title = Passwort beim nächsten Mal überspr
 # Success banner after signing in.
 inline-passwordless-sync-setup-success-banner-v2 = Sie sind angemeldet und die Synchronisierung ist aktiviert
 inline-passwordless-sync-setup-heading = Passwort beim nächsten Mal überspringen?
-inline-passwordless-sync-setup-description = Verwenden Sie diesen Zugangsschlüssel, um sich schneller anzumelden.
-inline-passwordless-sync-setup-enable-button = Zugangsschlüssel aktivieren
+inline-passwordless-sync-setup-description = Verwenden Sie diesen Passkey, um sich schneller anzumelden.
+inline-passwordless-sync-setup-enable-button = Passkey aktivieren
 # Button label while the passkey is stored.
 inline-passwordless-sync-setup-enabling = Wird aktiviert…
 inline-passwordless-sync-setup-not-now-button = Nicht jetzt
 # Success message shown in the Settings alert bar after the passkey was stored with the ability to sign-in and also sync data without a password.
 # "sync sign-in" refers to a sign-in with the additional ability to sync data without entering a password.
-inline-passwordless-sync-setup-success-alert-v2 = Dieser Zugangsschlüssel ist für die Sync-Anmeldung aktiviert
+inline-passwordless-sync-setup-success-alert-v2 = Dieser Passkey ist für die Sync-Anmeldung aktiviert
 # Error banner shown on the page when the passkey confirmation prompt was dismissed or timed out. The button below it tries again.
-inline-passwordless-sync-setup-error-cancelled = Bestätigung des Zugangsschlüssels nicht abgeschlossen
-inline-passwordless-sync-setup-error-cancelled-description = Bestätigen Sie Ihre Identität mit Ihrem Zugangsschlüssel, damit Sie beim nächsten Mal kein Passwort eingeben müssen.
+inline-passwordless-sync-setup-error-cancelled = Bestätigung des Passkeys nicht abgeschlossen
+inline-passwordless-sync-setup-error-cancelled-description = Bestätigen Sie Ihre Identität mit Ihrem Passkey, damit Sie beim nächsten Mal kein Passwort eingeben müssen.
 # Error shown in the Settings alert bar when storing the passkey failed for password-free sign-in for sync. The user will be able to sign-in with the passkey but still need to enter their password to sync.
 # "sync sign-in" refers to a sign-in with the additional ability to sync data without entering a password.
-inline-passwordless-sync-setup-error-generic-v2 = Wir konnten diesen Zugangsschlüssel nicht für die Sync-Anmeldung aktivieren. Sie benötigen Ihr Passwort beim nächsten Mal.
+inline-passwordless-sync-setup-error-generic-v2 = Wir konnten diesen Passkey nicht für die Sync-Anmeldung aktivieren. Sie benötigen Ihr Passwort beim nächsten Mal.
 
 ## InlineRecoveryKeySetup page component
 
@@ -2372,7 +2373,7 @@ confirm-totp-reset-password-page-title = Passwort per Zwei-Schritt-Authentifizie
 password-reset-flow-heading = Setzen Sie Ihr Passwort zurück
 password-reset-forgot-heading = Passwort vergessen?
 # The text inside <signInLink> links to the email-first sign-in page.
-password-reset-alternatives-body = <signInLink>Versuchen Sie, sich mit { -brand-google }, { -brand-apple } oder einem Zugangsschlüssel anzumelden.</signInLink> Oder geben Sie Ihre E-Mail-Adresse ein und wir schicken Ihnen einen Code, um Ihr Passwort zurückzusetzen.
+password-reset-alternatives-body = <signInLink>Versuchen Sie, sich mit { -brand-google }, { -brand-apple } oder einem Passkey anzumelden.</signInLink> Oder geben Sie Ihre E-Mail-Adresse ein und wir schicken Ihnen einen Code, um Ihr Passwort zurückzusetzen.
 password-reset-email-input =
     .label = E-Mail-Adresse eingeben
 password-reset-submit-button-2 = Weiter
@@ -2538,16 +2539,16 @@ signin-bounced-page-title = Konto gesperrt
 
 signin-passkey-fallback-header = Anmeldung abschließen
 signin-passkey-fallback-heading = Geben Sie zum Synchronisieren Ihr Passwort ein
-signin-passkey-fallback-body = Um Ihre Daten zu schützen, müssen Sie Ihr Passwort eingeben, wenn Sie diesen Zugangsschlüssel verwenden.
+signin-passkey-fallback-body = Um Ihre Daten zu schützen, müssen Sie Ihr Passwort eingeben, wenn Sie diesen Passkey verwenden.
 signin-passkey-fallback-password-label = Passwort
 signin-passkey-fallback-continue = Weiter
 signin-passkey-fallback-forgot-password-link = Passwort vergessen?
 # Banner heading on the enter-password page after a passkey sign-in to sync. The passkey is set up for sync, but this browser or device can’t use it to unlock sync, so the user must enter their password.
 signin-passkey-fallback-no-prf-heading = Auf diesem Gerät ist ein Passwort erforderlich
 # Banner text on the enter-password page after a passkey sign-in to sync. The passkey is set up for sync, but this browser or device can’t use it to unlock sync.
-signin-passkey-fallback-no-prf-description = Dieser Browser oder dieses Gerät kann Sie nicht allein mit Ihrem Zugangsschlüssel bei der Synchronisierung anmelden.
+signin-passkey-fallback-no-prf-description = Dieser Browser oder dieses Gerät kann Sie nicht allein mit Ihrem Passkey bei der Synchronisierung anmelden.
 # Banner heading on the enter-password page after a passkey sign-in to sync. The passkey is set up for sync, but an error stopped it from unlocking sync, so the user must enter their password this time.
-signin-passkey-fallback-unwrap-failed-heading = Der Zugangsschlüssel konnte die Synchronisierung nicht entsperren
+signin-passkey-fallback-unwrap-failed-heading = Der Passkey konnte die Synchronisierung nicht entsperren
 # Banner text on the enter-password page after a passkey sign-in to sync. The passkey is set up for sync, but an error stopped it from unlocking sync.
 signin-passkey-fallback-unwrap-failed-description = Da etwas schiefgegangen ist, müssen Sie dieses Mal Ihr Passwort eingeben.
 # Link in a banner explaining why a passkey couldn’t be used to sign in to sync. Opens a support article about troubleshooting passkeys.
