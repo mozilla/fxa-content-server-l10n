@@ -1062,7 +1062,7 @@ page-passkey-add-cancel = Cancelar
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = Chave-passe criada
-page-passkey-add-error-system-v3 = Não foi possível concluir a configuração da chave de acesso. Tente novamente mais tarde.
+page-passkey-add-error-system-v3 = Não foi possível concluir a configuração da chave-passe. Tente novamente mais tarde.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
@@ -1534,7 +1534,7 @@ auth-error-219 = Este número de telefone foi registado com demasiadas contas. P
 auth-error-224 = Chave-passe não encontrada
 auth-error-225 = Chave-passe já registada
 # "one" means one of the user's existing passkeys, which they can delete in account settings.
-auth-error-226-2 = Limite de chaves atingido. Apague um para criar outro.
+auth-error-226-2 = Limite de chaves-passe atingido. Apague uma para criar outra.
 auth-error-227 = Falha na autenticação da chave-passe
 auth-error-228 = O registo da chave-passe falhou
 auth-error-233 = Para criar uma chave-passe, configure um bloqueio de ecrã, PIN, impressão digital, ou reconhecimento facial no seu dispositivo ou chave de segurança. Depois tente novamente.
@@ -1570,17 +1570,17 @@ oauth-error-1000 = Ocorreu um erro. Feche este separador e tente novamente.
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
 # Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
-passkey-registration-canceled-v3 = Configuração da chave de acesso cancelada. Tente novamente.
+passkey-registration-canceled-v3 = Configuração da chave-passe cancelada. Tente novamente.
 # Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
 # Also shown as an error when the authenticator stopped responding partway through setup.
-passkey-registration-error-try-again = Não foi possível concluir a configuração da chave de acesso. Tente novamente.
+passkey-registration-error-try-again = Não foi possível concluir a configuração da chave-passe. Tente novamente.
 # Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
 # report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
 # "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
 # device or password manager already holds for the account.
-passkey-registration-error-not-allowed-existing-v2 = Não foi possível concluir a configuração da chave de acesso. Esta chave de acesso poderá já estar registada.
+passkey-registration-error-not-allowed-existing-v2 = Não foi possível concluir a configuração da chave-passe. Esta chave-passe poderá já estar registada.
 # Shown as a warning when the browser prompt was left open until it expired.
-passkey-registration-error-timeout-v2 = A configuração da chave expirou. Tente novamente.
+passkey-registration-error-timeout-v2 = O tempo para configurar a chave-passe expirou. Tente novamente.
 # Shown before setup starts, when the browser reports no passkey support.
 # "may" expresses uncertainty, not permission.
 passkey-registration-error-not-supported-v3 = O seu navegador ou dispositivo podem não suportar chaves de acesso.
