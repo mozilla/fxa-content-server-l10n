@@ -1614,7 +1614,7 @@ passkey-authentication-error-not-supported-v3 = O seu navegador ou dispositivo p
 # Shown when the passkey the user picked no longer exists on their account
 # (for example, they deleted it in account settings but it is still on their device).
 # "method" means another sign-in option on the page, such as a password.
-passkey-authentication-error-not-found-v2 = Chave não reconhecida. Tente iniciar sessão com um método diferente.
+passkey-authentication-error-not-found-v2 = Chave-passe não reconhecida. Tente iniciar sessão com um método diferente.
 
 ## Connect Another Device page
 
