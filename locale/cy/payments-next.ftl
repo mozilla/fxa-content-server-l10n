@@ -193,12 +193,12 @@ subscription-management-explore-products-heading = Edrychwch ar gynnyrch { -bran
 subscription-management-explore-products-aria = Cynnyrch { -brand-mozilla } i'w hystyried
 subscription-management-explore-vpn-name = { -product-mozilla-vpn }
 subscription-management-explore-vpn-description = Syrffio, ffrydio a gweithio ar weinyddion mewn dros 30 o wledydd ar gysylltiad rhyngrwyd diogel gyda phersbectif newydd.
-subscription-management-explore-vpn-button = Archwiliwch { -product-mozilla-vpn }
+subscription-management-explore-vpn-button = Edrychwch ar { -product-mozilla-vpn }
 subscription-management-explore-relay-name = { -product-firefox-relay }
 subscription-management-explore-relay-description = Diogelwch eich cyfeiriad e-bost go iawn er mwyn helpu rheoli eich blwch derbyn.
-subscription-management-explore-relay-button = Archwiliwch { -product-firefox-relay }
+subscription-management-explore-relay-button = Edrychwch ar { -product-firefox-relay }
 subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
-subscription-management-explore-mdn-plus-description = Adnoddau i ddatblygwyr, gan ddatblygwyr. Cefnogwch { -product-mdn } a gwnewch ef yn un eich hun gyda chasgliadau, hysbysiadau a meysydd chwarae.
+subscription-management-explore-mdn-plus-description = Adnoddau i ddatblygwyr, gan ddatblygwyr. Cefnogwch { -product-mdn } a'i ddefnyddio, gyda chasgliadau, hysbysiadau a meysydd chwarae.
 # Button that links to the MDN Plus page, where people can support MDN
 subscription-management-explore-mdn-plus-button = Cefnogaeth { -product-mdn }
 error-payment-method-banner-title-expired-card = Cerdyn wedi dod i ben
