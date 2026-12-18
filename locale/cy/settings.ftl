@@ -1606,7 +1606,7 @@ passkey-registration-error-try-again = Doedd dim modd cwblhau gosod y cyfrinallw
 # device or password manager already holds for the account.
 passkey-registration-error-not-allowed-existing-v2 = Doedd dim modd cwblhau gosod y cyfrinallwedd. Mae'n bosibl bod y cyfrinallwedd hwn eisoes wedi'i gofrestru.
 # Shown as a warning when the browser prompt was left open until it expired.
-passkey-registration-error-timeout-v2 = Daeth y terfyn amser ar gyfer gosod cyfrinallwedd. Ceisiwch eto.
+passkey-registration-error-timeout-v2 = Daeth y terfyn ar yr amser ar gyfer gosod cyfrinallwedd. Ceisiwch eto.
 # Shown before setup starts, when the browser reports no passkey support.
 # "may" expresses uncertainty, not permission.
 passkey-registration-error-not-supported-v3 = Mae'n bosibl na fydd eich porwr neu ddyfais yn cynnal cyfrinallweddi.
