@@ -37,7 +37,7 @@ recovery-key-pdf-download-error = Beim Herunterladen Ihres Kontowiederherstellun
 
 ## ButtonPasskeySignin
 
-button-passkey-signin = Mit Zugangsschlüssel anmelden
+button-passkey-signin = Mit Passkey anmelden
 # This is a loading state indicating that we are waiting for the user to
 # interact with their authenticator to approve the sign-in. They should see a
 # device prompt/pop-up with authentication options (or message indicating that
@@ -258,7 +258,7 @@ icon-loading-arrow-aria-label =
     .aria-label = Wird geladen
 # Used for passkey icon
 icon-passkey-aria-label =
-    .aria-label = Zugangsschlüssel
+    .aria-label = Passkey
 hearts-broken-image-aria-label =
     .aria-label = Ein Computer und ein Mobiltelefon mit jeweils einem Bild eines gebrochenen Herzens
 hearts-verified-image-aria-label =
@@ -367,7 +367,7 @@ link-expired-new-link-button = Neuen Link erhalten
 # immediately before remember-password-signin-link
 remember-password-text = Kennen Sie Ihr Passwort noch?
 # shown in the password reset flow when the account may have a passkey; immediately before remember-password-signin-link
-remember-password-passkey-text = Haben Sie einen Zugangsschlüssel oder kennen Sie Ihr Passwort?
+remember-password-passkey-text = Haben Sie einen Passkey oder kennen Sie Ihr Passwort?
 # link navigates to the sign in page
 remember-password-signin-link = Anmelden
 
@@ -790,12 +790,12 @@ flow-setup-2fa-prompt-heading = Zwei-Schritt-Authentifizierung einrichten
 # that requests two-step authentication setup.
 flow-setup-2fa-prompt-description = { $serviceName } erfordert, dass Sie die Zwei-Schritt-Authentifizierung einrichten, um Ihr Konto zu schützen.
 # Success banner shown at the top of the page when the user signed in with a passkey.
-flow-setup-2fa-prompt-passkey-success-banner = Erfolgreich mit Zugangsschlüssel angemeldet
+flow-setup-2fa-prompt-passkey-success-banner = Erfolgreich mit Passkey angemeldet
 # Body copy shown when the user signed in with a passkey and the service still
 # requires two-step authentication setup.
 # Variable { $serviceName } is the name of the product (e.g. Firefox Add-ons)
 # that requests two-step authentication setup.
-flow-setup-2fa-prompt-passkey-description = { $serviceName } benötigt auch eine Zwei-Schritt-Authentifizierung für Ihren { -product-mozilla-account }. Nach der Einrichtung benötigen Sie diese nicht mehr, wenn Sie sich mit einem Zugangsschlüssel anmelden.
+flow-setup-2fa-prompt-passkey-description = { $serviceName } benötigt auch eine Zwei-Schritt-Authentifizierung für Ihren { -product-mozilla-account }. Nach der Einrichtung benötigen Sie diese nicht mehr, wenn Sie sich mit einem Passkey anmelden.
 # "these authenticator apps" links to https://support.mozilla.org/kb/secure-firefox-account-two-step-authentication
 flow-setup-2fa-prompt-use-authenticator-apps = Sie können eine von <authenticationAppsLink>diesen Authentifizierungs-Apps</authenticationAppsLink> verwenden, um fortzufahren.
 flow-setup-2fa-prompt-continue-button = Weiter
@@ -1055,13 +1055,13 @@ display-name-success-alert-2 = Anzeigename aktualisiert
 
 ## PagePasskeyAdd - Loading page shown during passkey creation
 
-page-passkey-add-creating-heading = Zugangsschlüssel wird erstellt…
+page-passkey-add-creating-heading = Passkey wird erstellt…
 page-passkey-add-follow-prompts = Befolgen Sie die Aufforderungen auf Ihrem Gerät.
 page-passkey-add-cancel = Abbrechen
 
 ## Success / Error messages (shown in alert bar after returning to settings)
 
-page-passkey-add-success = Zugangsschlüssel erstellt
+page-passkey-add-success = Passkey erstellt
 page-passkey-add-error-system-v3 = Die Einrichtung des Passkeys konnte nicht abgeschlossen werden. Versuchen Sie es später erneut.
 
 ## Recent account activity
@@ -1121,26 +1121,26 @@ recent-activity-account-mfa-otp-sent = Autorisierung zur Kontoänderung angeford
 recent-activity-account-mfa-otp-verified = Kontoänderung autorisiert
 # The user entered an incorrect or expired code when trying to authorize a sensitive account change.
 recent-activity-account-mfa-otp-failed = Autorisierung zur Kontoänderung fehlgeschlagen
-recent-activity-account-passkey-registration-success = Zugangsschlüssel hinzugefügt
-recent-activity-account-passkey-registration-failure = Registrierung des Zugangsschlüssels fehlgeschlagen
-recent-activity-account-passkey-removed = Zugangsschlüssel entfernt
-recent-activity-account-passkey-authentication-success = Anmeldung mit Zugangsschlüssel abgeschlossen
-recent-activity-account-passkey-authentication-failure = Anmeldung mit Zugangsschlüssel fehlgeschlagen
+recent-activity-account-passkey-registration-success = Passkey hinzugefügt
+recent-activity-account-passkey-registration-failure = Registrierung des Passkeys fehlgeschlagen
+recent-activity-account-passkey-removed = Passkey entfernt
+recent-activity-account-passkey-authentication-success = Anmeldung mit Passkey abgeschlossen
+recent-activity-account-passkey-authentication-failure = Anmeldung mit Passkey fehlgeschlagen
 recent-activity-account-passwordless-login-otp-sent = Passwortloser Anmeldecode gesendet
 recent-activity-account-passwordless-login-otp-failed = Passwortloser Anmeldecode fehlgeschlagen
 recent-activity-account-passwordless-login-otp-verified = Passwortloser Anmeldecode verifiziert
 recent-activity-account-passwordless-registration-complete = Registrierung des passwortlosen Kontos abgeschlossen
 recent-activity-account-recovery-codes-set = Wiederherstellungscodes erstellt
 # A passkey is a sign-in method that replaces a password. This string is shown when a passkey was set up so it can also unlock the user's synced browser data (bookmarks, history, open tabs), which previously required their password.
-recent-activity-account-passkey-wrap-created = Zugangsschlüssel für Synchronisation aktiviert
+recent-activity-account-passkey-wrap-created = Passkey für Synchronisation aktiviert
 # A passkey is a sign-in method that replaces a password. This string is shown when an attempt to set a passkey up to unlock the user's synced browser data did not complete.
-recent-activity-account-passkey-wrap-creation-failure = Einrichtung der Synchronisation mit Zugangsschlüssel fehlgeschlagen
+recent-activity-account-passkey-wrap-creation-failure = Einrichtung der Synchronisation mit Passkey fehlgeschlagen
 # A passkey is a sign-in method that replaces a password. This string is shown when a passkey that could unlock the user's synced browser data had that access turned off, leaving the passkey itself usable for signing in.
-recent-activity-account-passkey-wrap-deleted = Synchronisierungszugriff für Zugangsschlüssel entfernt
+recent-activity-account-passkey-wrap-deleted = Synchronisierungszugriff für Passkey entfernt
 # A passkey is a sign-in method that replaces a password. This string is shown when an attempt to turn off a passkey's access to the user's synced browser data did not complete.
-recent-activity-account-passkey-wrap-deletion-failure = Synchronisierungszugriff für Zugangsschlüssel konnte nicht entfernt werden
+recent-activity-account-passkey-wrap-deletion-failure = Synchronisierungszugriff für Passkey konnte nicht entfernt werden
 # A passkey is a sign-in method that replaces a password. Resetting a forgotten password re-encrypts the user's synced browser data, which their passkeys can no longer unlock. This string is shown when that happened and the passkeys need to be set up for syncing again.
-recent-activity-account-passkey-wrap-invalidated = Zugangsschlüssel-Synchronisation nach Zurücksetzen des Passworts entfernt
+recent-activity-account-passkey-wrap-invalidated = Passkey-Synchronisation nach Zurücksetzen des Passworts entfernt
 # Security event was recorded, but the activity details are unknown or not shown to user
 recent-activity-unknown = Andere Kontoaktivitäten
 
@@ -1314,25 +1314,24 @@ passkey-sub-row-created-date = Erstellt: { $createdDate }
 # Variables:
 #   $lastUsedDate (String) - a localized date string
 passkey-sub-row-last-used-date = Zuletzt verwendet: { $lastUsedDate }
-passkey-sub-row-delete-title = Zugangsschlüssel löschen
+passkey-sub-row-delete-title = Passkey löschen
 # Screen reader label for the icon button that deletes a passkey.
 # Variables:
 #   $nickname (String) - the name the user gave the passkey
 passkey-sub-row-delete-label = { $nickname } löschen
 # Button to remove a passkey from the user's account, shown on narrow screens
 passkey-sub-row-remove-button = Entfernen
-passkey-delete-modal-heading = Ihren Zugangsschlüssel löschen?
-passkey-delete-modal-content-v3 = Dieser Zugangsschlüssel wird von Ihrem Konto entfernt. Sie müssen sich mit einem Passwort, einem anderen Zugangsschlüssel oder einem verknüpften Konto anmelden.
+passkey-delete-modal-heading = Ihren Passkey löschen?
+passkey-delete-modal-content-v3 = Dieser Passkey wird von Ihrem Konto entfernt. Sie müssen sich mit einem Passwort, einem anderen Passkey oder einem verknüpften Konto anmelden.
 passkey-delete-modal-cancel-button = Abbrechen
-passkey-delete-modal-confirm-button = Zugangsschlüssel löschen
-passkey-delete-success = Zugangsschlüssel gelöscht
-passkey-delete-error = Beim Löschen Ihres Zugangsschlüssels ist ein Problem aufgetreten. Versuchen Sie es in ein paar Minuten erneut.
-passkey-sub-row-rename-title = Zugangsschlüssel umbenennen
+passkey-delete-modal-confirm-button = Passkey löschen
+passkey-delete-success = Passkey gelöscht
+passkey-delete-error = Beim Löschen Ihres Passkeys ist ein Problem aufgetreten. Versuchen Sie es in ein paar Minuten erneut.
+passkey-sub-row-rename-title = Passkey umbenennen
 # Screen reader label for the icon button that renames a passkey.
 # Variables:
 #   $nickname (String) - the name the user gave the passkey
 passkey-sub-row-rename-label = { $nickname } umbenennen
-passkey-rename-modal-heading = Zugangsschlüssel umbenennen
 passkey-rename-modal-description = Geben Sie einen neuen Namen für diesen Zugangsschlüssel ein.
 passkey-rename-input-label = Name des Zugangsschlüssels
 passkey-rename-save-button = Speichern
