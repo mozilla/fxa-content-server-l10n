@@ -156,7 +156,7 @@ subscription-management-jump-to-heading = Symud i
 subscription-management-nav-free-trials = Profi am ddim
 subscription-management-nav-payment-details = Manylion talu
 subscription-management-nav-active-subscriptions = Tanysgrifiadau gweithredol
-subscription-management-nav-explore-products = Archwiliwch { -brand-mozilla } cynnyrch
+subscription-management-nav-explore-products = Edrychwch ar gynnyrch { -brand-mozilla }
 subscription-management-payment-details-heading = Manylion talu
 subscription-management-email-label = E-bost
 subscription-management-credit-balance-label = Balans credyd
@@ -188,11 +188,11 @@ subscription-management-iap-sub-expires-on-expiry-date = Yn dod i ben ar: { $dat
 subscription-management-button-manage-subscription-aria = Rheoli tanysgrifiad { $productName }
 subscription-management-button-manage-subscription-1 = Rheoli'r tanysgrifio
 # Heading for a section that lists other Mozilla products the customer can explore
-subscription-management-explore-products-heading = Archwiliwch { -brand-mozilla } cynnyrch
+subscription-management-explore-products-heading = Edrychwch ar gynnyrch { -brand-mozilla }
 # Accessible label for the list of Mozilla products the customer can explore
-subscription-management-explore-products-aria = { -brand-mozilla } cynnyrch i'w harchwilio
+subscription-management-explore-products-aria = Cynnyrch { -brand-mozilla } i'w hystyried
 subscription-management-explore-vpn-name = { -product-mozilla-vpn }
-subscription-management-explore-vpn-description = Syrffio, ffrydio a gweithio ar weinyddion mewn dros 30 o wledydd ar gysylltiad rhyngrwyd diogel â phersbectif newydd.
+subscription-management-explore-vpn-description = Syrffio, ffrydio a gweithio ar weinyddion mewn dros 30 o wledydd ar gysylltiad rhyngrwyd diogel gyda phersbectif newydd.
 subscription-management-explore-vpn-button = Archwiliwch { -product-mozilla-vpn }
 subscription-management-explore-relay-name = { -product-firefox-relay }
 subscription-management-explore-relay-description = Diogelwch eich cyfeiriad e-bost go iawn er mwyn helpu rheoli eich blwch derbyn.
