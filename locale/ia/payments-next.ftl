@@ -189,12 +189,16 @@ subscription-management-button-manage-subscription-aria = Gerer abonamento pro {
 subscription-management-button-manage-subscription-1 = Gerer abonamento
 # Heading for a section that lists other Mozilla products the customer can explore
 subscription-management-explore-products-heading = Explorar productos { -brand-mozilla }
+# Accessible label for the list of Mozilla products the customer can explore
+subscription-management-explore-products-aria = Productos { -brand-mozilla } a explorar
 subscription-management-explore-vpn-name = { -product-mozilla-vpn }
 subscription-management-explore-vpn-description = Naviga, specta films e labora sur servitores de ultra 30 paises per un connexion a Internet secur con una nove perspectiva.
 subscription-management-explore-vpn-button = Explorar { -product-mozilla-vpn }
 subscription-management-explore-relay-name = { -product-firefox-relay }
+subscription-management-explore-relay-description = Protege tu ver adresse de e-mail pro adjutar a controlar tu cassa de entrata.
 subscription-management-explore-relay-button = Explorar { -product-firefox-relay }
 subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
+subscription-management-explore-mdn-plus-description = Ressources pro disveloppatores, per disveloppatores. Supporta e personalisa { -product-mdn } con collectiones, avisos, e cortes de joco.
 # Button that links to the MDN Plus page, where people can support MDN
 subscription-management-explore-mdn-plus-button = Supportar { -product-mdn }
 error-payment-method-banner-title-expired-card = Carta expirate
