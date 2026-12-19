@@ -156,7 +156,7 @@ subscription-management-jump-to-heading = Hoppa till
 subscription-management-nav-free-trials = Kostnadsfria provperioder
 subscription-management-nav-payment-details = Betalningsinformation
 subscription-management-nav-active-subscriptions = Aktiva prenumerationer
-subscription-management-nav-explore-products = Utforska { -brand-mozilla } produkter
+subscription-management-nav-explore-products = Upptäck produkter från { -brand-mozilla }
 subscription-management-payment-details-heading = Betalningsinformation
 subscription-management-email-label = E-post
 subscription-management-credit-balance-label = Kredit
@@ -188,12 +188,12 @@ subscription-management-iap-sub-expires-on-expiry-date = Upphör { $date }
 subscription-management-button-manage-subscription-aria = Hantera prenumerationer för { $productName }
 subscription-management-button-manage-subscription-1 = Hantera prenumerationer
 # Heading for a section that lists other Mozilla products the customer can explore
-subscription-management-explore-products-heading = Utforska { -brand-mozilla } produkter
+subscription-management-explore-products-heading = Upptäck produkter från { -brand-mozilla }
 # Accessible label for the list of Mozilla products the customer can explore
 subscription-management-explore-products-aria = { -brand-mozilla } produkter att utforska
 subscription-management-explore-vpn-name = { -product-mozilla-vpn }
 subscription-management-explore-vpn-description = Surfa, strömma och utför arbete på servrar i över 30 länder för en säker internetanslutning med ett nytt perspektiv.
-subscription-management-explore-vpn-button = Utforska { -product-mozilla-vpn }
+subscription-management-explore-vpn-button = Upptäck { -product-mozilla-vpn }
 subscription-management-explore-relay-name = { -product-firefox-relay }
 subscription-management-explore-relay-description = Skydda din riktiga e-postadress, för bättre kontroll över din inkorg.
 subscription-management-explore-relay-button = Utforska { -product-firefox-relay }
