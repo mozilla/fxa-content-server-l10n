@@ -193,12 +193,12 @@ subscription-management-explore-products-heading = Raziščite izdelke { -brand-
 subscription-management-explore-products-aria = Izdelki { -brand-mozilla(sklon: "rodilnik") }, ki jih lahko odkrijete
 subscription-management-explore-vpn-name = { -product-mozilla-vpn }
 subscription-management-explore-vpn-description = Brskajte, pretakajte in se delajte na strežnikih v več kot 30 državah za varno internetno povezavo z novo perspektivo.
-subscription-management-explore-vpn-button = Odkrijte { -product-mozilla-vpn }
+subscription-management-explore-vpn-button = Odkrij { -product-mozilla-vpn }
 subscription-management-explore-relay-name = { -product-firefox-relay }
 subscription-management-explore-relay-description = Zaščitite svoj pravi e-poštni naslov za lažji nadzor nad prejeto pošto.
-subscription-management-explore-relay-button = Raziščite { -product-firefox-relay }
+subscription-management-explore-relay-button = Odkrij { -product-firefox-relay }
 subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
-subscription-management-explore-mdn-plus-description = Viri za razvijalce, od razvijalcev. Podprite { -product-mdn } in si ga prilagodite z zbirkami, obvestili in igrišči.
+subscription-management-explore-mdn-plus-description = Viri za razvijalce, od razvijalcev. Podprite { -product-mdn } in si ga uredite po svoje z zbirkami, obvestili in igrišči.
 # Button that links to the MDN Plus page, where people can support MDN
 subscription-management-explore-mdn-plus-button = Podpri { -product-mdn }
 error-payment-method-banner-title-expired-card = Kartica je potekla
