@@ -195,6 +195,15 @@ subscription-management-explore-products-heading = Arakatu { -brand-mozilla } pr
 # Accessible label for the list of Mozilla products the customer can explore
 subscription-management-explore-products-aria = Arakatzeko { -brand-mozilla } produktuak
 subscription-management-explore-vpn-name = { -product-mozilla-vpn }
+subscription-management-explore-vpn-description = Nabigatu, ikusi edukiak zuzenean eta egin lana 30 herrialde baino gehiagotako zerbitzarietan, Interneterako konexio segurua ikuspegi berri batekin izateko.
+subscription-management-explore-vpn-button = Arakatu { -product-mozilla-vpn }
+subscription-management-explore-relay-name = { -product-firefox-relay }
+subscription-management-explore-relay-description = Babestu zure benetako helbide elektronikoa zure sarrera-ontzia kontrolatzen laguntzeko.
+subscription-management-explore-relay-button = Arakatu { -product-firefox-relay }
+subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
+subscription-management-explore-mdn-plus-description = Garatzaileentzako baliabideak, garatzaileek eginda. Lagundu { -product-mdn } eta pertsonalizatu bildumekin, jakinarazpenekin eta jolaserako eremuekin.
+# Button that links to the MDN Plus page, where people can support MDN
+subscription-management-explore-mdn-plus-button = Lagundu { -product-mdn }
 error-payment-method-banner-title-expired-card = Iraungitako txartela
 error-payment-method-banner-message-add-new-card = Gehitu txartel edo ordainketa-metodo berria zure harpidetzetan etenaldia ekiditeko.
 error-payment-method-banner-label-update-payment-method = Eguneratu ordainketa-metodoa
