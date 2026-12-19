@@ -3,6 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Badge component
+## A small inline label for a short status or descriptor.
+
+# Label of a badge that marks a feature as in beta
+badge-beta = Beta
+# Label of a badge that marks a feature as new
+badge-new = Nove
+
 ## Banner component
 
 resend-code-success-banner-heading = Un nove codice ha essite inviate a tu email.
@@ -1426,6 +1434,8 @@ se-remove-email =
 se-refresh-email =
     .title = Actualisar le email
 se-unverified-2 = Non confirmate
+# Badge shown next to a secondary email that is not confirmed yet
+se-unverified-3 = Non confirmate
 se-resend-code-2 =
     Confirmation necessari. <button>Reinviar le codice de confirmation</button> 
     si illo non es in tu cassa de entrata o dossier de spam.

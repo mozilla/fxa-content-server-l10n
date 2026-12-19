@@ -186,6 +186,14 @@ subscription-management-iap-sub-expires-on-expiry-date = Expira le { $date }
 # $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
 subscription-management-button-manage-subscription-aria = Gerer abonamento pro { $productName }
 subscription-management-button-manage-subscription-1 = Gerer abonamento
+subscription-management-explore-vpn-name = { -product-mozilla-vpn }
+subscription-management-explore-vpn-description = Naviga, specta films e labora sur servitores de ultra 30 paises per un connexion a Internet secur con una nove perspectiva.
+subscription-management-explore-vpn-button = Explorar { -product-mozilla-vpn }
+subscription-management-explore-relay-name = { -product-firefox-relay }
+subscription-management-explore-relay-button = Explorar { -product-firefox-relay }
+subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
+# Button that links to the MDN Plus page, where people can support MDN
+subscription-management-explore-mdn-plus-button = Supportar { -product-mdn }
 error-payment-method-banner-title-expired-card = Carta expirate
 error-payment-method-banner-message-add-new-card = Adde un nove carta o methodo de pagamento pro evitar interruption a tu abonamentos.
 error-payment-method-banner-label-update-payment-method = Actualisar methodo de pagamento
