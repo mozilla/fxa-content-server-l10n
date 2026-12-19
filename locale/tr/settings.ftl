@@ -3,6 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Badge component
+## A small inline label for a short status or descriptor.
+
+# Label of a badge that marks a feature as in beta
+badge-beta = Beta
+# Label of a badge that marks a feature as new
+badge-new = Yeni
+
 ## Banner component
 
 resend-code-success-banner-heading = E-postanıza yeni bir kod gönderildi.
@@ -374,6 +382,7 @@ error-bad-request-page-title = Hatalı istek
 ## Users see this on their mobile device when they open the pairing link
 ## outside the Firefox app. It tells them how to finish pairing in Firefox.
 
+pair-unsupported-hint-heading = Eşleştirmeyi uygulamada tamamlayın
 # Shown first when the page is open inside another app, which the user must close
 pair-unsupported-hint-step-close-page = Bu sayfayı kapatın
 # <b> emphasises the name of the button the user taps in Firefox
@@ -1510,6 +1519,8 @@ auth-error-218 = Yedek kimlik doğrulama kodları eksik olduğu için kurtarma t
 auth-error-219 = Bu telefon numarası çok fazla hesaba kayıtlı. Lütfen farklı bir numara deneyin.
 auth-error-224 = Geçiş anahtarı bulunamadı
 auth-error-225 = Geçiş anahtarı zaten kayıtlı
+# "one" means one of the user's existing passkeys, which they can delete in account settings.
+auth-error-226-2 = Geçiş anahtarı sınırına ulaşıldı. Yeni bir tane oluşturmak için geçiş anahtarlarınızdan birini silin.
 auth-error-227 = Geçiş anahtarı doğrulaması başarısız oldu
 auth-error-228 = Geçiş anahtarı kaydı başarısız
 auth-error-233 = Geçiş anahtarı oluşturmak için cihazınızda veya güvenlik anahtarınızda ekran kilidi, PIN, parmak izi ya da yüz tanıma özelliğini ayarlayın. Ardından tekrar deneyin.
