@@ -193,6 +193,11 @@ subscription-management-explore-products-heading = Utforsk { -brand-mozilla }-pr
 subscription-management-explore-products-aria = { -brand-mozilla }-produkt å utforske
 subscription-management-explore-vpn-name = { -product-mozilla-vpn }
 subscription-management-explore-vpn-description = Surf, strøym og få jobben gjort på serverar i over 30 land med ei sikker internettilkopling, og eit nytt perspektiv.
+subscription-management-explore-vpn-button = Utforsk { -product-mozilla-vpn }
+subscription-management-explore-relay-name = { -product-firefox-relay }
+subscription-management-explore-relay-description = Vern den verkelege e-postadressa din for å få kontroll over innboksen din.
+subscription-management-explore-relay-button = Utforsk { -product-firefox-relay }
+subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
 # Button that links to the MDN Plus page, where people can support MDN
 subscription-management-explore-mdn-plus-button = Støtt { -product-mdn }
 error-payment-method-banner-title-expired-card = Utgått kort

@@ -632,6 +632,7 @@ dc-learn-more = Les meir
 ## Synced data row
 
 dc-subheader-synced-data = Synkroniserte data
+dc-synced-data-delete-button = Slett synkroniserte data
 drop-down-menu-title-2 = { -product-mozilla-account }-meny
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
@@ -658,6 +659,8 @@ delete-sync-data-heading = Slette synkroniserte data?
 delete-sync-data-this-device = { $deviceName } (denne eininga)
 # Shown in place of a device name when the device didn't report one
 delete-sync-data-unknown-device = Ukjend eining
+# Heading above the list of devices the user can choose to sign out of
+delete-sync-data-sign-out-heading = Logg ut for å stoppe synkronisering av data
 # Shown beside a device the user checked to sign out of
 delete-sync-data-sign-out-badge = Logg ut
 delete-sync-data-cancel = Avbryt
@@ -1417,6 +1420,8 @@ se-remove-email =
 se-refresh-email =
     .title = Oppdater e-postadresse
 se-unverified-2 = ikkje stadfesta
+# Badge shown next to a secondary email that is not confirmed yet
+se-unverified-3 = Ikkje stadfesta
 se-resend-code-2 =
     Stadfesting nødvendig. <button>Send stadfestingskoden på nytt</button>
     viss han ikkje er i innboksen eller søppelpostmappa.
@@ -2025,6 +2030,9 @@ pair2-authority-timeout-and-cancel-sync-settings-button = Synkroniseringsinnstil
 # Browser tab title for the page shown on the computer when the device pairing attempt timed out.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 pair2-authority-timeout-and-cancel-timeout-page-title = Tilkoplinga fekk tidsavbrot
+# Browser tab title for the page shown on the computer when the device pairing attempt was cancelled.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-timeout-and-cancel-cancelled-page-title = Paring avbroten
 
 ## ApproveSignIn page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device after scanning the pairing QR code
@@ -2134,6 +2142,9 @@ pair2-supplicant-timeout-and-cancel-signed-in-description = For å kople til kon
 # Browser tab title for the page shown on the mobile device when the device pairing attempt timed out.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 pair2-supplicant-timeout-and-cancel-timeout-page-title = Tilkoplinga fekk tidsavbrot
+# Browser tab title for the page shown on the mobile device when the device pairing attempt was cancelled.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-timeout-and-cancel-cancelled-page-title = Paring avbroten
 # Browser tab title for the page shown on the mobile device when it is already signed in to an account and cannot be paired.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 pair2-supplicant-timeout-and-cancel-signed-in-page-title = Eininga er allereie innlogga
