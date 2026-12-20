@@ -1796,6 +1796,9 @@ auth-totp-input-label = 6 basamaklı kodu yazın
 auth-totp-confirm-button = Onayla
 # Error displayed in a tooltip when the form is submitted without a code
 auth-totp-code-required-error = Kimlik doğrulama kodu gerekli
+# Browser tab title for the page where the user enters a two-step authentication code to continue pairing a device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+auth-totp-page-title = İki aşamalı doğrulama ile eşleştir
 
 ## WaitForSupp page - Part of the devide pairing flow
 ## Users see this page when they have started to pair a second (or more) device to their account
@@ -1974,6 +1977,9 @@ pair2-authority-continue-on-mobile-heading = Mobil cihazınızdan devam edin
 pair2-authority-continue-on-mobile-description = Telefonunuzda veya tabletinizde gösterilen adımları izleyin.
 # Dismisses the pairing attempt
 pair2-authority-continue-on-mobile-cancel-button = Vazgeç
+# Browser tab title for the page telling the user to continue connecting their device on their mobile device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-continue-on-mobile-page-title = Mobil cihazınızdan devam edin
 
 ## DownloadFirefox page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their computer when Firefox is needed to continue pairing.
@@ -2015,6 +2021,9 @@ pair2-authority-sync-success-heading-v2 = Cihazınız bağlandı
 pair2-authority-sync-success-description-v2 = Eşitleme sürüyor. Eşitlenen verilerinizin görünmesi biraz zaman alabilir. Bu sırada gezinmeye devam edebilirsiniz.
 # Opens the browser settings that control what is synced
 pair2-authority-sync-success-sync-settings-button-v2 = Eşitleme ayarlarını yönet
+# Browser tab title for the page shown when a mobile device has been connected and syncing has started.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-sync-success-page-title = Cihaz bağlandı
 
 ## TimeoutAndCancel page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their computer when pairing stopped without succeeding,
@@ -2030,6 +2039,12 @@ pair2-authority-timeout-and-cancel-canceled-description = Fikrinizi değiştirir
 pair2-authority-timeout-and-cancel-try-again-button = Yeniden dene
 # Takes the user to their Sync settings. "Sync" names the Firefox feature here, not the action.
 pair2-authority-timeout-and-cancel-sync-settings-button = Eşitleme ayarları
+# Browser tab title for the page shown on the computer when the device pairing attempt timed out.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-timeout-and-cancel-timeout-page-title = Bağlantı zaman aşımına uğradı
+# Browser tab title for the page shown on the computer when the device pairing attempt was cancelled.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-timeout-and-cancel-cancelled-page-title = Eşleştirme iptal edildi
 
 ## ApproveSignIn page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device after scanning the pairing QR code
@@ -2041,6 +2056,9 @@ pair2-supplicant-approve-sign-in-heading = Eşitlemek için son bir adım
 pair2-supplicant-approve-sign-in-instruction = Girişi bilgisayarınızdan onaylayın.
 # Dismisses the pairing attempt
 pair2-supplicant-approve-sign-in-cancel-button = Vazgeç
+# Browser tab title for the page shown on the mobile device while the user approves the sign-in on their computer. "sync" is a verb, referring to syncing data between the user’s devices.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-approve-sign-in-page-title = Eşitlemek için son bir adım
 
 ## ConnectThisDevice page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device after scanning the pairing QR code
@@ -2055,6 +2073,9 @@ pair2-supplicant-connect-this-device-heading = Bu cihaz hesabınıza bağlansın
 pair2-supplicant-connect-this-device-connect-button = Bağla
 # Dismisses the pairing attempt
 pair2-supplicant-connect-this-device-cancel-button = Vazgeç
+# Browser tab title for the page shown on the mobile device where the user confirms connecting it to their account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-connect-this-device-page-title = Bu cihazı bağla
 
 ## DownloadFirefox page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device when pairing reaches a browser that is
@@ -2093,6 +2114,9 @@ pair2-supplicant-ready-to-scan-learn-more-link = Daha fazla bilgi al
 pair2-supplicant-sync-success-heading = Cihazınız bağlandı
 # "Syncing" here means copying data between the user's devices
 pair2-supplicant-sync-success-description-v2 = Eşitleme sürüyor. Eşitlenen verilerinizin görünmesi biraz zaman alabilir. Bu sırada gezinmeye devam edebilirsiniz.
+# Browser tab title for the page shown on the mobile device when it has been connected and syncing has started.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-sync-success-page-title = Cihaz bağlandı
 
 ## TimeoutAndCancel page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device when pairing ends without connecting,
@@ -2572,6 +2596,9 @@ signin-unblock-support-link = Neden böyle bir şey oldu?
 # tab. Firefox will attempt to send the user back to their original tab to use an email mask after
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-unblock-desktop-relay = { -brand-firefox }, giriş yaptıktan sonra sizi e-posta maskesi kullanmaya yönlendirecektir.
+# Browser tab title for the page where the user enters the authorization code emailed to them to approve a blocked sign-in attempt.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-unblock-page-title = Bu girişe izin ver
 
 ## ConfirmSignupCode page
 ## Users see this page after they have initiated account sign up,
