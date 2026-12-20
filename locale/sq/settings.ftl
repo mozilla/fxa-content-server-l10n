@@ -1468,6 +1468,40 @@ pair-wait-for-auth-heading-text = Miratim i domosdoshëm tani <span>që nga paji
 
 pair-unsupported-header = Çiftoji duke përdorur një aplikacion
 pair-unsupported-message = Përdorët kamerën e sistemit? Duhet të bëni çiftim që nga brenda aplikacionit { -brand-firefox }.
+# Browser tab title for the page shown to a desktop { -brand-firefox } user when something went wrong and device pairing cannot continue.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-unsupported-desktop-firefox-fallback-page-title = Diç shkoi ters
+
+## ContinueOnMobile page - Part of the desktop-to-mobile pairing flow
+## Users see this on their computer after scanning the pairing QR code with
+## their phone. It confirms the flow has moved to the mobile device and waits
+## for the remaining steps to be completed there.
+
+# Dismisses the pairing attempt
+pair2-authority-continue-on-mobile-cancel-button = Anuloje
+
+## ScanQR page - Part of the desktop-to-mobile pairing flow
+## Users see this on their computer. It shows a QR code that they scan with
+## their phone or tablet to connect the two devices and start syncing.
+
+# Button shown below the QR code card. Leaves the pairing flow and takes the user to their account settings.
+pair2-authority-scan-qr-skip-button = Hëpërhë anashkaloje
+
+## TimeoutAndCancel page - Part of the desktop-to-mobile pairing flow
+## Users see this on their computer when pairing stopped without succeeding,
+## either because it timed out or because it was canceled. Both cases offer to
+## start pairing over again.
+
+# Restarts the pairing flow
+pair2-authority-timeout-and-cancel-try-again-button = Riprovoni
+
+## ApproveSignIn page - Part of the desktop-to-mobile pairing flow
+## Users see this on their mobile device after scanning the pairing QR code
+## shown on their computer. It waits for them to approve the sign-in on the
+## computer, and shows that computer's details so they can verify the request.
+
+# Dismisses the pairing attempt
+pair2-supplicant-approve-sign-in-cancel-button = Anuloje
 
 ## Permissions page
 ## Users see this page during sign-in or sign-up when a relying party is not a
@@ -1476,6 +1510,10 @@ pair-unsupported-message = Përdorët kamerën e sistemit? Duhet të bëni çift
 ## read. It does not offer a choice.
 
 permissions-label-email = Adresë email
+permissions-label-display-name = Emër në ekran
+permissions-label-avatar = Foto llogarie
+permissions-continue-button = Vazhdo
+permissions-cancel-button = Anuloje
 
 ## ServiceWelcome page
 ## Shown to users after signup/signin for services like VPN
