@@ -1469,6 +1469,14 @@ pair-wait-for-auth-heading-text = Miratim i domosdoshëm tani <span>që nga paji
 pair-unsupported-header = Çiftoji duke përdorur një aplikacion
 pair-unsupported-message = Përdorët kamerën e sistemit? Duhet të bëni çiftim që nga brenda aplikacionit { -brand-firefox }.
 
+## Permissions page
+## Users see this page during sign-in or sign-up when a relying party is not a
+## trusted Mozilla application, or when it asks for consent explicitly.
+## The page informs the user which profile information the relying party can
+## read. It does not offer a choice.
+
+permissions-label-email = Adresë email
+
 ## ServiceWelcome page
 ## Shown to users after signup/signin for services like VPN
 
@@ -1567,6 +1575,7 @@ confirm-totp-reset-password-use-different-account = Përdorni një llogari tjet�
 ## ResetPassword start page
 
 password-reset-flow-heading = Ricaktoni fjalëkalimin tuaj
+password-reset-forgot-heading = Harruat fjalëkalimin?
 password-reset-email-input =
     .label = Jepni email-in tuaj
 password-reset-submit-button-2 = Vazhdo
@@ -1638,6 +1647,12 @@ signin-link-expired-message-2 = Lidhja që klikuat, ka skaduar, ose është për
 
 ## Signin page
 
+# Browser tab title for the page where the user enters their password to sign in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-password-page-title = Jepni fjalëkalimin tuaj
+# Browser tab title for the sign-in page shown when the user already has a saved session on this device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-cached-page-title = Hyni
 # Strings within the <span> elements appear as a subheading.
 signin-password-needed-header-2 = Jepni fjalëkalimin tuaj <span>për { -product-mozilla-account } tuaj</span>
 # $serviceName - the name of the service which the user authenticating for
@@ -1688,6 +1703,11 @@ signin-passkey-fallback-heading = Që të bëhet njëkohësimi, jepni fjalëkali
 signin-passkey-fallback-body = Që të ruhen të parrezik të dhënat tuaja, ju duhet të jepni fjalëkalimin tuaj, kur përdorni këtë kyçkalim.
 signin-passkey-fallback-password-label = Fjalëkalim
 signin-passkey-fallback-continue = Vazhdo
+# Link in a banner explaining why a passkey couldn’t be used to sign in to sync. Opens a support article about troubleshooting passkeys.
+signin-passkey-fallback-wrap-unusable-link = Mësoni më tepër
+# Browser tab title for the page where the user enters their password after using a passkey to sign in, so they can sync.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-passkey-fallback-page-title = Që të bëhet njëkohësimi, jepni fjalëkalimin tuaj
 
 ## SigninPasswordlessCode page
 ## Users are prompted to enter a code sent to their email for passwordless authentication.
@@ -1705,6 +1725,7 @@ signin-passwordless-code-instruction =
         [one] Jepni brenda { $expirationMinutes } minute kodin që u dërgua te <email>{ $email }</email>
        *[other] Jepni brenda { $expirationMinutes } minutash kodin që u dërgua te <email>{ $email }</email>
     }
+signin-passwordless-code-input-label-v2 = Jepni kodin 6-shifror
 signin-passwordless-code-confirm-button = Ripohojeni
 signin-passwordless-code-required-error = Lypset kod ripohimi
 signin-passwordless-code-expired = Skadoi kodi?
@@ -1930,3 +1951,6 @@ signup-confirmed-sync-description-v2 = Fjalëkalimet tuaj, adresa, faqerojtës, 
 signup-confirmed-sync-add-device-link = Shtoni pajisje tjetër
 signup-confirmed-sync-manage-sync-button = Administroni njëkohësim
 signup-confirmed-sync-set-password-success-banner = U krijua fjalëkalim njëkohësimesh
+# Browser tab title for the page confirming that sync is turned on after the user confirmed their account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signup-confirmed-sync-page-title = Njëkohësimi është i aktivizuar
