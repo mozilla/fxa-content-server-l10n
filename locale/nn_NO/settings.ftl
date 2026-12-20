@@ -1024,6 +1024,12 @@ delete-account-password-input =
 delete-account-cancel-button = Avbryt
 delete-account-delete-button-2 = Slett
 
+## Delete synced data flow
+## Reached from the "Synced data" row in Settings > Data Collection and Use.
+
+delete-sync-data-page-title = Slett synkroniserte data
+delete-sync-data-back-button-title = Tilbake til innstillingar
+
 ## Display name page
 
 display-name-page-title =
@@ -1296,6 +1302,12 @@ passkey-sub-row-created-date = Oppretta: { $createdDate }
 #   $lastUsedDate (String) - a localized date string
 passkey-sub-row-last-used-date = Sist brukt: { $lastUsedDate }
 passkey-sub-row-delete-title = Slett passnøkkel
+# Screen reader label for the icon button that deletes a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-delete-label = Slett { $nickname }
+# Button to remove a passkey from the user's account, shown on narrow screens
+passkey-sub-row-remove-button = Fjern
 passkey-delete-modal-heading = Slette passnøkkelen?
 passkey-delete-modal-content-v3 = Denne passnøkkelen vil bli fjerna frå kontoen din. Du må logge på med eit passord, ein annan passnøkkel eller ein tilknytt konto.
 passkey-delete-modal-cancel-button = Avbryt
@@ -1303,6 +1315,10 @@ passkey-delete-modal-confirm-button = Slett passnøkkel
 passkey-delete-success = Passnøkkel sletta
 passkey-delete-error = Det oppstod eit problem med å slette passnøkkelen din. Prøv igjen om nokre minutt.
 passkey-sub-row-rename-title = Byt namn på passnøkkel
+# Screen reader label for the icon button that renames a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-rename-label = Gje nytt namn til { $nickname }
 passkey-rename-modal-heading = Byt namn på passnøkkel
 passkey-rename-modal-description = Skriv inn eit nytt namn for denne passnøkkelen
 passkey-rename-input-label = Passnøkkelnamn
@@ -1339,6 +1355,8 @@ passkey-row-header = Passnøklar
 passkey-row-enabled = Aktivert
 passkey-row-not-set = Ikkje innstilt
 passkey-row-action-create = Opprett
+# Screen reader label for the button that creates a passkey. Must start with the passkey-row-action-create text.
+passkey-row-action-create-label = Opprett passnøkkel
 passkey-row-description = Gjer innlogging enklare og sikrare ved å bruke telefonen din eller ei anna støtta eining for å få tilgang til kontoen din.
 # External link to a support article about passkeys.
 passkey-row-info-link-2 = Les meir
