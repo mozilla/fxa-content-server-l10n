@@ -1588,7 +1588,7 @@ passkey-registration-error-invalid-state-v2 = Kunne ikke fullføre oppsettet av 
 # Shown when the chosen authenticator (for example, a security key or password manager) can’t meet the passkey requirements.
 # "Authenticator" means whatever stores the passkey (a device, security key, or password manager),
 # not an authenticator app that generates two-step authentication codes.
-passkey-registration-error-constraint-v2 = Kunne ikke fullføre oppsettet av passnøkkelen. Prøv på nytt med en annen autentikator.
+passkey-registration-error-constraint-v2 = Kunne ikke fullføre oppsettet av passnøkkelen. Prøv på nytt med en annen autentiseringsløsning.
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = Kunne ikke logge inn med en passnøkkel
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
