@@ -2761,10 +2761,16 @@ signin-unblock-support-link = Hvorfor skjer dette?
 # tab. Firefox will attempt to send the user back to their original tab to use an email mask after
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-unblock-desktop-relay = { -brand-firefox } vil prøve å sende deg tilbake til å bruke et e-postalias etter at du har logget inn.
+# Browser tab title for the page where the user enters the authorization code emailed to them to approve a blocked sign-in attempt.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-unblock-page-title = Godkjenn denne innloggingen
 
 ## ConfirmSignupCode page
 ## Users see this page after they have initiated account sign up,
 
+# Browser tab title for the page where the user enters the confirmation code emailed to them to finish signing up.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-signup-code-page-title-2 = Bekreft e-postadressen din
 # String within the <span> element appears on a separate line
 # If more appropriate in a locale, the string within the <span>, "for your { -product-mozilla-account }"
 # can stand alone as "{ -product-mozilla-account }"
@@ -2802,6 +2808,9 @@ signup-sync-info = Synkroniser passordene, bokmerkene og mer overalt hvor du bru
 signup-sync-info-with-payment = Synkroniser passordene, betalingsmåter, bokmerkene og mer overalt hvor du bruker { -brand-firefox }.
 # Clicking on this link returns the user to the beginning of the flow so they can enter a new email address
 signup-change-email-link = Endre e-postadresse
+# Browser tab title for the page where the user creates a password to sign up for an account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signup-page-title = Opprett kontoen din
 
 ## SignupConfirmedSync page
 ## Shown to users when they finish confirming their account through Sync
@@ -2815,6 +2824,9 @@ signup-confirmed-sync-description-v2 = Passordene, adressene, bokmerkene, histor
 signup-confirmed-sync-add-device-link = Legg til en annen enhet
 signup-confirmed-sync-manage-sync-button = Behandle synkronisering
 signup-confirmed-sync-set-password-success-banner = Synkroniseringspassord opprettet
+# Browser tab title for the page confirming that sync is turned on after the user confirmed their account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signup-confirmed-sync-page-title = Synkronisering er slått på
 
 ## UpdateFirefox page
 ## Shown when the browser is too old to use a Mozilla account
@@ -2822,3 +2834,6 @@ signup-confirmed-sync-set-password-success-banner = Synkroniseringspassord oppre
 update-firefox-heading = { -brand-firefox } må oppdateres
 update-firefox-description = Din { -product-mozilla-account } bruker funksjoner som ikke støttes i din versjon av { -brand-firefox }. Last ned og installer den nyeste versjonen av { -brand-firefox } for å fortsette.
 update-firefox-download-button = Last ned siste
+# Browser tab title for the page shown when the browser is too old to use a Mozilla account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+update-firefox-page-title = { -brand-firefox }-oppdatering kreves
