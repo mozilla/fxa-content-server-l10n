@@ -2340,6 +2340,9 @@ confirm-reset-password-otp-submit-button = Fortsett
 confirm-reset-password-otp-resend-code-button = Send koden på nytt
 # Link to cancel the password reset and sign in with a different account
 confirm-reset-password-otp-different-account-link = Bruk en annen konto
+# Browser tab title for the page where the user enters the confirmation code emailed to them to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-reset-password-with-code-page-title = Sjekk e-posten din for å tilbakestille passordet ditt
 
 ## PasswordResetConfirmTotp Page
 
@@ -2350,6 +2353,9 @@ confirm-totp-reset-password-trouble-code = Har du problemer med å oppgi kode?
 confirm-totp-reset-password-confirm-button = Bekreft
 confirm-totp-reset-password-input-label-v2 = Skriv inn 6-sifret kode
 confirm-totp-reset-password-use-different-account = Bruk en annen konto
+# Browser tab title for the page where the user enters a two-step authentication code to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-totp-reset-password-page-title = Tilbakestill passord med totrinns-autentisering
 
 ## ResetPassword start page
 
@@ -2371,6 +2377,9 @@ password-reset-flow-page-title = Tilbakestill passord
 reset-password-complete-header = Passordet ditt er tilbakestilt
 # $serviceName is a product name such as Monitor, Relay
 reset-password-confirmed-cta = Fortsett til { $serviceName }
+# Browser tab title for the page confirming that the user’s password was reset.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+reset-password-confirmed-page-title = Tilbakestilling av passord fullført
 
 ## Reset password recovery method page
 ## This page is shown to users when they are having trouble resetting their
@@ -2390,6 +2399,9 @@ password-reset-recovery-method-code-info =
 # Shown when a backend service fails and a code cannot be sent to the user's recovery phone.
 password-reset-recovery-method-send-code-error-heading = Det oppstod et problem da en kode skulle sendes til gjenopprettingstelefonen din
 password-reset-recovery-method-send-code-error-description = Prøv igjen senere, eller bruk reserve-autentiseringskodene dine.
+# Browser tab title for the page where the user chooses a recovery method to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+password-reset-recovery-method-page-title = Tilbakestill passord med en gjenopprettingsmetode
 
 ## ResetPasswordRecoveryPhone page
 
@@ -2411,6 +2423,9 @@ reset-password-recovery-phone-code-verification-error-heading = Det oppstod et p
 reset-password-recovery-phone-general-error-description = Prøv igjen senere.
 reset-password-recovery-phone-invalid-code-error-description = Koden er ugyldig eller utløpt.
 reset-password-recovery-phone-invalid-code-error-link = Bruk reserve-autentiseringskoder i stedet?
+# Browser tab title for the page where the user enters a code sent to their recovery phone to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+reset-password-recovery-phone-page-title = Tilbakestill passord med gjenopprettingstelefon
 reset-password-with-recovery-key-verified-page-title = Passordet er tilbakestilt
 reset-password-complete-new-password-saved = Nytt passord lagret!
 reset-password-complete-recovery-key-created = Ny kontogjenopprettingsnøkkel er opprettet. Last ned og oppbevar den nå.
@@ -2418,6 +2433,9 @@ reset-password-complete-recovery-key-download-info =
     Denne nøkkelen er viktig for
     datagjenoppretting hvis du glemmer passordet ditt. <b>Last ned og lagre den sikkert
     nå, da du ikke vil kunne få tilgang til denne siden igjen senere.</b>
+# Browser tab title for the page where the user adds a hint for their new account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+reset-password-with-recovery-key-verified-hint-page-title = Legg til et hint for gjenopprettingsnøkkelen
 
 ## ServerError page
 ## Shown when the server fails to handle a request
@@ -2440,9 +2458,24 @@ complete-signin-error-header = Bekreftelsesfeil
 # The user followed a signin confirmation link, but that link is expired and no longer valid
 signin-link-expired-header = Bekreftelseslenken er utløpt
 signin-link-expired-message-2 = Lenken du klikket på er utløpt eller har allerede blitt brukt.
+# Browser tab title for the page shown when something went wrong while confirming a sign-in from an emailed link.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+complete-signin-error-page-title = Feil ved bekreftelse av innlogging
+# Browser tab title for the page shown while a sign-in is being confirmed from an emailed link.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+complete-signin-validating-page-title = Bekrefter innlogging
 
 ## Signin page
 
+# Browser tab title for the page where the user enters their password to sign in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-password-page-title = Skriv inn passordet ditt
+# Browser tab title for the sign-in page shown when the user already has a saved session on this device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-cached-page-title = Logg inn
+# Browser tab title for the page where the user picks how to sign in when their account has no password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-alternative-auth-page-title = Velg en påloggingsmetode
 # Strings within the <span> elements appear as a subheading.
 signin-password-needed-header-2 = Skriv inn passordet ditt <span>for { -product-mozilla-account } din</span>
 # Submit button label when the sign-in turns Sync on (user was sent here to set up Sync, e.g. from pairing)
@@ -2479,6 +2512,9 @@ report-signin-body = Du har fått e-post om forsøk på å få tilgang til konto
 report-signin-submit-button = Rapporter aktivitet
 report-signin-support-link = Hvorfor skjer dette?
 report-signin-error = Beklager, det oppstod et problem under innsending av rapporten.
+# Browser tab title for the page where the user can report a sign-in attempt to their account that they did not make.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+report-signin-page-title = Rapporter uautorisert innlogging
 signin-bounced-header = Beklager. Vi har låst kontoen din.
 # $email (string) - The user's email.
 signin-bounced-message = Bekreftelsesmeldingen vi sendte til { $email } ble returnert, og vi har låst kontoen din for å beskytte dataene dine i { -brand-firefox }.
@@ -2486,6 +2522,9 @@ signin-bounced-message = Bekreftelsesmeldingen vi sendte til { $email } ble retu
 signin-bounced-help = Om dette er en gyldig e-postadresse, <linkExternal>la oss få vite det</linkExternal> slik at vi kan hjelpe deg med å låse opp kontoen din.
 signin-bounced-create-new-account = Har du ikke lenger denne e-postadressen? Lag en ny konto
 back = Tilbake
+# Browser tab title for the page telling the user their account is locked because a confirmation email sent to them was returned.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-bounced-page-title = Konto låst
 
 ## SigninPasskeyFallback page
 ## Users who authenticate with a passkey to access Sync must also enter their password.
