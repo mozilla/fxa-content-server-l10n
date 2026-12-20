@@ -275,6 +275,7 @@ postAddPasskey-learn-more = Les meir
 postAddPasskey-requested-from = Du ba om dette frå:
 postAddPasskey-action = Handsam kontoen
 postAddPassword-subject = Passord oppretta
+postAddPassword-title = Du oppretta eit passord
 postAddPassword-action = Handsam kontoen
 postAddRecoveryPhone-subject = Gjenopprettingstelefon lagt til
 postAddRecoveryPhone-preview = Kontoen er verna av tostegs-autentisering

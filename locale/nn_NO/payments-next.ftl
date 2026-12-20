@@ -186,6 +186,8 @@ subscription-management-iap-sub-expires-on-expiry-date = Går ut { $date }
 # $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
 subscription-management-button-manage-subscription-aria = Administrer abonnement for { $productName }
 subscription-management-button-manage-subscription-1 = Handsame abonnement
+# Button that links to the MDN Plus page, where people can support MDN
+subscription-management-explore-mdn-plus-button = Støtt { -product-mdn }
 error-payment-method-banner-title-expired-card = Utgått kort
 error-payment-method-banner-message-add-new-card = Legg til eit nytt kort eller ein ny betalingsmåte for å unngå avbrot i abonnementa dine.
 error-payment-method-banner-label-update-payment-method = Oppdater betalingsmåte

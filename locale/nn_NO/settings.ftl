@@ -631,6 +631,7 @@ dc-learn-more = Les meir
 
 ## Synced data row
 
+dc-subheader-synced-data = Synkroniserte data
 drop-down-menu-title-2 = { -product-mozilla-account }-meny
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
@@ -641,6 +642,27 @@ drop-down-menu-sign-out-error-2 = Beklagar, det oppstod eit problem med å logge
 ## Flow Container
 
 flow-container-back = Tilbake
+
+## Delete synced data flow, step 1: confirm password
+
+delete-sync-data-step-1 = Steg 1 av 2
+delete-sync-data-confirm-pwd-heading = Skriv inn passordet ditt på nytt for å vere på den sikre sida
+delete-sync-data-confirm-pwd-input-label = Skriv inn passordet ditt
+delete-sync-data-confirm-pwd-submit-button = Hald fram
+
+## Delete synced data flow, step 2: confirm deletion and choose devices to sign out of
+
+delete-sync-data-step-2 = Steg 2 av 2
+delete-sync-data-heading = Slette synkroniserte data?
+# $deviceName (String) - the name of the device the user is currently using
+delete-sync-data-this-device = { $deviceName } (denne eininga)
+# Shown in place of a device name when the device didn't report one
+delete-sync-data-unknown-device = Ukjend eining
+# Shown beside a device the user checked to sign out of
+delete-sync-data-sign-out-badge = Logg ut
+delete-sync-data-cancel = Avbryt
+delete-sync-data-delete = Slett
+delete-sync-data-delete-and-sign-out = Slett og logg ut
 
 ## FlowRecoveryKeyConfirmPwd - Second view in the PageRecoveryKeyCreate flow
 ## Users see this view when they are generating a new account recovery key
