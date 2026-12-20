@@ -1763,6 +1763,9 @@ inline-totp-setup-page-title = Totrinns-autentisering
 page-not-found-heading = Fant ikke siden
 page-not-found-description = Den forespurte siden ble ikke funnet. Vi har blitt varslet, og vil fikse de lenker som ikke virker.
 page-not-found-home-button = Hjem
+# Browser tab title for the page shown when the requested page does not exist.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+page-not-found-page-title = Fant ikke siden
 
 ## AuthAllow page - Part of the device pairing flow
 
@@ -1773,6 +1776,9 @@ pair-auth-allow-confirm-button = Ja, godkjenn enheten
 # "If this wasn't you" means "If it wasn't you that just signed in to Firefox"
 # The text with the <link> tags links to a `reset password` page
 pair-auth-allow-refuse-device-link = Hvis det ikke var deg, <a>endre passordet ditt</a>
+# Browser tab title for the page where the user approves a { -brand-firefox } sign-in on a new device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-auth-allow-page-title = Godkjenn { -brand-firefox }-pålogging
 
 ## PairAuthComplete page - part of the device pairing flow
 
@@ -1794,6 +1800,12 @@ pair-auth-complete-send-tab-heading = Du er klar til å sende noen faner
 # Variable { $deviceOS } is an operating system short name, for example "iOS", "Android"
 pair-auth-complete-send-tab-device-connected = { $deviceFamily } for { $deviceOS } er tilkoblet.
 pair-auth-complete-send-tab-benefits = Du kan umiddelbart sende åpne faner, passord og bokmerker mellom enheter.
+# Browser tab title for the page shown when a device has been connected after pairing.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-auth-complete-page-title = Enhet tilkoblet
+# Browser tab title for the page shown when a device has been connected after pairing started from a send tab button.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-auth-complete-send-tab-page-title = Klar til å sende faner
 
 ## AuthTotp page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
@@ -1812,6 +1824,9 @@ auth-totp-input-label = Skriv inn 6-sifret kode
 auth-totp-confirm-button = Bekreft
 # Error displayed in a tooltip when the form is submitted without a code
 auth-totp-code-required-error = Autentiseringskode kreves
+# Browser tab title for the page where the user enters a two-step authentication code to continue pairing a device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+auth-totp-page-title = Koble til med totrinns-autentisering
 
 ## WaitForSupp page - Part of the devide pairing flow
 ## Users see this page when they have started to pair a second (or more) device to their account
@@ -1820,6 +1835,9 @@ auth-totp-code-required-error = Autentiseringskode kreves
 # The "other device" is non-specific and could be a desktop computer, laptop, tablet, mobile phone, etc.
 # Strings within the <span> elements appear as a subheading.
 pair-wait-for-supp-heading-text = Godkjenning kreves nå <span>fra den andre enheten din</span>
+# Browser tab title for the page that asks the user to approve device pairing on their other device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-wait-for-supp-page-title = Godkjenn på den andre enheten din
 
 ## PairFailure - a view which displays on failure of the device pairing process
 
