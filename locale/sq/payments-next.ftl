@@ -21,6 +21,7 @@ next-payment-method-first-approve = Së pari, do t’ju duhet të miratoni pajti
 ## Error page
 
 error-page-account-not-found-heading = S’u gjet llogari
+error-page-account-not-found-message = Llogaria e përshoqëruar me sesionin tuaj s’ekziston. Ju lutemi, që të pajtoheni, përdorni një llogari tjetër, ose krijoni një të re.
 error-page-account-not-found-continue-button = Vazhdo
 # $productName (String) - The name of the product to create subscription, e.g. Mozilla VPN
 location-header = Përzgjidhni vendin tuaj dhe jepni kodin tuaj postar <p>që të kalohet te përfundimi i blerjes për { $productName }</p>
@@ -36,6 +37,7 @@ upgrade-page-acknowledgment =
     Plani juaj do të ndryshojë menjëherë dhe do t’ju faturohet sot vlera e
     cila i takon pjesës së mbetur e këtij cikli faturimi. Duke filluar nga
     { $nextInvoiceDate } do t’ju faturohet vlera e plotë.
+upgrade-page-acknowledgment-from-trial = Duke e përmirësuar, prova juaj aktive falas do të përfundojë menjëherë dhe do t’ju faturohet plani juaj i ri sot.
 
 ## Authentication Error page
 
@@ -81,6 +83,7 @@ intent-payment-error-generic = Ndodhi një gabim i papritur teksa përpunohej pa
 intent-payment-error-insufficient-funds = Duket sikur karta juaj e kreditit ka kredit të pamjaftueshëm. Provoni një kartë tjetër.
 general-paypal-error = Ndodhi një gabim i papritur teksa përpunohej pagesa juaj, ju lutemi, riprovoni.
 paypal-active-subscription-no-billing-agreement-error = Duket se pati një problem me faturimin e llogarisë suaj { -brand-paypal }. Ju lutemi, riaktivizoni pagesa të automatizuara për pajtimin tuaj.
+new-account-prepaid-card-free-trial-not-allowed = Për të nisur një provë falas në llogari të reja, s’mund të përdoren karta të parapaguara. Ju lutemi, përdorni një tjetër metodë pagesash.
 
 ## Processing page and Needs Input page - /checkout and /upgrade
 ## Common strings used in multiple pages
@@ -191,6 +194,7 @@ subscription-management-explore-products-heading = Eksploroni produkte { -brand-
 # Accessible label for the list of Mozilla products the customer can explore
 subscription-management-explore-products-aria = Produkte { -brand-mozilla } për t’u eksploruar
 subscription-management-explore-vpn-name = { -product-mozilla-vpn }
+subscription-management-explore-vpn-description = Shfletoni, shkarkoni dhe bëni punë në shërbyes në më shumë se 30 vende, për një lidhje internet të siguruar me një perspektivë të re.
 subscription-management-explore-vpn-button = Eksploroni { -product-mozilla-vpn }
 subscription-management-explore-relay-name = { -product-firefox-relay }
 subscription-management-explore-relay-description = Mbroni adresën tuaj reale email, që të ndihmoni në mbajtjen nën kontroll të email-eve të marrë tuaj.
@@ -353,8 +357,23 @@ next-coupon-submit = Zbatoje
 
 free-trial-content-trial-expires = Prova juaj falas skadon më { $date }.
 free-trial-content-trial-cancelled = Prova juaj falas është anuluar.
+free-trial-content-charge-info-with-tax-day = Pasi të përfundojë prova falas më { $date }. do t’ju faturohet { $amount } + { $tax } taksë në ditë.
+free-trial-content-charge-info-with-tax-week = Pasi të përfundojë prova falas më { $date }. do t’ju faturohet { $amount } + { $tax } taksë në javë.
+free-trial-content-charge-info-with-tax-month = Pasi të përfundojë prova falas më { $date }. do t’ju faturohet { $amount } + { $tax } taksë në muaj.
+free-trial-content-charge-info-with-tax-halfyear = Pasi të përfundojë prova falas më { $date }. do t’ju faturohet { $amount } + { $tax } taksë çdo gjashtë muaj.
+free-trial-content-charge-info-with-tax-year = Pasi të përfundojë prova falas më { $date }. do t’ju faturohet { $amount } + { $tax } taksë në vit.
+free-trial-content-charge-info-with-tax-default = Pasi të përfundojë prova falas më { $date }. do t’ju faturohet { $amount } + { $tax } taksë.
+free-trial-content-charge-info-no-tax-day = Pasi të përfundojë prova falas më { $date }. do t’ju faturohet { $amount }.
+free-trial-content-charge-info-no-tax-week = Pasi të përfundojë prova falas më { $date }. do t’ju faturohet { $amount } në javë.
+free-trial-content-charge-info-no-tax-month = Pasi të përfundojë prova falas më { $date }. do t’ju faturohet { $amount } në muaj.
+free-trial-content-charge-info-no-tax-halfyear = Pasi të përfundojë prova falas më { $date }. do t’ju faturohet { $amount } çdo gjashtë muaj.
+free-trial-content-charge-info-no-tax-year = Pasi të përfundojë prova falas më { $date }. do t’ju faturohet { $amount } në vit.
+free-trial-content-charge-info-no-tax-default = Pasi të përfundojë prova falas më { $date }. do t’ju faturohet { $amount }.
+free-trial-content-trial-ends = Prova juaj falas përfundon më { $date }. Që të vazhdoni përdorimin pas provës tuaj falas, përditësoni metodën tuaj të pagesës.
 free-trial-content-trial-active = Prova juaj falas është aktive.
 free-trial-content-action-error = Ndodhi një gabim i papritur. Ju lutemi, riprovoni.
+free-trial-content-button-resume-trial = Rifilloni provën
+free-trial-content-button-resume-trial-aria = Rifilloni provën për { $productName }
 free-trial-content-button-cancel-trial = Anuloje provën
 free-trial-content-button-cancel-trial-aria = Anuloje provën për { $productName }
 free-trial-content-button-cancel-subscription = Anulojeni pajtimin
@@ -375,6 +394,7 @@ free-trial-content-link-view-invoice = Shihni faturën
 free-trial-content-link-view-invoice-aria = Shihni faturën për { $productName }
 # $date (Date) - The date the free trial ended (e.g., January 16, 2026)
 free-trial-content-trial-ended = Prova juaj falas skadoi më <bold>{ $date }</bold>.
+free-trial-content-could-not-process-payment = S’përpunuam dot pagesën tuaj. Që të rikthehet përdorimi, përditësoni metodën tuaj të pagesës. Përpunimi mund të dojë deri në 24 orë dhe mund varet nga banka apo metoda e pagesës.
 free-trial-content-button-update-payment = Përditësoni metodë pagesash
 payments-header-help =
     .alt = Ndihmë
