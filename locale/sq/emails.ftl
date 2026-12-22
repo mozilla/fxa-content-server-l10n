@@ -98,6 +98,9 @@ automated-email-reset-pwd-two-factor =
 automated-email-reset-pwd-plaintext-v3 = Nëse këtë veprim s’e ndërmorët ju, atëherë ricaktoni fjalëkalimin tuaj mu tani, te:
 # Followed by link to https://accounts.firefox.com/settings#two-step-authentication
 automated-email-reset-two-factor-plaintext = Riujdisni gjithashtu mirëfilltësimin dyhapësh, te:
+automated-email-sign-in =
+    Ky është një email i automatizuar; nëse këtë veprim s’e autorizuat ju, atëherë ju lutemi,  <a data-l10n-name="securitySettingsLink">shqyrtoni rregullimet e sigurisë së llogarisë tuaj</a>.
+    Për më tepër hollësi, ju lutemi, vizitoni <a data-l10n-name="supportLink">Asistencën e { -brand-mozilla }-s</a>.
 automated-email-sign-in-plaintext = Nëse s’e autorizuat këtë veprim, ju lutemi, shqyrtoni rregullime sigurie të llogarisë tuaj te:
 brand-banner-message = E dini se ndryshuam emrin tonë nga { -product-firefox-accounts } në { -product-mozilla-accounts }? <a data-l10n-name="learnMore">Mësoni më tepër</a>
 change-password-plaintext = Nëse dyshoni se dikush po rreket të arrijë të hyjë në llogarinë tuaj, ju lutemi, ndërroni fjalëkalimin tuaj.

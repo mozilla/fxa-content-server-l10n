@@ -3,6 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Badge component
+## A small inline label for a short status or descriptor.
+
+# Label of a badge that marks a feature as in beta
+badge-beta = Beta
+# Label of a badge that marks a feature as new
+badge-new = E re
+
 ## Banner component
 
 resend-code-success-banner-heading = Te email-i juaj u dërgua një kod i ri.
@@ -20,6 +28,9 @@ button-back-title = Mbrapsht
 ## Clicking on this button downloads a plain text file that contains the user's account recovery key
 ## The account recovery key can be used to recover data when users forget their account password
 
+# Button to download the account recovery key as a plain text file and navigate to the next step
+# The next (and final) step is an optional prompt to save a storage hint
+recovery-key-download-button-v4 = Shkarkoje dhe vazhdo
 # Error message shown in a banner if the account recovery key download failed.
 # The id keeps "pdf" from when this was a PDF, to preserve existing translations.
 recovery-key-pdf-download-error = Na ndjeni, pati një problem me shkarkimin e kyçit tuaj të rimarrjes së llogarisë.
@@ -32,6 +43,11 @@ button-passkey-signin = Hyni me kyçkalim
 # device prompt/pop-up with authentication options (or message indicating that
 # no passkeys are available).
 button-passkey-signin-loading = Po hyhet në mënyrë të siguruar…
+
+## Dark mode toggle
+
+dark-mode-toggle-light = E çelët
+dark-mode-toggle-dark = E errët
 
 ## Tooltip notifications for actions performed on account recovery keys or one-time use codes
 

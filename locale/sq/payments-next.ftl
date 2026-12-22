@@ -20,6 +20,8 @@ next-payment-method-first-approve = Së pari, do t’ju duhet të miratoni pajti
 
 ## Error page
 
+error-page-account-not-found-heading = S’u gjet llogari
+error-page-account-not-found-continue-button = Vazhdo
 # $productName (String) - The name of the product to create subscription, e.g. Mozilla VPN
 location-header = Përzgjidhni vendin tuaj dhe jepni kodin tuaj postar <p>që të kalohet te përfundimi i blerjes për { $productName }</p>
 location-banner-info = S’qemë në gjendje të pikasim automatikisht vendndodhjen tuaj
@@ -41,6 +43,7 @@ auth-error-page-title = S’bënë Dot Futjen Tuaj Në Llogari
 checkout-error-boundary-retry-button = Riprovoni
 checkout-error-boundary-basic-error-message = Diç shkoi ters. Ju lutemi, riprovoni, ose <contactSupportLink>lidhuni me asistencën.</contactSupportLink>
 amex-logo-alt-text = Stemë { -brand-amex }-i
+diners-logo-alt-text2 = Stemë { -brand-diners }-i
 discover-logo-alt-text = Stemë { -brand-discover }-i
 jcb-logo-alt-text = Stemë { -brand-jcb }-je
 mastercard-logo-alt-text = Stemë { -brand-mastercard }-i
@@ -145,10 +148,14 @@ interstitial-offer-error-button-contact-support = Lidhuni Me Asistencën
 subscription-management-page-banner-warning-title-no-payment-method = S’u shtua metodë pagesash
 subscription-management-page-banner-warning-link-no-payment-method = Shtoni një metodë pagese
 subscription-management-subscriptions-heading = Pajtime
+subscription-management-free-trial-heading = Prova falas
+subscription-management-your-free-trials-aria = Provat tuaja falas
 # Heading for mobile only quick links menu
 subscription-management-jump-to-heading = Kaloni te
+subscription-management-nav-free-trials = Prova falas
 subscription-management-nav-payment-details = Hollësi pagese
 subscription-management-nav-active-subscriptions = Pajtime Aktive
+subscription-management-nav-explore-products = Eksploroni produkte { -brand-mozilla }
 subscription-management-payment-details-heading = Hollësi pagese
 subscription-management-email-label = Email
 subscription-management-credit-balance-label = Balancë krediti
@@ -179,6 +186,19 @@ subscription-management-iap-sub-expires-on-expiry-date = Skadon më { $date }
 # $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
 subscription-management-button-manage-subscription-aria = Administroni pajtim për { $productName }
 subscription-management-button-manage-subscription-1 = Administroni pajtim
+# Heading for a section that lists other Mozilla products the customer can explore
+subscription-management-explore-products-heading = Eksploroni produkte { -brand-mozilla }
+# Accessible label for the list of Mozilla products the customer can explore
+subscription-management-explore-products-aria = Produkte { -brand-mozilla } për t’u eksploruar
+subscription-management-explore-vpn-name = { -product-mozilla-vpn }
+subscription-management-explore-vpn-button = Eksploroni { -product-mozilla-vpn }
+subscription-management-explore-relay-name = { -product-firefox-relay }
+subscription-management-explore-relay-description = Mbroni adresën tuaj reale email, që të ndihmoni në mbajtjen nën kontroll të email-eve të marrë tuaj.
+subscription-management-explore-relay-button = Eksploroni { -product-firefox-relay }
+subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
+subscription-management-explore-mdn-plus-description = Burime për zhvillues, nga zhvillues. Përkrahni { -product-mdn } dhe bëjeni si e doni, me koleksione, njoftime dhe bankëprova eksperimentesh.
+# Button that links to the MDN Plus page, where people can support MDN
+subscription-management-explore-mdn-plus-button = Përkrahni { -product-mdn }
 error-payment-method-banner-title-expired-card = Kartë e skaduar
 error-payment-method-banner-message-add-new-card = Shtoni një kartë të re, ose metodë pagesash të re, që të shmangni ndërprerje të pajtimeve tuaja.
 error-payment-method-banner-label-update-payment-method = Përditësoni metodë pagesash
@@ -248,12 +268,15 @@ next-payment-confirm-with-legal-links-static-3 = E autorizoj { -brand-mozilla } 
 
 ## $endDate (Date) - The end date of the free trial
 
+checkbox-payment-required-no-charge = Që të nisni provën tuaj falas, është e domosdoshme një metodë pagesash. S’do t’ju faturohet gjë deri më { $endDate }.
+checkbox-confirm-free-trial-with-legal-links = E autorizoj { -brand-mozilla }-n të faturojë metodën time të pagesave për vlerën e shfaqur, pasi të përfundojë prova falas më { $endDate }, në përputhje me <termsOfServiceLink>Kushtet e Shërbimit</termsOfServiceLink> dhe <privacyNoticeLink>Shënim Mbi Privatësinë</privacyNoticeLink>, deri sa të anuloj pajtimin tim.
 next-payment-confirm-checkbox-error = Lypset të plotësoni këtë, para se ecni më tej
 
 ## Checkout Form
 
 next-new-user-submit = Pajtohuni Tani
 next-pay-with-heading-paypal = Paguani me { -brand-paypal }
+free-trial-ineligible-notice = Llogaria juaj s’kualifikohet për një provë falas. Mund të vazhdoni me një pajtim me pagesë.
 
 ## Churn flow - cancel
 
@@ -322,6 +345,14 @@ next-coupon-promo-code = Kod Promocional
 next-coupon-promo-code-applied = U aplikua Kod Promocional
 next-coupon-remove = Hiqe
 next-coupon-submit = Zbatoje
+
+## $amount (Number) - The charge amount excluding tax. It will be formatted as currency.
+## $date (Date) - The date the free trial ends or expires (e.g., September 8, 2026)
+## $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
+## $tax (Number) - The tax amount. It will be formatted as currency.
+
+free-trial-content-trial-expires = Prova juaj falas skadon më { $date }.
+free-trial-content-trial-cancelled = Prova juaj falas është anuluar.
 
 ##
 
