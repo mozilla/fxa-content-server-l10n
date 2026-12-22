@@ -72,6 +72,7 @@ checkout-error-contact-support = Ju lutemi, lidhuni me asistencën, që të mund
 cart-error-currency-not-determined = S’qemë në gjendje të përcaktojmë monedhën për këtë blerje, ju lutemi, riprovoni.
 checkout-processing-general-error = Ndodhi një gabim i papritur teksa përpunohej pagesa juaj, ju lutemi, riprovoni.
 cart-total-mismatch-error = Vlera e faturës ka ndryshuar. Ju lutemi, riprovoni.
+cart-free-trial-mismatch-error = Të qenët tuaj i përshtatshëm për provë falas ka ndryshuar. Ju lutemi, riprovoni.
 
 ## Error pages - Payment method failure messages
 
@@ -469,6 +470,41 @@ purchase-details-credit-applied-label = Krediti u aplikua
 purchase-details-total-due-label = Detyrim gjithsej
 next-plan-details-hide-button = Fshihi hollësitë
 next-plan-details-show-button = Shfaq hollësi
+
+## $trialDayLength (Number) - The number of days in the free trial
+
+free-trial-start-title =
+    { $trialDayLength ->
+       *[other] Filloni provën tuaj falas { $trialDayLength }-ditore
+    }
+free-trial-success-title =
+    { $trialDayLength ->
+        [one] Filloi prova juaj falas { $trialDayLength }-ditore
+       *[other] Filloi prova juaj falas { $trialDayLength }-ditore
+    }
+
+## $firstPrice (String) - The total price of the first charge for the subscription after the free trial ends
+## $endDate (String) - The date the free trial ends
+
+free-trial-start-message-daily = S’duhet pagesë sot. Do t’ju faturohet { $firstPrice }/ditë, pasi të përfundojë prova falas më { $endDate }.
+free-trial-start-message-weekly = S’duhet pagesë sot. Do t’ju faturohet { $firstPrice }/javë, pasi të përfundojë prova falas më { $endDate }.
+free-trial-start-message-monthly = S’duhet pagesë sot. Do t’ju faturohet { $firstPrice }/muaj, pasi të përfundojë prova falas më { $endDate }.
+free-trial-start-message-halfyearly = S’duhet pagesë sot. Do t’ju faturohet { $firstPrice }/6 muaj, pasi të përfundojë prova falas më { $endDate }.
+free-trial-start-message-yearly = S’duhet pagesë sot. Do t’ju faturohet { $firstPrice }/vit, pasi të përfundojë prova falas më { $endDate }.
+
+##
+
+# $endDate (String) - The date of the first charge after the free trial ends
+free-trial-first-charge-title = Faturimi i parë: { $endDate }
+
+## $firstPrice (String) - The total price of the first charge for the subscription after the free trial ends
+## $endDate (String) - The date of the first charge after the free trial ends
+
+free-trial-first-charge-message-daily = Do t’ju faturohet { $firstPrice } më { $endDate }, mandej më pas përditë, deri sa ta anuloni.
+free-trial-first-charge-message-weekly = Do t’ju faturohet { $firstPrice } më { $endDate }, mandej më pas çdo javë, deri sa ta anuloni.
+free-trial-first-charge-message-monthly = Do t’ju faturohet { $firstPrice } më { $endDate }, mandej më pas çdo muaj, deri sa ta anuloni.
+free-trial-first-charge-message-halfyearly = Do t’ju faturohet { $firstPrice } më { $endDate }, mandej më pas çdo 6 muaj, deri sa ta anuloni.
+free-trial-first-charge-message-yearly = Do t’ju faturohet { $firstPrice } më { $endDate }, mandej më pas një herë në vit, deri sa ta anuloni.
 
 ##
 
