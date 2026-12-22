@@ -1570,6 +1570,16 @@ oauth-error-1000 = Er is iets misgegaan. Sluit dit tabblad en probeer het opnieu
 ## Passkey error messages
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
+# Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
+passkey-registration-canceled-v3 = Instellen wachtwoordsleutel geannuleerd. Probeer het opnieuw.
+# Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
+# Also shown as an error when the authenticator stopped responding partway through setup.
+passkey-registration-error-try-again = Instellen wachtwoordsleutel kan niet worden voltooid. Probeer het opnieuw.
+# Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
+# report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-not-allowed-existing-v2 = Instellen wachtwoordsleutel kan niet worden voltooid. Deze wachtwoordsleutel is mogelijk al geregistreerd.
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = Meer info
 # Link label appended after a passkey setup error message, opens a SUMO support article.
