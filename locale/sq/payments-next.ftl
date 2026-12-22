@@ -353,9 +353,29 @@ next-coupon-submit = Zbatoje
 
 free-trial-content-trial-expires = Prova juaj falas skadon më { $date }.
 free-trial-content-trial-cancelled = Prova juaj falas është anuluar.
+free-trial-content-trial-active = Prova juaj falas është aktive.
+free-trial-content-action-error = Ndodhi një gabim i papritur. Ju lutemi, riprovoni.
+free-trial-content-button-cancel-trial = Anuloje provën
+free-trial-content-button-cancel-trial-aria = Anuloje provën për { $productName }
+free-trial-content-button-cancel-subscription = Anulojeni pajtimin
+free-trial-content-button-cancel-subscription-aria = Anulo pajtimin për { $productName }
+
+## $billedOnDate (Date) - The date of the last bill (e.g., July 20, 2025)
+## $invoiceTotal (Number) - The invoice total amount excluding tax. It will be formatted as currency.
+## $taxDue (Number) - The tax amount. It will be formatted as currency.
+
+free-trial-content-last-bill = Fatura e fundit më • { $billedOnDate }
+free-trial-content-last-bill-with-tax = { $invoiceTotal } + { $taxDue } taksë
+free-trial-content-last-bill-no-tax = { $invoiceTotal }
 
 ##
 
+free-trial-content-link-view-invoice = Shihni faturën
+# $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
+free-trial-content-link-view-invoice-aria = Shihni faturën për { $productName }
+# $date (Date) - The date the free trial ended (e.g., January 16, 2026)
+free-trial-content-trial-ended = Prova juaj falas skadoi më <bold>{ $date }</bold>.
+free-trial-content-button-update-payment = Përditësoni metodë pagesash
 payments-header-help =
     .alt = Ndihmë
     .aria-label = Ndihmë
@@ -654,6 +674,7 @@ manage-payment-method-intent-error-try-again = Hëm. Pati një problem me autori
 manage-payment-method-intent-error-get-in-touch = Hëm. Pati një problem me autorizimin e pagesës tuaj. Lidhuni me emetuesin e kartës tuaj.
 manage-payment-method-intent-error-insufficient-funds = Duket sikur karta juaj e kreditit ka kredit të pamjaftueshëm. Provoni një kartë tjetër.
 manage-payment-method-intent-error-generic = Ndodhi një gabim i papritur teksa përpunohej pagesa juaj, ju lutemi, riprovoni.
+manage-payment-method-tax-address-required = S’përcaktuam dot vendndodhjen e faturimit për ju. Ju lutemi, verifikoni hollësitë e metodës suaj të pagesave dhe riprovoni.
 
 ## $currentPeriodEnd (Date) - The date of the next charge.
 ## $discountPercent (Number) - The discount amount between 1 and 100 as an integer (e.g. "You will save 10% on your next charge of $12.00 on December 25, 2025.", discountPercent = 10)

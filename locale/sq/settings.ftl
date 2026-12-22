@@ -1477,6 +1477,45 @@ passkey-registration-canceled-v3 = Ujdisja e kyçkalimit u anulua. Riprovoni.
 # Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
 # Also shown as an error when the authenticator stopped responding partway through setup.
 passkey-registration-error-try-again = Ujdisja e kyçkalimit s’u plotësua dot. Riprovoni.
+# Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
+# report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-not-allowed-existing-v2 = Ujdisja e kyçkalimit s’u plotësua dot. Ky kyçkalim mund të jetë regjistruar tashmë.
+# Shown as a warning when the browser prompt was left open until it expired.
+passkey-registration-error-timeout-v2 = Ujdisjes së kyçkalimit i mbaroi koha, Riprovoni.
+# Shown before setup starts, when the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-registration-error-not-supported-v3 = Shfletuesi, ose pajisja juaj mund të mos mbulojnë kyçkalime.
+# Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
+passkey-registration-error-not-supported-link = Mësoni më tepër
+# Link label appended after a passkey setup error message, opens a SUMO support article.
+passkey-registration-error-could-not-complete-link = Mësoni më tepër
+# Shown when this device already holds a passkey for this account.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-invalid-state-v2 = Ujdisja e kyçkalimit s’u plotësua dot. Ky kyçkalim është i regjistruar tashmë.
+# Shown when the chosen authenticator (for example, a security key or password manager) can’t meet the passkey requirements.
+# "Authenticator" means whatever stores the passkey (a device, security key, or password manager),
+# not an authenticator app that generates two-step authentication codes.
+passkey-registration-error-constraint-v2 = Ujdisja e kyçkalimit s’u plotësua dot. Riprovoni me një tjetër metodë mirëfilltësimesh.
+# Heading of the banner shown when passkey sign-in fails or is cancelled.
+passkey-authentication-trouble-heading = S’u bë dot hyrje me një kyçkalim
+# Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
+# passkey; "another sign-in option" means one of the other sign-in methods offered alongside it.
+passkey-authentication-trouble-description = Riprovoni, ose përdorni një tjetër mundësi hyrjesh.
+# Label for the support link in passkey sign-in warning and error messages; opens a SUMO article
+# about using passkeys.
+passkey-authentication-trouble-link = Si të përdoren kyçkalimet
+# Shown in a warning (not error) banner when the passkey sign-in ceremony times out.
+passkey-authentication-error-timeout-v2 = Hyrjes me kyçkalim i mbaroi koha. Riprovoni.
+# Shown when the user tries to sign in with a passkey and the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-authentication-error-not-supported-v3 = Shfletuesi, ose pajisja juaj mund të mos mbulojnë kyçkalime.
+# Shown when the passkey the user picked no longer exists on their account
+# (for example, they deleted it in account settings but it is still on their device).
+# "method" means another sign-in option on the page, such as a password.
+passkey-authentication-error-not-found-v2 = Kyçkalim jo i njohur. Provoni të hyni me një tjetër metodë.
 
 ## Connect Another Device page
 
@@ -1504,6 +1543,9 @@ connect-another-device-not-now-link = Jo tani
 connect-another-device-android-complete-setup-message = Hyni te { -brand-firefox }-i për Android që të plotësohet rregullimi
 # This is a message for Firefox iOS users, prompting them to complete the process of connecting another device by signing into Firefox for iOS
 connect-another-device-ios-complete-setup-message = Hyni te { -brand-firefox }-i për iOS që të plotësohet rregullimi
+# Browser tab title for the page that invites the user to connect another device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+connect-another-device-page-title = Lidhni pajisje tjetër
 
 ## Cookies disabled page
 ## Users will see this page if they have local storage or cookies disabled.
