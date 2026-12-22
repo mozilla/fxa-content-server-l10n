@@ -1,5 +1,7 @@
 ## FxA React - Strings shared between multiple FxA products for application error dialog
 
+app-something-went-wrong-heading = Diç shkoi ters
+app-something-went-wrong-message = U njoftuam për problemin. Që të riprovoni, rifreskoni faqen.
 # Specific handling for issues when bad or missing query parameters are detected
 app-query-parameter-err-heading = Kërkesë e Gabuar: Parametra të Pavlefshëm Kërkese
 
