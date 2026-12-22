@@ -48,6 +48,8 @@ button-passkey-signin-loading = Po hyhet në mënyrë të siguruar…
 
 dark-mode-toggle-light = E çelët
 dark-mode-toggle-dark = E errët
+dark-mode-toggle-system = E sistemit
+dark-mode-toggle-label = Ndërro temë
 
 ## Tooltip notifications for actions performed on account recovery keys or one-time use codes
 
@@ -104,9 +106,35 @@ device-info-block-location-unknown = Vendndodhje e panjohur
 # Variable { $browserName } is the browser that created the request (e.g., Firefox)
 # Variable { $genericOSName } is the name of the operating system that created the request (e.g., MacOS, Windows, iOS)
 device-info-browser-os = { $browserName } në { $genericOSName }
+# Variable { $browserName } is the browser that created the request (e.g., Firefox)
+# Variable { $deviceName } is the user-chosen name of the device that created the request (e.g., Laurel's MacBook Pro)
+device-info-browser-device = { $browserName } te { $deviceName }
 # Variable { $ipAddress } represents the IP address where the request originated
 # The IP address is a string of numbers separated by periods (e.g., 192.158.1.38)
 device-info-ip-address = Adresë IP: { $ipAddress }
+
+## Firefox Promo Banner component
+## Shown at the top of settings to promote installing Firefox on mobile (when
+## the user is on Firefox) or switching to Firefox (on other browsers).
+
+firefox-promo-banner-mobile-heading = Merreni { -brand-firefox }-in kudo që gjendeni
+firefox-promo-banner-mobile-cta = Lidhni një pajisje
+firefox-promo-banner-switch-cta = Hidhuni në { -brand-firefox }
+
+## Footer
+
+# Accessible name of the navigation landmark that holds the footer links
+footer-nav-label = Fundfaqe
+# Link to the Mozilla accounts help site
+footer-help-link = Ndihmë
+# Hidden text on the button that opens the language and theme settings. A screen reader says it before the name of the current language.
+footer-preferences-button = Gjuhë dhe temë
+# Hidden text on the settings button when it only opens the language setting. A screen reader says it before the name of the current language.
+footer-preferences-button-language = Gjuhë
+# Hidden text on the settings button when it only opens the theme setting. A screen reader says it before the name of the current theme.
+footer-preferences-button-theme = Temë
+# Label for the group of theme choices: System, Light, Dark
+footer-theme-legend = Temë
 
 ## FormPasswordInlineCriteria
 
@@ -120,6 +148,9 @@ form-password-with-inline-criteria-reset-new-password =
 form-password-with-inline-criteria-confirm-password =
     .label = Ripohoni fjalëkalimin
 form-password-with-inline-criteria-reset-submit-button = Krijoni fjalëkalim të ri
+form-password-with-inline-criteria-old-password-label =
+    .label = Fjalëkalimi i vjetër
+form-password-with-inline-criteria-change-password-submit-button = Ndryshoni fjalëkalimin
 form-password-with-inline-criteria-set-password-new-password-label =
     .label = Fjalëkalim
 form-password-with-inline-criteria-set-password-confirm-password-label =
@@ -205,6 +236,9 @@ close-icon-aria-label =
 # Used to decorate a code you enter for verification purposes
 code-icon-aria-label =
     .aria-label = Kod
+# Used to decorate an edit or rename control
+edit-icon-aria-label =
+    .aria-label = Përpunoni
 error-icon-aria-label =
     .aria-label = Gabim
 # Used as information icon for informative messaging
@@ -255,6 +289,13 @@ confetti-falling-image-aria-label =
 # In this context, “VPN” is a VPN service built into the Firefox browser, and generally isn't localized differently than “VPN”
 vpn-welcome-image-aria-label =
     .aria-label = Dritare { -brand-firefox }-i me një stemë rrethore e cila shfaq një shenjë dhe të gjelbër dhe “VPN,” për të treguar që VPN-ja është aktive.
+# Aria label for the Firefox logo and wordmark shown together as a brand lockup
+firefox-wordmark-image-aria-label =
+    .aria-label = Stemë { -brand-firefox }-i
+# This id is referenced by `PasswordSuccessImage` but was never added here, so
+# the aria-label has been falling back to English in every locale.
+password-success-image-aria-label =
+    .aria-label = Ilustrim për të paraqitur një ndryshim të suksesshëm fjalëkalimi.
 
 ## InlineRecoveryKeySetupCreate component
 ## Users see this view when we prompt them to generate an account recovery key
@@ -323,6 +364,23 @@ locale-toggle-select-label = Përzgjidhni gjuhë
 locale-toggle-browser-default = Parazgjedhje shfletuesi
 # Users will see this heading when the URL or network request is malformed, e.g. a query parameter is required and is invalid
 error-bad-request = Kërkesë e Gabuar
+# Browser tab title for the page shown when the URL or network request is malformed, e.g. a required query parameter is invalid.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+error-bad-request-page-title = Kërkesë e gabuar
+
+## PairUnsupportedHint - Part of the desktop-to-mobile pairing flow
+## Users see this on their mobile device when they open the pairing link
+## outside the Firefox app. It tells them how to finish pairing in Firefox.
+
+pair-unsupported-hint-heading = Përfundoni çiftimin te aplikacioni
+# Shown first when the page is open inside another app, which the user must close
+pair-unsupported-hint-step-close-page = Mbylle këtë faqe
+# <b> emphasises the name of the button the user taps in Firefox
+pair-unsupported-hint-step-app-menu = Prekni <b>menunë e aplikacionit</b>
+# <b> emphasises the name of the menu item the user taps in Firefox
+pair-unsupported-hint-step-sign-in = <b>Bëni hyrjen</b>, mandej skanoni kodin
+# Opens a Mozilla support article about connecting a device without a QR code
+pair-unsupported-hint-learn-more-link = Mësoni më tepër
 
 ## PasswordStrengthInline component
 ## These strings are conditions that need to be met to qualify as a strong password
@@ -334,6 +392,20 @@ password-strength-inline-not-email = Jo adresën tuaj email
 password-strength-inline-not-common = Jo një fjalëkalim të përdorur rëndom
 password-strength-inline-confirmed-must-match = Ripohimi përkon me fjalëkalimin e ri
 password-strength-inline-passwords-match = Fjalëkalimi përputhet
+
+## PromoQrMobile component
+## Promotional aside encouraging users to download the Firefox mobile app via QR code.
+
+# Value proposition variant. Refers to resuming browsing on another device.
+promo-qr-mobile-heading-treatment-a = Vazhdoni atje ku e latë, kudo ku shkoni
+# Value proposition variant. "tabs" are the open pages in a browser.
+promo-qr-mobile-heading-treatment-b = Skedat tuaja, etj, gati në telefonin tuaj
+# Value proposition variant. Refers to using the same trusted browser on a phone.
+promo-qr-mobile-heading-treatment-c = Shfletuesi të cilit i zini besë, në telefonin tuaj
+# Value proposition variant. "Different screen" refers to the phone rather than the desktop.
+promo-qr-mobile-heading-treatment-d = I njëjti { -brand-firefox }. Ekran i ndryshëm.
+# Value proposition variant. "stop here" means privacy protection should continue onto the phone.
+promo-qr-mobile-heading-treatment-e = Privatësia juaj s’duhet të ndalë këtu
 
 ## Notification Promo Banner component
 
@@ -363,6 +435,15 @@ ready-continue = Vazhdo
 sign-in-complete-header = Hyrje e ripohuar
 sign-up-complete-header = Llogaria u ripohua
 primary-email-verified-header = Email-i parësor u ripohua
+# Browser tab title for the page confirming the user’s sign-in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+sign-in-complete-page-title = Hyrje e ripohuar
+# Browser tab title for the page confirming the user’s new account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+sign-up-complete-page-title = Llogaria u ripohua
+# Browser tab title for the page confirming the user’s primary email address.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+primary-email-verified-page-title = Email-i parësor u ripohua
 
 ## Users see this view when they are generating a new account recovery key
 ## This screen displays the generated key and allows users to download or copy the key
@@ -454,6 +535,9 @@ cs-cannot-disconnect = S’u gjet klient, s’arrihet të bëhet shkëputje
 cs-logged-out-2 = U dol nga { $service }
 cs-refresh-button =
     .title = Rifresko shërbime të lidhura
+# Button under the "Connected services" header that starts the flow to pair
+# another device to the user's account.
+cs-connect-device-button = Lidhni një pajisje
 # Link text to a support page on missing or duplicate devices
 cs-missing-device-help = Elementë që mungojnë apo të përsëdytur?
 cs-disconnect-sync-heading = Shkëputu prej Sync-u
@@ -488,6 +572,15 @@ cs-disconnect-suspicious-advice-heading = U shkëput pajisje e dyshimtë
 cs-disconnect-suspicious-advice-content-2 = Nëse pajisja e shkëputur është vërtet e dyshimtë, për t’i mbajtur të parrezik të dhënat tuaja, duhet të ndryshoni fjalëkalimin e { -product-mozilla-account } tuaj, te rregullimet e llogarisë tuaj. Duhet të ndryshoni edhe çfarëdo fjalëkalimi tjetër që keni ruajtur në { -brand-firefox } duke shtypur about:logins te shtylla e adresave.
 cs-sign-out-button = Dilni
 
+## Sub-rows shown beneath a connected browser entry to indicate which Mozilla
+## services that browser is currently authorized to access via its refresh token.
+
+# Shown as a read-only sub-row under a browser device entry to indicate that
+# the device's refresh token is authorized for Firefox’s built-in VPN.
+# In this context, "VPN" is a VPN service built into the Firefox browser, and
+# generally isn’t localized differently than "VPN".
+cs-scope-firefox-vpn = VPN e brendshme e { -brand-firefox }-it
+
 ## Data collection section
 
 dc-heading = Grumbullim dhe Përdorim të Dhënash
@@ -502,6 +595,7 @@ dc-learn-more = Mësoni më tepër
 
 ## Synced data row
 
+dc-subheader-synced-data = Të dhëna të njëkohësuara
 drop-down-menu-title-2 = Menu { -product-mozilla-account }
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
@@ -512,6 +606,28 @@ drop-down-menu-sign-out-error-2 = Na ndjeni, pati një problem me daljen tuaj ng
 ## Flow Container
 
 flow-container-back = Mbrapsht
+
+## Delete synced data flow, step 1: confirm password
+
+delete-sync-data-step-1 = Hapi 1 nga 2
+delete-sync-data-confirm-pwd-heading = Për siguri, rijepeni fjalëkalimin tuaj
+delete-sync-data-confirm-pwd-input-label = Jepni fjalëkalimin tuaj
+delete-sync-data-confirm-pwd-submit-button = Vazhdo
+
+## Delete synced data flow, step 2: confirm deletion and choose devices to sign out of
+
+delete-sync-data-step-2 = Hapi 2 nga 2
+delete-sync-data-heading = Të fshihen të dhëna të njëkohësuara?
+# $deviceName (String) - the name of the device the user is currently using
+delete-sync-data-this-device = { $deviceName } (kjo pajisje)
+# Shown in place of a device name when the device didn't report one
+delete-sync-data-unknown-device = Pajisje e panjohur
+# Heading above the list of devices the user can choose to sign out of
+delete-sync-data-sign-out-heading = Që të reshtë njëkohësimi i të dhënave, dilni nga llogaria
+# Shown beside a device the user checked to sign out of
+delete-sync-data-sign-out-badge = Dilni
+delete-sync-data-cancel = Anuloje
+delete-sync-data-delete = Fshije
 
 ## FlowRecoveryKeyConfirmPwd - Second view in the PageRecoveryKeyCreate flow
 ## Users see this view when they are generating a new account recovery key
@@ -717,6 +833,8 @@ modal-mfa-protected-confirm-button = Ripohojeni
 modal-mfa-protected-code-expired = Skadoi kodi?
 # Link to resend a new code to the user's email.
 modal-mfa-protected-resend-code-link = Dërgo me email kod të ri.
+# Error shown when the code is correct but the device clock is too far ahead of the server time.
+modal-mfa-protected-clock-skew-error = Sahati i pajisjes tuaj është gabim. Saktësoni datën dhe kohën e pajisjes tuaj, mandej riprovoni.
 
 ## Modal Verify Session
 
@@ -737,6 +855,7 @@ nav-security = Siguri
 nav-connected-services = Shërbime të Lidhura
 nav-data-collection = Grumbullim dhe Përdorim të Dhënash
 nav-paid-subs = Pajtime Me Pagesë
+nav-email-prefs = Parapëlqime Email-i
 
 ## Page2faChange
 
@@ -859,10 +978,17 @@ delete-account-chk-box-3 =
 delete-account-chk-box-4 =
     .label = Çfarëdo zgjerimi dhe teme që keni botuar te addons.mozilla.org do të fshihet
 delete-account-continue-button = Vazhdo
+delete-account-delete-button-passwordless = Fshije llogarinë
 delete-account-password-input =
     .label = Jepni fjalëkalimin
 delete-account-cancel-button = Anuloje
 delete-account-delete-button-2 = Fshije
+
+## Delete synced data flow
+## Reached from the "Synced data" row in Settings > Data Collection and Use.
+
+delete-sync-data-page-title = Fshi të dhëna të njëkohësuara
+delete-sync-data-back-button-title = Mbrapsht te rregullimet
 
 ## Display name page
 
@@ -874,6 +1000,14 @@ submit-display-name = Ruaje
 cancel-display-name = Anuloje
 display-name-update-error-2 = Pati një problem me përditësimin e emrit tuaj në ekran
 display-name-success-alert-2 = Emri për në ekran u përditësua
+
+## PagePasskeyAdd - Loading page shown during passkey creation
+
+page-passkey-add-cancel = Anuloje
+
+## Success / Error messages (shown in alert bar after returning to settings)
+
+page-passkey-add-success = Kyçkalimi u krijua
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
