@@ -1003,17 +1003,21 @@ display-name-success-alert-2 = Emri për në ekran u përditësua
 
 ## PagePasskeyAdd - Loading page shown during passkey creation
 
+page-passkey-add-creating-heading = Po krijohet kyçkalim…
 page-passkey-add-cancel = Anuloje
 
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = Kyçkalimi u krijua
+page-passkey-add-error-system-v3 = Ujdisja e kyçkalimit s’u plotësua dot. Riprovoni më vonë.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
 ## These are displayed as a list with the date when the event occured
 
 recent-activity-title = Veprimtari Llogarie Së Fundi
+# Clicking this button reveals the older account activity that is hidden at first.
+recent-activity-show-more-button = Shfaq më tepër
 recent-activity-account-create-v2 = Llogaria u krijua
 recent-activity-account-disable-v2 = Llogaria u çaktivizua
 recent-activity-account-enable-v2 = Llogaria u aktivizua
@@ -1051,6 +1055,13 @@ recent-activity-account-recovery-codes-signin-complete = U plotësua hyrje me ko
 recent-activity-password-reset-otp-sent = Kodi i ripohimit për ricaktim fjalëkalimi u dërgua
 recent-activity-password-reset-otp-verified = Kodi i ripohimit për ricaktim fjalëkalimi u verifikua
 recent-activity-must-reset-password = Ricaktim i domosdoshëm fjalëkalimi
+recent-activity-account-two-factor-replace-success = U zëvendësua mirëfilltësimi dyhapësh
+recent-activity-account-two-factor-replace-failure = Zëvendësimi i mirëfilltësimit dyhapësh dështoi
+recent-activity-account-passkey-registration-success = U shtua kyçkalim
+recent-activity-account-passkey-registration-failure = Regjistrimi i kyçkalimit dështoi
+recent-activity-account-passkey-removed = Kyçkalimi u hoq
+recent-activity-account-passkey-authentication-success = Hyrja me kyçkalim u plotësua
+recent-activity-account-passkey-authentication-failure = Hyrja me kyçkalim dështoi
 # Security event was recorded, but the activity details are unknown or not shown to user
 recent-activity-unknown = Tjetër veprimtari në llogari
 
@@ -1132,6 +1143,8 @@ product-promo-monitor =
 product-promo-monitor-description-v2 = Gjeni se ku është ekspozuar informacion i juaji privat dhe rifitoni kontrollin
 # Links out to the Monitor site
 product-promo-monitor-cta = Përfitoni kontroll falas
+# Links out to the VPN site
+product-promo-vpn-cta = Merrni { -product-mozilla-vpn-short }
 
 ## Profile section
 
@@ -1167,6 +1180,9 @@ security-set-password = Caktoni një fjalëkalim për të njëkohësuar dhe për
 security-recent-activity-link = Shihni veprimtari së fundi në llogari
 signout-sync-header = Sesion i Skaduar
 signout-sync-session-expired = Na ndjeni, diç shkoi ters. Ju lutemi, dilni nga llogaria e shfletuesit që nga menuja e tij dhe riprovoni.
+# Browser tab title for the page telling the user their session expired and they need to sign out from the browser menu.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signout-sync-page-title = Sesioni skadoi
 
 ## SubRow component
 
@@ -1217,11 +1233,32 @@ passkey-sub-row-created-date = Krijuar më: { $createdDate }
 #   $lastUsedDate (String) - a localized date string
 passkey-sub-row-last-used-date = Përdorur së fundi më: { $lastUsedDate }
 passkey-sub-row-delete-title = Fshije kyçkalimin
+# Screen reader label for the icon button that deletes a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-delete-label = Fshije { $nickname }
+# Button to remove a passkey from the user's account, shown on narrow screens
+passkey-sub-row-remove-button = Hiqe
 passkey-delete-modal-heading = Të fshihet kyçkalimi juaj?
 passkey-delete-modal-cancel-button = Anuloje
 passkey-delete-modal-confirm-button = Fshije kyçkalimin
 passkey-delete-success = Kyçkalimi u fshi
 passkey-delete-error = Pati një problem gjatë fshirjes së kyçkalimit tuaj. Riprovoni pas pak minutash.
+passkey-sub-row-rename-title = Riemërtojeni kyçkalimin
+# Screen reader label for the icon button that renames a passkey.
+# Variables:
+#   $nickname (String) - the name the user gave the passkey
+passkey-sub-row-rename-label = Riemërtojeni { $nickname }
+passkey-rename-modal-heading = Riemërtojeni kyçkalimin
+passkey-rename-modal-description = Jepni një emër të ri për këtë kyçkalim.
+passkey-rename-input-label = Emër kyçkalimi
+passkey-rename-save-button = Ruaje
+passkey-rename-cancel-button = Anuloje
+passkey-rename-error-empty = Jepni një emër për këtë kyçkalim
+passkey-rename-error-too-long = Emri duhet të përmbajë më pak se 256 shenja.
+passkey-rename-error-invalid = Lejohen vetëm shkronja, numra, shenja pikësimi dhe simbole.
+passkey-rename-error-duplicate = Ka tashmë një kyçkalim me këtë emër
+passkey-rename-success = Kyçkalimi u riemërtua
 
 ## Switch component
 
@@ -1247,7 +1284,11 @@ passkey-row-header = Kyçkalime
 passkey-row-enabled = E aktivizuar
 passkey-row-not-set = S’është caktuar
 passkey-row-action-create = Krijoje
+# Screen reader label for the button that creates a passkey. Must start with the passkey-row-action-create text.
+passkey-row-action-create-label = Krijoje kyçkalimin
 passkey-row-description = Bëjeni më të lehtë hyrjen dhe më të siguruar, duke përdorur telefonin tuaj, ose tjetër pajisje të mbuluar, për të hyrë në llogarinë tuaj.
+# External link to a support article about passkeys.
+passkey-row-info-link-2 = Mësoni më tepër
 
 ## Account recovery key sub-section on main Settings page
 
@@ -1296,6 +1337,8 @@ se-remove-email =
 se-refresh-email =
     .title = Rifreskoni email-in
 se-unverified-2 = i paripohuar
+# Badge shown next to a secondary email that is not confirmed yet
+se-unverified-3 = I paripohuar
 se-resend-code-2 =
     Lypset ripohim. <button>Ridërgo kod ripohimi</button>,
     nëse s’gjendet te Të marrët, ose te dosja juaj e të padëshiruarve.
@@ -1400,6 +1443,7 @@ auth-error-224 = S’u gjet kyçkalim
 auth-error-225 = Kyçkalim tashmë i regjistruar
 auth-error-227 = Mirëfilltësimi me kyçkalim dështoi
 auth-error-228 = Regjistrimi i kyçkalimit dështoi
+auth-error-240 = Kjo llogari është çaktivizuar
 auth-error-999 = Gabim i papritur
 auth-error-1001 = Përpjekja për hyrje u anulua
 auth-error-1002 = Sesioni skadoi. Që të vazhdohet, bëni hyrjen.
@@ -1424,6 +1468,15 @@ auth-error-1067 = Email i shkruar gabim?
 #  $lastFourPhoneNumber (Number) - The last 4 digits of the user's recovery phone number
 recovery-phone-number-ending-digits = Numër që përfundon me { $lastFourPhoneNumber }
 oauth-error-1000 = Diç shkoi ters. Ju lutemi, mbylleni këtë skedë dhe riprovoni.
+
+## Passkey error messages
+## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
+
+# Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
+passkey-registration-canceled-v3 = Ujdisja e kyçkalimit u anulua. Riprovoni.
+# Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
+# Also shown as an error when the authenticator stopped responding partway through setup.
+passkey-registration-error-try-again = Ujdisja e kyçkalimit s’u plotësua dot. Riprovoni.
 
 ## Connect Another Device page
 
