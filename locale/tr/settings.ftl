@@ -629,6 +629,8 @@ dc-learn-more = Daha fazla bilgi al
 ## Synced data row
 
 dc-subheader-synced-data = Eşitlenmiş veriler
+# <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
+dc-synced-data-content = { -brand-mozilla } sunucularında depolanan eşitlenmiş verileri silebilirsiniz. Bu işlem, cihazlarınızdaki verileri otomatik olarak silmez ve eşitlemeyi kapatmaz. Bu cihazda nelerin eşitleneceğini yönetmek için { -brand-firefox } Ayarları’nda <accountSettingsLink>Hesap ve eşitleme bölümüne gidin</accountSettingsLink>.
 dc-synced-data-delete-button = Eşitlenmiş verileri sil
 drop-down-menu-title-2 = { -product-mozilla-account } menüsü
 # This is displayed in the Settings menu after user's click on their profile icon.
@@ -2723,6 +2725,7 @@ signup-confirmed-sync-page-title = Eşitleme etkin
 ## Shown when the browser is too old to use a Mozilla account
 
 update-firefox-heading = { -brand-firefox } güncellemesi gerekiyor
+update-firefox-description = { -product-mozilla-account }nız mevcut { -brand-firefox } sürümünüzde desteklenmeyen bazı özellikleri kullanıyor. Devam etmek için lütfen en son { -brand-firefox } sürümünü indirip kurun.
 update-firefox-download-button = Son sürümü indir
 # Browser tab title for the page shown when the browser is too old to use a Mozilla account.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
