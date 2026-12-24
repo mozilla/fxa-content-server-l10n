@@ -654,6 +654,7 @@ delete-sync-data-confirm-pwd-submit-button = Devam et
 
 delete-sync-data-step-2 = Adım 2/2
 delete-sync-data-heading = Eşitlenmiş veriler silinsin mi?
+delete-sync-data-content = Bu işlem, eşitlenmiş verilerinizi cihazlarınızdan değil, { -brand-mozilla } sunucularından siler. Eşitleme açıksa verileriniz yeniden { -brand-mozilla } sunucularına eşitlenir. Oturumunuzun açık olduğu her yerde eşitleme işlemi devam eder.
 # $deviceName (String) - the name of the device the user is currently using
 delete-sync-data-this-device = { $deviceName } (bu cihaz)
 # Shown in place of a device name when the device didn't report one
@@ -1038,6 +1039,7 @@ delete-sync-data-success = Eşitlenmiş verileriniz { -brand-mozilla } sunucular
 # Shown in Settings after the user deletes their synced data but stays signed in on at least one device
 delete-sync-data-success-still-signed-in = Eşitlenmiş verileriniz { -brand-mozilla } sunucularından silindi. Giriş yapmış olduğunuz cihazlardaki veriler yeniden eşitlenecek.
 delete-sync-data-error = { -brand-mozilla } sunucularındaki eşitlenmiş verilerinizi silemedik. Daha sonra yeniden deneyin.
+delete-sync-data-sign-out-error = Eşitlenmiş verileriniz { -brand-mozilla } sunucularından silindi. Ancak bazı cihazlardaki oturumlarınız kapatılamadı. Daha sonra tekrar deneyin.
 
 ## Display name page
 
@@ -1059,6 +1061,7 @@ page-passkey-add-cancel = Vazgeç
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = Geçiş anahtarı oluşturuldu
+page-passkey-add-error-system-v3 = Geçiş anahtarı kurulumu tamamlanamadı. Daha sonra tekrar deneyin.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
@@ -1425,6 +1428,8 @@ se-remove-email =
 se-refresh-email =
     .title = E-postayı yenile
 se-unverified-2 = onaylanmamış
+# Badge shown next to a secondary email that is not confirmed yet
+se-unverified-3 = Onaylanmamış
 se-resend-code-2 = Onay gerekiyor. Onay kodu gelen kutunuzda ve spam klasörünüzde görünmüyorsa <button>tekrar gönderebilirsiniz</button>.
 # Button to make secondary email the primary
 se-make-primary = Birinci yap
@@ -1557,11 +1562,18 @@ oauth-error-1000 = Bir şeyler yanlış gitti. Lütfen bu sekmeyi kapatıp yenid
 ## Passkey error messages
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
+# Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
+passkey-registration-canceled-v3 = Geçiş anahtarı kurulumu iptal edildi. Tekrar deneyin.
+# Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
+# Also shown as an error when the authenticator stopped responding partway through setup.
+passkey-registration-error-try-again = Geçiş anahtarı kurulumu tamamlanamadı. Tekrar deneyin.
 # Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
 # report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
 # "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
 # device or password manager already holds for the account.
 passkey-registration-error-not-allowed-existing-v2 = Geçiş anahtarı kurulumu tamamlanamadı. Bu geçiş anahtarı zaten kayıtlı olabilir.
+# Shown as a warning when the browser prompt was left open until it expired.
+passkey-registration-error-timeout-v2 = Geçiş anahtarı kurulumu zaman aşımına uğradı. Tekrar deneyin.
 # Shown before setup starts, when the browser reports no passkey support.
 # "may" expresses uncertainty, not permission.
 passkey-registration-error-not-supported-v3 = Tarayıcınız ya da cihazınız geçiş anahtarlarını desteklemiyor olabilir.
@@ -1575,6 +1587,10 @@ passkey-registration-error-could-not-complete-link = Daha fazla bilgi alın
 # "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
 # device or password manager already holds for the account.
 passkey-registration-error-invalid-state-v2 = Geçiş anahtarı kurulumu tamamlanamadı. Bu geçiş anahtarı zaten kayıtlı.
+# Shown when the chosen authenticator (for example, a security key or password manager) can’t meet the passkey requirements.
+# "Authenticator" means whatever stores the passkey (a device, security key, or password manager),
+# not an authenticator app that generates two-step authentication codes.
+passkey-registration-error-constraint-v2 = Geçiş anahtarı kurulumu tamamlanamadı. Farklı bir kimlik doğrulayıcı ile tekrar deneyin.
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = Geçiş anahtarıyla giriş yapılamadı
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
@@ -1588,6 +1604,10 @@ passkey-authentication-error-timeout-v2 = Geçiş anahtarıyla giriş zaman aş�
 # Shown when the user tries to sign in with a passkey and the browser reports no passkey support.
 # "may" expresses uncertainty, not permission.
 passkey-authentication-error-not-supported-v3 = Tarayıcınız ya da cihazınız geçiş anahtarlarını desteklemiyor olabilir.
+# Shown when the passkey the user picked no longer exists on their account
+# (for example, they deleted it in account settings but it is still on their device).
+# "method" means another sign-in option on the page, such as a password.
+passkey-authentication-error-not-found-v2 = Geçiş anahtarı tanınamadı. Başka bir yöntemle oturum açmayı deneyin.
 
 ## Connect Another Device page
 
@@ -1653,6 +1673,8 @@ index-email-input =
 index-account-delete-success = Hesap başarıyla silindi
 # When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
 index-delete-sync-data-success = Eşitlenmiş verileriniz { -brand-mozilla } sunucularından silindi.
+# Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
+index-delete-sync-data-success-still-signed-in = Eşitlenmiş verileriniz { -brand-mozilla } sunucularından silindi. Oturumunuzun açık olduğu cihazlarda veriler yeniden eşitlenecek.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Onay e-postanız geri döndü. E-posta adresinizi yanlış yazmış olabilir misiniz?
 
