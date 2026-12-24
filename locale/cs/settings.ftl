@@ -9,7 +9,7 @@
 # Label of a badge that marks a feature as in beta
 badge-beta = Beta
 # Label of a badge that marks a feature as new
-badge-new = Nový
+badge-new = Novinka
 
 ## Banner component
 
@@ -1441,7 +1441,7 @@ se-refresh-email =
     .title = Obnovit e-mail
 se-unverified-2 = nepotvrzeno
 # Badge shown next to a secondary email that is not confirmed yet
-se-unverified-3 = Nepotvrzené
+se-unverified-3 = Neověřená
 se-resend-code-2 =
     Je nutné potvrzení. Pokud jste potvrzovací kód nenašli v doručené ani nevyžádané
     poště, můžete ho nechat <button>znovu odeslat</button>.
