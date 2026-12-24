@@ -1690,6 +1690,12 @@ inline-passwordless-sync-setup-enable-button = Geçiş anahtarını etkinleştir
 # Button label while the passkey is stored.
 inline-passwordless-sync-setup-enabling = Etkinleştiriliyor…
 inline-passwordless-sync-setup-not-now-button = Şimdi değil
+# Success message shown in the Settings alert bar after the passkey was stored with the ability to sign-in and also sync data without a password.
+# "sync sign-in" refers to a sign-in with the additional ability to sync data without entering a password.
+inline-passwordless-sync-setup-success-alert-v2 = Bu geçiş anahtarı, eşitleme özellikli oturum açma için etkinleştirildi
+# Error banner shown on the page when the passkey confirmation prompt was dismissed or timed out. The button below it tries again.
+inline-passwordless-sync-setup-error-cancelled = Geçiş anahtarı doğrulaması tamamlanmadı
+inline-passwordless-sync-setup-error-cancelled-description = Daha sonra parola girmemek için geçiş anahtarınızı onaylayın.
 
 ## InlineRecoveryKeySetup page component
 
