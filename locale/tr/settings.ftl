@@ -654,7 +654,7 @@ delete-sync-data-confirm-pwd-submit-button = Devam et
 
 delete-sync-data-step-2 = Adım 2/2
 delete-sync-data-heading = Eşitlenmiş veriler silinsin mi?
-delete-sync-data-content = Bu işlem, eşitlenmiş verilerinizi cihazlarınızdan değil, { -brand-mozilla } sunucularından siler. Eşitleme açıksa verileriniz yeniden { -brand-mozilla } sunucularına eşitlenir. Oturumunuzun açık olduğu her yerde eşitleme işlemi devam eder.
+delete-sync-data-content = Bu işlem, eşitlenmiş verilerinizi cihazlarınızdan değil, { -brand-mozilla } sunucularından siler. Eşitleme açıksa verileriniz yeniden { -brand-mozilla } sunucularına eşitlenir. Eşitleme işlemi giriş yaptığınız her yerde devam eder.
 # $deviceName (String) - the name of the device the user is currently using
 delete-sync-data-this-device = { $deviceName } (bu cihaz)
 # Shown in place of a device name when the device didn't report one
@@ -1607,7 +1607,7 @@ passkey-authentication-error-not-supported-v3 = Tarayıcınız ya da cihazınız
 # Shown when the passkey the user picked no longer exists on their account
 # (for example, they deleted it in account settings but it is still on their device).
 # "method" means another sign-in option on the page, such as a password.
-passkey-authentication-error-not-found-v2 = Geçiş anahtarı tanınamadı. Başka bir yöntemle oturum açmayı deneyin.
+passkey-authentication-error-not-found-v2 = Geçiş anahtarı tanınamadı. Başka bir yöntemle giriş yapmayı deneyin.
 
 ## Connect Another Device page
 
@@ -1674,7 +1674,7 @@ index-account-delete-success = Hesap başarıyla silindi
 # When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
 index-delete-sync-data-success = Eşitlenmiş verileriniz { -brand-mozilla } sunucularından silindi.
 # Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
-index-delete-sync-data-success-still-signed-in = Eşitlenmiş verileriniz { -brand-mozilla } sunucularından silindi. Oturumunuzun açık olduğu cihazlarda veriler yeniden eşitlenecek.
+index-delete-sync-data-success-still-signed-in = Eşitlenmiş verileriniz { -brand-mozilla } sunucularından silindi. Veriler, giriş yapmış olduğunuz cihazlarda yeniden eşitlenecek.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Onay e-postanız geri döndü. E-posta adresinizi yanlış yazmış olabilir misiniz?
 
@@ -1692,13 +1692,13 @@ inline-passwordless-sync-setup-enabling = Etkinleştiriliyor…
 inline-passwordless-sync-setup-not-now-button = Şimdi değil
 # Success message shown in the Settings alert bar after the passkey was stored with the ability to sign-in and also sync data without a password.
 # "sync sign-in" refers to a sign-in with the additional ability to sync data without entering a password.
-inline-passwordless-sync-setup-success-alert-v2 = Bu geçiş anahtarı, eşitleme özellikli oturum açma için etkinleştirildi
+inline-passwordless-sync-setup-success-alert-v2 = Bu geçiş anahtarı, eşitleme özellikli giriş için etkinleştirildi
 # Error banner shown on the page when the passkey confirmation prompt was dismissed or timed out. The button below it tries again.
 inline-passwordless-sync-setup-error-cancelled = Geçiş anahtarı doğrulaması tamamlanmadı
 inline-passwordless-sync-setup-error-cancelled-description = Daha sonra parola girmemek için geçiş anahtarınızı onaylayın.
 # Error shown in the Settings alert bar when storing the passkey failed for password-free sign-in for sync. The user will be able to sign-in with the passkey but still need to enter their password to sync.
 # "sync sign-in" refers to a sign-in with the additional ability to sync data without entering a password.
-inline-passwordless-sync-setup-error-generic-v2 = Bu geçiş anahtarını eşitleme özellikli oturum açma için etkinleştiremedik. Bir sonraki oturum açışınızda şifrenizi girmeniz gerekecek.
+inline-passwordless-sync-setup-error-generic-v2 = Bu geçiş anahtarını eşitleme özellikli giriş için etkinleştiremedik. Bir sonraki oturum açışınızda şifrenizi girmeniz gerekecek.
 
 ## InlineRecoveryKeySetup page component
 
