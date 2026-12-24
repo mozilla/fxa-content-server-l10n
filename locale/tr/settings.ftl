@@ -2086,6 +2086,7 @@ pair2-authority-sync-success-page-title = Cihaz bağlandı
 
 # Shown when the pairing attempt expired before it was approved
 pair2-authority-timeout-and-cancel-timeout-heading = Hâlâ cihaz bağlamak istiyor musunuz?
+pair2-authority-timeout-and-cancel-timeout-description = Zaman aşımına uğradık. Hâlâ mobil cihazınızı bağlamak ve { -brand-firefox } verilerinizi eşitlemek istiyorsanız yeniden deneyin.
 # Shown when the pairing attempt was canceled, on either device
 pair2-authority-timeout-and-cancel-cancelled-heading = Vazgeçildi
 pair2-authority-timeout-and-cancel-canceled-description = Fikrinizi değiştirirseniz veya başka bir cihaz bağlamak isterseniz yeniden deneyin.
@@ -2151,6 +2152,15 @@ pair2-supplicant-download-firefox-download-button = { -brand-firefox }’u indir
 pair2-supplicant-download-firefox-have-firefox-button = { -brand-firefox } zaten yüklü
 # Opens a page explaining what sync does
 pair2-supplicant-download-firefox-learn-more-link = Daha fazla bilgi al
+# Browser tab title for the page shown on the mobile device asking the user to open { -brand-firefox } on it to continue pairing.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-download-firefox-page-title = { -brand-firefox } tarayıcısını bu cihazda açın
+
+## PairConnectHint page - Part of the desktop-to-mobile pairing flow
+
+# Browser tab title for the page shown on the mobile device telling the user to finish pairing in the { -brand-firefox } app.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-connect-hint-page-title = Eşleştirmeyi uygulamada tamamlayın
 
 ## ReadyToScan page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device before pairing starts. It tells them
@@ -2158,8 +2168,14 @@ pair2-supplicant-download-firefox-learn-more-link = Daha fazla bilgi al
 ## scan with the mobile device comes from.
 
 pair2-supplicant-ready-to-scan-heading = Cihaz bağlamak için
+# <b> emphasises the address the user types on their computer. It is not a link,
+# and the address itself must not be translated.
+pair2-supplicant-ready-to-scan-instruction = Bu mobil cihazı bağlamak için bilgisayarınızda { -brand-firefox } tarayıcısını açın ve <b>firefox.com/pair</b> adresine gidip ekrandaki talimatları izleyin.
 # Opens a Mozilla support article about setting up sync
 pair2-supplicant-ready-to-scan-learn-more-link = Daha fazla bilgi al
+# Browser tab title for the page shown on the mobile device before pairing starts, telling the user to open firefox.com/pair on their computer.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-ready-to-scan-page-title = Taramaya hazır
 
 ## SyncSuccess page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device once pairing has completed: the device
@@ -2180,6 +2196,8 @@ pair2-supplicant-sync-success-page-title = Cihaz bağlandı
 
 # Shown when the pairing attempt expired before it completed. "we" is Firefox.
 pair2-supplicant-timeout-and-cancel-timeout-heading = Zaman aşımına uğradık
+# "firefox.com/pair" is a URL and should not be translated
+pair2-supplicant-timeout-and-cancel-timeout-description = Mobil cihazınızı bağlamak ve { -brand-firefox } verilerinizi eşitlemek için bilgisayarınızdan <b>firefox.com/pair</b> adresine gidin.
 # Shown after the pairing attempt was canceled
 pair2-supplicant-timeout-and-cancel-cancelled-heading = Vazgeçildi
 # "firefox.com/pair" is a URL and should not be translated
