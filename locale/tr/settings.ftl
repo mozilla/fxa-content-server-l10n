@@ -2204,6 +2204,8 @@ pair2-supplicant-timeout-and-cancel-cancelled-heading = Vazgeçildi
 pair2-supplicant-timeout-and-cancel-canceled-description = Dilediğiniz zaman cihaz bağlamak için bilgisayarınızdan <b>firefox.com/pair</b> adresini ziyaret edebilirsiniz.
 # Shown when the mobile browser is already signed in to an account, so pairing cannot sign it in to another one
 pair2-supplicant-timeout-and-cancel-signed-in-heading = Bu cihazdan zaten giriş yapılmış
+# "firefox.com/pair" is a URL and should not be translated
+pair2-supplicant-timeout-and-cancel-signed-in-description = Masaüstü hesabınızı bağlanmak için bu cihazdaki { -brand-firefox } oturumunuzu kapatın. Ardından bilgisayarınızdan <b>firefox.com/pair</b> adresine giderek giriş yapın.
 # Browser tab title for the page shown on the mobile device when the device pairing attempt timed out.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 pair2-supplicant-timeout-and-cancel-timeout-page-title = Bağlantı zaman aşımına uğradı
@@ -2320,6 +2322,9 @@ confirm-backup-code-reset-password-subheader = Yedek kimlik doğrulama kodunu ya
 confirm-backup-code-reset-password-instruction = İki aşamalı doğrulamayı kurarken kaydettiğiniz tek kullanımlık kodlardan birini girin.
 # Link out to support article: https://support.mozilla.org/kb/what-if-im-locked-out-two-step-authentication
 confirm-backup-code-reset-password-locked-out-link = Hesabınız kilitlendi mi?
+# Browser tab title for the page where the user enters a backup authentication code to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-backup-code-reset-password-page-title = Yedek bir kodla parolayı sıfırlayın
 
 ## Confirm Reset Password With Code
 
@@ -2337,6 +2342,9 @@ confirm-reset-password-otp-submit-button = Devam
 confirm-reset-password-otp-resend-code-button = Kodu yeniden gönder
 # Link to cancel the password reset and sign in with a different account
 confirm-reset-password-otp-different-account-link = Farklı bir hesap kullan
+# Browser tab title for the page where the user enters the confirmation code emailed to them to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-reset-password-with-code-page-title = Parolanızı sıfırlamak için e-postanızı kontrol edin
 
 ## PasswordResetConfirmTotp Page
 
@@ -2347,11 +2355,16 @@ confirm-totp-reset-password-trouble-code = Kod girerken sorun mu yaşıyorsunuz?
 confirm-totp-reset-password-confirm-button = Onayla
 confirm-totp-reset-password-input-label-v2 = 6 basamaklı kodu yazın
 confirm-totp-reset-password-use-different-account = Farklı bir hesap kullan
+# Browser tab title for the page where the user enters a two-step authentication code to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-totp-reset-password-page-title = İki aşamalı kimlik doğrulama ile parolayı sıfırlayın
 
 ## ResetPassword start page
 
 password-reset-flow-heading = Parolanızı sıfırlayın
 password-reset-forgot-heading = Parolanızı mı unuttunuz?
+# The text inside <signInLink> links to the email-first sign-in page.
+password-reset-alternatives-body = <signInLink>{ -brand-google }, { -brand-apple } ya da geçiş anahtarıyla giriş yapmayı da deneyebilirsiniz.</signInLink> Alternatif olarak e-posta adresinizi girerseniz, parolanızı sıfırlamanız için size bir kod gönderebiliriz.
 password-reset-email-input =
     .label = E-posta adresinizi yazın
 password-reset-submit-button-2 = Devam et
@@ -2658,6 +2671,9 @@ signin-recovery-phone-page-title = Kurtarma telefonu ile giriş yap
 
 signin-reported-header = Desteğiniz için teşekkür ederiz
 signin-reported-message = Ekibimiz bilgilendirildi. Bu gibi raporlar, saldırganları dışarıda tutmamıza yardımcı oluyor.
+# Browser tab title for the page confirming the user reported a sign-in attempt that was not them.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-reported-page-title = Giriş işlemi bildirildi
 
 ## SigninTokenCode page
 ## Users see this page during the signin process. In this instance, the confirmation code is
@@ -2689,6 +2705,9 @@ signin-token-code-resend-error = Bir sorun oluştu. Yeni kod gönderilemedi.
 # tab. Firefox will attempt to send the user back to their original tab to use an email mask after
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-token-code-instruction-desktop-relay = { -brand-firefox }, giriş yaptıktan sonra sizi e-posta maskesi kullanmaya yönlendirecektir.
+# Browser tab title for the page where the user enters the confirmation code emailed to them to confirm a sign-in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-token-code-page-title = Giriş işlemini e-posta koduyla onaylayın
 
 ## SigninTOTPCode page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
