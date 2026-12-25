@@ -638,7 +638,7 @@ dc-learn-more = Zjistit více
 
 dc-subheader-synced-data = Synchronizovaná data
 # <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
-dc-synced-data-content = Smazat synchronizovaná data uložená na serverech aplikace { -brand-mozilla }. Tímto automaticky nesmažete data na vašich zařízeních ani nevypnete synchronizaci. Pro správu toho, co se má synchronizovat na tomto zařízení, <accountSettingsLink>přejděte do Účtu a synchronizace</accountSettingsLink> v nastavení { -brand-firefox }.
+dc-synced-data-content = Smažte synchronizovaná data uložená na serverech { -brand-mozilla }. Data ve vašich zařízeních se tím automaticky nesmažou ani se nevypne synchronizace. Chcete-li nastavit, co se má v tomto zařízení synchronizovat, <accountSettingsLink>přejděte do sekce Účet a synchronizace</accountSettingsLink> v nastavení aplikace { -brand-firefox }.
 dc-synced-data-delete-button = Smazat synchronizovaná data
 drop-down-menu-title-2 = Nabídka { -product-mozilla-account(capitalization: "lower", case: "gen") }
 # This is displayed in the Settings menu after user's click on their profile icon.
@@ -662,7 +662,7 @@ delete-sync-data-confirm-pwd-submit-button = Pokračovat
 
 delete-sync-data-step-2 = Krok 2 ze 2
 delete-sync-data-heading = Smazat synchronizovaná data?
-delete-sync-data-content = Tímto smažete synchronizovaná data ze serverů aplikace { -brand-mozilla }, nikoliv ze svých zařízení. Pokud je synchronizace zapnutá, vaše data se budou synchronizovat zpět na servery aplikace { -brand-mozilla }. Synchronizace bude pokračovat všude, kde budete přihlášeni.
+delete-sync-data-content = Tímto odstraníte synchronizovaná data ze serverů { -brand-mozilla }, nikoli ze svých zařízení. Pokud je synchronizace zapnutá, data se na servery { -brand-mozilla } znovu nahrají. Synchronizace bude pokračovat na všech zařízeních, na kterých jste přihlášeni.
 # $deviceName (String) - the name of the device the user is currently using
 delete-sync-data-this-device = { $deviceName } (toto zařízení)
 # Shown in place of a device name when the device didn't report one
@@ -1045,10 +1045,10 @@ delete-account-delete-button-2 = Smazat
 delete-sync-data-page-title = Smazat synchronizovaná data
 delete-sync-data-back-button-title = Zpět na nastavení
 # Shown in Settings after the user deletes their synced data and signs out of every device
-delete-sync-data-success = Synchronizovaná data byla smazána ze serverů aplikace { -brand-mozilla }.
+delete-sync-data-success = Vaše synchronizovaná data byla ze serverů { -brand-mozilla(case: "gen") } odstraněna.
 # Shown in Settings after the user deletes their synced data but stays signed in on at least one device
-delete-sync-data-success-still-signed-in = Synchronizovaná data byla smazána ze serverů aplikace { -brand-mozilla }. Data se budou zpětně synchronizovat všude, kde jste ještě přihlášeni.
-delete-sync-data-error = Nemohli jsme smazat vaše synchronizovaná data ze serverů aplikace { -brand-mozilla }. Zkuste to znovu později.
+delete-sync-data-success-still-signed-in = Vaše synchronizovaná data byla ze serverů { -brand-mozilla(case: "gen") } odstraněna. Na zařízeních, kde jste stále přihlášeni, se znovu synchronizují.
+delete-sync-data-error = Vaše synchronizovaná data se ze serverů { -brand-mozilla(case: "gen") } nepodařilo smazat. Zkuste to znovu později.
 delete-sync-data-sign-out-error = Synchronizovaná data byla smazána ze serverů aplikace { -brand-mozilla }. Odhlášení z některých zařízení se nezdařilo. Zkuste to znovu později.
 
 ## Display name page
