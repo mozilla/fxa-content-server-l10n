@@ -1049,7 +1049,7 @@ delete-sync-data-success = Vaše synchronizovaná data byla ze serverů { -brand
 # Shown in Settings after the user deletes their synced data but stays signed in on at least one device
 delete-sync-data-success-still-signed-in = Vaše synchronizovaná data byla ze serverů { -brand-mozilla(case: "gen") } odstraněna. Na zařízeních, kde jste stále přihlášeni, se znovu synchronizují.
 delete-sync-data-error = Vaše synchronizovaná data se ze serverů { -brand-mozilla(case: "gen") } nepodařilo smazat. Zkuste to znovu později.
-delete-sync-data-sign-out-error = Synchronizovaná data byla smazána ze serverů aplikace { -brand-mozilla }. Odhlášení z některých zařízení se nezdařilo. Zkuste to znovu později.
+delete-sync-data-sign-out-error = Vaše synchronizovaná data byla ze serverů { -brand-mozilla } odstraněna. Některá zařízení se nepodařilo odhlásit. Zkuste to znovu později.
 
 ## Display name page
 
@@ -1071,7 +1071,7 @@ page-passkey-add-cancel = Zrušit
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = Přístupový klíč byl vytvořen
-page-passkey-add-error-system-v3 = Nastavení přístupového klíče se nepodařilo dokončit. Zkuste to znovu později.
+page-passkey-add-error-system-v3 = Přístupový klíč se nepodařilo nastavit. Zkuste to znovu později.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
@@ -1541,7 +1541,7 @@ auth-error-219 = K tomuto telefonnímu číslu je již zaregistrováno příliš
 auth-error-224 = Přístupový klíč nebyl nalezen
 auth-error-225 = Přístupový klíč je již zaregistrován
 # "one" means one of the user's existing passkeys, which they can delete in account settings.
-auth-error-226-2 = Dosažen limit přístupových klíčů. Smažte jednu pro vytvoření další.
+auth-error-226-2 = Dosáhli jste limitu přístupových klíčů. Chcete-li vytvořit nový, jeden ze stávajících smažte.
 auth-error-227 = Ověření přístupovým klíčem selhalo
 auth-error-228 = Registrace přístupového klíče selhala
 auth-error-233 = Chcete-li vytvořit přístupový klíč, nastavte na svém zařízení nebo bezpečnostním klíči zámek obrazovky, PIN, otisk prstu nebo rozpoznávání obličeje. Poté to zkuste znovu.
@@ -1580,31 +1580,31 @@ oauth-error-1000 = Nastala nespecifikovaná chyba. Zavřete prosím tento panel 
 passkey-registration-canceled-v3 = Nastavení přístupového klíče bylo zrušeno. Zkuste to znovu.
 # Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
 # Also shown as an error when the authenticator stopped responding partway through setup.
-passkey-registration-error-try-again = Nastavení přístupového klíče se nepodařilo dokončit. Zkuste to znovu.
+passkey-registration-error-try-again = Přístupový klíč se nepodařilo nastavit. Zkuste to znovu.
 # Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
 # report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
 # "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
 # device or password manager already holds for the account.
-passkey-registration-error-not-allowed-existing-v2 = Nastavení přístupového klíče se nepodařilo dokončit. Tento přístupový kód už může být zaregistrován.
+passkey-registration-error-not-allowed-existing-v2 = Nastavení přístupového klíče se nepodařilo dokončit. Tento přístupový klíč už může být zaregistrovaný.
 # Shown as a warning when the browser prompt was left open until it expired.
-passkey-registration-error-timeout-v2 = Vypršel časový limit nastavení přístupového klíče. Zkuste to znovu.
+passkey-registration-error-timeout-v2 = Nastavení přístupového klíče vypršelo. Zkuste to znovu.
 # Shown before setup starts, when the browser reports no passkey support.
 # "may" expresses uncertainty, not permission.
-passkey-registration-error-not-supported-v3 = Váš prohlížeč nebo zařízení možná nepodporuje přístupové klíče.
+passkey-registration-error-not-supported-v3 = Je možné, že váš prohlížeč nebo zařízení přístupové klíče nepodporuje.
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = Zjistit více
 # Shown when passkey setup fails and retrying is unlikely to help.
-passkey-registration-error-could-not-complete-v2 = Nastavení přístupového klíče se nepodařilo dokončit.
+passkey-registration-error-could-not-complete-v2 = Přístupový klíč se nepodařilo nastavit.
 # Link label appended after a passkey setup error message, opens a SUMO support article.
 passkey-registration-error-could-not-complete-link = Zjistit více
 # Shown when this device already holds a passkey for this account.
 # "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
 # device or password manager already holds for the account.
-passkey-registration-error-invalid-state-v2 = Nastavení přístupového klíče se nepodařilo dokončit. Tento přístupový klíč je již zaregistrován.
+passkey-registration-error-invalid-state-v2 = Nastavení přístupového klíče se nepodařilo dokončit. Tento přístupový klíč už je zaregistrovaný.
 # Shown when the chosen authenticator (for example, a security key or password manager) can’t meet the passkey requirements.
 # "Authenticator" means whatever stores the passkey (a device, security key, or password manager),
 # not an authenticator app that generates two-step authentication codes.
-passkey-registration-error-constraint-v2 = Nastavení přístupového klíče se nepodařilo dokončit. Zkuste to znovu s jiným ověřovatelem.
+passkey-registration-error-constraint-v2 = Nastavení přístupového klíče se nepodařilo dokončit. Zkuste použít jiné zařízení nebo správce přístupových klíčů.
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = Přihlášení pomocí přístupového klíče se nezdařilo
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
@@ -1621,7 +1621,7 @@ passkey-authentication-error-not-supported-v3 = Váš prohlížeč nebo zaříze
 # Shown when the passkey the user picked no longer exists on their account
 # (for example, they deleted it in account settings but it is still on their device).
 # "method" means another sign-in option on the page, such as a password.
-passkey-authentication-error-not-found-v2 = Přístupový klíč nebyl rozpoznán. Zkuste se přihlásit pomocí jiné metody.
+passkey-authentication-error-not-found-v2 = Přístupový klíč se nepodařilo rozpoznat. Zkuste se přihlásit jiným způsobem.
 
 ## Connect Another Device page
 
