@@ -186,6 +186,11 @@ subscription-management-iap-sub-expires-on-expiry-date = Son geçerlilik tarihi:
 # $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
 subscription-management-button-manage-subscription-aria = { $productName } aboneliğini yönet
 subscription-management-button-manage-subscription-1 = Abonelikleri yönet
+subscription-management-explore-vpn-name = { -product-mozilla-vpn }
+subscription-management-explore-relay-name = { -product-firefox-relay }
+subscription-management-explore-relay-description = Gerçek e-posta adresinizi gizleyerek gelen kutunuzu koruyun.
+subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
+subscription-management-explore-mdn-plus-description = Geliştiriciler için, geliştiriciler tarafından hazırlanan kaynaklar. { -product-mdn }’i destekleyin; koleksiyonlar, bildirimler ve oyun alanlarıyla kişiselleştirin.
 error-payment-method-banner-title-expired-card = Kartın süresi dolmuş
 error-payment-method-banner-message-add-new-card = Aboneliklerinizde kesinti olmaması için yeni bir kart veya ödeme yöntemi ekleyin.
 error-payment-method-banner-label-update-payment-method = Ödeme yöntemini güncelle
