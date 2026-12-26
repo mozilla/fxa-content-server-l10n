@@ -3,6 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Badge component
+## A small inline label for a short status or descriptor.
+
+# Label of a badge that marks a feature as in beta
+badge-beta = 베타
+# Label of a badge that marks a feature as new
+badge-new = 신규
+
 ## Banner component
 
 resend-code-success-banner-heading = 이메일로 새 코드를 발송했습니다.
@@ -103,6 +111,21 @@ firefox-promo-banner-mobile-cta = 기기 연결
 firefox-promo-banner-switch-heading = 빠르게 전환. 손쉽게 적응.
 firefox-promo-banner-switch-description = { -brand-firefox }로 전환하면 북마크, 비밀번호, 방문 기록 등을 가져올 수 있으므로 막힘없이 탐색을 시작할 수 있습니다.
 firefox-promo-banner-switch-cta = { -brand-firefox }로 전환
+
+## Footer
+
+# Accessible name of the navigation landmark that holds the footer links
+footer-nav-label = 푸터
+# Link to the Mozilla accounts help site
+footer-help-link = 도움말
+# Hidden text on the button that opens the language and theme settings. A screen reader says it before the name of the current language.
+footer-preferences-button = 언어와 테마
+# Hidden text on the settings button when it only opens the language setting. A screen reader says it before the name of the current language.
+footer-preferences-button-language = 언어
+# Hidden text on the settings button when it only opens the theme setting. A screen reader says it before the name of the current theme.
+footer-preferences-button-theme = 테마
+# Label for the group of theme choices: System, Light, Dark
+footer-theme-legend = 테마
 
 ## FormPasswordInlineCriteria
 
