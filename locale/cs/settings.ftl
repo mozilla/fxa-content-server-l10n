@@ -1686,9 +1686,9 @@ index-email-input =
 # When users delete their Mozilla account inside account Settings, they are redirected to this page with a success message
 index-account-delete-success = Účet byl úspěšně smazán
 # When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
-index-delete-sync-data-success = Synchronizovaná data byla smazána ze serverů aplikace { -brand-mozilla }.
+index-delete-sync-data-success = Vaše synchronizovaná data byla odstraněna ze serverů { -brand-mozilla }.
 # Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
-index-delete-sync-data-success-still-signed-in = Synchronizovaná data byla smazána ze serverů aplikace { -brand-mozilla }. Data se budou zpětně synchronizovat všude, kde jste ještě přihlášeni.
+index-delete-sync-data-success-still-signed-in = Vaše synchronizovaná data byla ze serverů { -brand-mozilla } odstraněna. Na zařízeních, kde jste stále přihlášeni, se data znovu synchronizují.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Odeslaná potvrzující e-mailová zpráva se právě vrátila zpět. Nemáte překlep v e-mailové adrese?
 
