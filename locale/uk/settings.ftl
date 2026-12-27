@@ -272,6 +272,12 @@ password-strength-inline-not-email = Не ваша адреса електрон
 password-strength-inline-not-common = Не загальновживаний пароль
 password-strength-inline-confirmed-must-match = Підтвердження відповідає новому паролю
 
+## PromoQrMobile component
+## Promotional aside encouraging users to download the Firefox mobile app via QR code.
+
+# Value proposition variant. "noise" refers to distractions and clutter.
+promo-qr-mobile-heading-treatment-g = З вашим телефоном це можна зробити простіше
+
 ## Notification Promo Banner component
 
 account-recovery-notification-cta = Створити
