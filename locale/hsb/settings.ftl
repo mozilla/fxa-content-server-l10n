@@ -418,6 +418,12 @@ password-strength-inline-not-email = Nic waša e-mejlowa adresa
 password-strength-inline-not-common = Nic husto wužiwane hesło
 password-strength-inline-confirmed-must-match = Wobkrućenje nowemu hesłu wotpowěduje
 password-strength-inline-passwords-match = Hesle stej jenakej
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-met = { $requirement }, je přitrjechiło
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-not-met = { $requirement }, njeje přitrjechiło
 
 ## PromoQrMobile component
 ## Promotional aside encouraging users to download the Firefox mobile app via QR code.
@@ -630,6 +636,10 @@ cs-sign-out-button = Wotzjewić
 # generally isn’t localized differently than "VPN".
 cs-scope-firefox-vpn = Zatwarjeny VPN { -brand-firefox }
 
+## DarkModeNotice component, shown in account settings the first time the device's dark theme applies
+
+dark-mode-notice-description = Strony { -product-mozilla-account } drastowe nastajenje wašeho grata njewužiwa. Móžeće drastu deleka na stronje změnić.
+
 ## Data collection section
 
 dc-heading = Zběranje a wužiwanje datow
@@ -649,6 +659,8 @@ dc-subheader-synced-data = Synchronizowane daty
 dc-synced-data-content = Zhašejće synchronizowane daty, kotrež su na serwerach { -brand-mozilla } składowane. To daty na wašich gratach awtomatisce njezhaša abo synchronizaciju znjemóžni. Zo byšće rjadował, štož so na tutym graće synchronizuje, <accountSettingsLink>dźiće ke Konto a synchronizacija</accountSettingsLink> w nastajenjach { -brand-firefox }.
 dc-synced-data-delete-button = Synchronizowane daty zhašeć
 drop-down-menu-title-2 = Meni { -product-mozilla-account(capitalization: "lower", case: "gen") }
+# Title at the top of the account menu when it fills the screen on small devices
+drop-down-menu-account-title = Konto
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
 drop-down-menu-signed-in-as-v2 = Přizjewjeny jako

@@ -631,6 +631,10 @@ cs-sign-out-button = Выйти
 # generally isn’t localized differently than "VPN".
 cs-scope-firefox-vpn = Встроенный VPN в { -brand-firefox }
 
+## DarkModeNotice component, shown in account settings the first time the device's dark theme applies
+
+dark-mode-notice-description = Страницы { -product-mozilla-account } теперь следуют настройкам темы вашего устройства. Вы можете сменить тему внизу страницы.
+
 ## Data collection section
 
 dc-heading = Сбор и использование данных
@@ -650,6 +654,8 @@ dc-subheader-synced-data = Синхронизированные данные
 dc-synced-data-content = Удалять синхронизированные данные, хранящиеся на серверах { -brand-mozilla }. Это не приведет к автоматическому удалению данных на ваших устройствах или отключению синхронизации. Чтобы управлять тем, что синхронизируется на этом устройстве, <accountSettingsLink>перейдите в раздел «Аккаунт» и синхронизируйте</accountSettingsLink> в настройках { -brand-firefox }.
 dc-synced-data-delete-button = Удалить синхронизированные данные
 drop-down-menu-title-2 = Меню { -product-mozilla-account(case: "genitive") }
+# Title at the top of the account menu when it fills the screen on small devices
+drop-down-menu-account-title = Аккаунт
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
 drop-down-menu-signed-in-as-v2 = Вы вошли как

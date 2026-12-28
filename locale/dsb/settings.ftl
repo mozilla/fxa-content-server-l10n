@@ -134,10 +134,26 @@ firefox-promo-banner-switch-cta = K { -brand-firefox } pśejś
 
 # Accessible name of the navigation landmark that holds the footer links
 footer-nav-label = Noga
+# Accessible name of the navigation landmark that holds the Help and Feedback links on sign-in and sign-up pages
+footer-nav-label-auth = Pomoc a komentar
+# Hidden name of the footer link to mozilla.org. A screen reader says it in place of the Mozilla logo.
+footer-mozilla-link = { -brand-mozilla }
 # Link to the Mozilla accounts help site
 footer-help-link = Pomoc
+# Link to Mozilla Connect, a site where people share ideas and feedback about Mozilla products
+footer-feedback-link = Komentar
+# Link to the Mozilla privacy notice for websites
+footer-privacy-notice = Powěźeńka priwatnosći
 # Hidden label of the footer menu that changes the colour theme. A screen reader says it before the current choice.
 footer-preferences-button-theme = Drastwa
+# Theme menu choice that follows the operating system setting. The text in parentheses is the theme the system is using now.
+# Variables:
+#   $currentTheme (String) - the theme the operating system is using: "light" or "dark"
+footer-theme-system-default =
+    { $currentTheme ->
+        [dark] Systemowy standard (śamny)
+       *[light] Systemowy standard (swětły)
+    }
 
 ## FormPasswordInlineCriteria
 
@@ -280,6 +296,11 @@ recovery-phone-image-description =
     .aria-label = Mobilny rěd, kótaryž kod pśez tekstowu powěźeńku dostawa.
 recovery-phone-code-image-description =
     .aria-label = Kod jo se dostał na mobilnem rěźe.
+sync-clouds-image-aria-label-v2 =
+    .aria-label = Symbol synchronizacije
+# Used for an illustration of a laptop, tablet and phone, each showing a different operating system logo.
+add-devices-platforms-image-aria-label =
+    .aria-label = Rědy, kótarež su pśez platformy zwězane
 confetti-falling-image-aria-label =
     .aria-label = Animěrowany padajucy konfeti
 # In this context, “VPN” is a VPN service built into the Firefox browser, and generally isn't localized differently than “VPN”
