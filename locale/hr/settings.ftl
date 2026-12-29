@@ -107,10 +107,26 @@ device-info-ip-address = IP adresa: { $ipAddress }
 
 # Accessible name of the navigation landmark that holds the footer links
 footer-nav-label = Podnožje
+# Accessible name of the navigation landmark that holds the Help and Feedback links on sign-in and sign-up pages
+footer-nav-label-auth = Pomoć i povratne informacije
+# Hidden name of the footer link to mozilla.org. A screen reader says it in place of the Mozilla logo.
+footer-mozilla-link = { -brand-mozilla }
 # Link to the Mozilla accounts help site
 footer-help-link = Pomoć
+# Link to Mozilla Connect, a site where people share ideas and feedback about Mozilla products
+footer-feedback-link = Povratne informacije
+# Link to the Mozilla privacy notice for websites
+footer-privacy-notice = Politika privatnosti
 # Hidden label of the footer menu that changes the colour theme. A screen reader says it before the current choice.
 footer-preferences-button-theme = Tema
+# Theme menu choice that follows the operating system setting. The text in parentheses is the theme the system is using now.
+# Variables:
+#   $currentTheme (String) - the theme the operating system is using: "light" or "dark"
+footer-theme-system-default =
+    { $currentTheme ->
+        [dark] Standard sustava (Tamna)
+       *[light] Standard sustava (Svijetla)
+    }
 
 ## FormPasswordInlineCriteria
 
@@ -244,6 +260,11 @@ recovery-phone-image-description =
     .aria-label = Mobilni uređaj koji prima kod putem SMS poruke.
 recovery-phone-code-image-description =
     .aria-label = Kod je primljen na mobilnom uređaju.
+sync-clouds-image-aria-label-v2 =
+    .aria-label = Ikona sinkronizacije
+# Used for an illustration of a laptop, tablet and phone, each showing a different operating system logo.
+add-devices-platforms-image-aria-label =
+    .aria-label = Povezani uređaji na različitim platformama
 confetti-falling-image-aria-label =
     .aria-label = Animirani padajući konfeti
 
@@ -329,6 +350,12 @@ password-strength-inline-not-email = Nije tvoja e-mail adresa
 password-strength-inline-not-common = Nije često korištena lozinka
 password-strength-inline-confirmed-must-match = Potvrda odgovara novoj lozinci
 password-strength-inline-passwords-match = Lozinke se podudaraju
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-met = { $requirement }, odgovara
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-not-met = { $requirement }, ne odgovara
 
 ## Notification Promo Banner component
 
