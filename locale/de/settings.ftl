@@ -294,7 +294,7 @@ sync-clouds-image-aria-label-v2 =
     .aria-label = Sync-Symbol
 # Used for an illustration of a laptop, tablet and phone, each showing a different operating system logo.
 add-devices-platforms-image-aria-label =
-    .aria-label = Geräte plattformübergreifend verbunden
+    .aria-label = Plattformübergreifend verbundene Geräte
 confetti-falling-image-aria-label =
     .aria-label = Animiertes fallendes Konfetti
 # In this context, “VPN” is a VPN service built into the Firefox browser, and generally isn't localized differently than “VPN”
