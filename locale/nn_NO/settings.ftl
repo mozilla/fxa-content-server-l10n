@@ -128,6 +128,8 @@ firefox-promo-banner-switch-cta = Byt til { -brand-firefox }
 
 # Accessible name of the navigation landmark that holds the footer links
 footer-nav-label = Botntekst
+# Accessible name of the navigation landmark that holds the Help and Feedback links on sign-in and sign-up pages
+footer-nav-label-auth = Hjelp og tilbakemelding
 # Hidden name of the footer link to mozilla.org. A screen reader says it in place of the Mozilla logo.
 footer-mozilla-link = { -brand-mozilla }
 # Link to the Mozilla accounts help site
@@ -624,6 +626,8 @@ dc-learn-more = Les meir
 ## Synced data row
 
 dc-subheader-synced-data = Synkroniserte data
+# <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
+dc-synced-data-content = Slett synkroniserte data som er lagra på { -brand-mozilla } serverane sine. Dette vil ikkje automatisk slette data på einingane dine eller slå av synkronisering. For å behandle kva som blir synkronisert på denne eininga, <accountSettingsLink>gå til «Konto og synkroniser»</accountSettingsLink> i { -brand-firefox } Innstillingar.
 dc-synced-data-delete-button = Slett synkroniserte data
 drop-down-menu-title-2 = { -product-mozilla-account }-meny
 # Title at the top of the account menu when it fills the screen on small devices
@@ -649,6 +653,7 @@ delete-sync-data-confirm-pwd-submit-button = Hald fram
 
 delete-sync-data-step-2 = Steg 2 av 2
 delete-sync-data-heading = Slette synkroniserte data?
+delete-sync-data-content = Dette slettar dei synkroniserte dataa dine frå serverane til { -brand-mozilla }, ikkje frå einingane dine. Viss synkronisering er aktivert, blir dataa dine synkroniserte tilbake til serverane til { -brand-mozilla }. Synkronisering held fram same kvar du er logga på.
 # $deviceName (String) - the name of the device the user is currently using
 delete-sync-data-this-device = { $deviceName } (denne eininga)
 # Shown in place of a device name when the device didn't report one
@@ -872,6 +877,8 @@ modal-mfa-protected-confirm-button = Stadfest
 modal-mfa-protected-code-expired = Har koden gått ut?
 # Link to resend a new code to the user's email.
 modal-mfa-protected-resend-code-link = Send ny kode på e-post.
+# Error shown when the code is correct but the device clock is too far ahead of the server time.
+modal-mfa-protected-clock-skew-error = Klokka på eininga di er feil. Korriger dato og klokkeslett på eininga, og prøv deretter på nytt.
 
 ## Modal Verify Session
 
@@ -1026,6 +1033,10 @@ delete-account-delete-button-2 = Slett
 
 delete-sync-data-page-title = Slett synkroniserte data
 delete-sync-data-back-button-title = Tilbake til innstillingar
+# Shown in Settings after the user deletes their synced data and signs out of every device
+delete-sync-data-success = Dine synkroniserte data er sletta frå serverane til { -brand-mozilla }.
+# Shown in Settings after the user deletes their synced data but stays signed in on at least one device
+delete-sync-data-success-still-signed-in = Dine synkroniserte data er sletta frå serverane til { -brand-mozilla }. Dataa vil bli synkroniserte tilbake der du framleis er logga på.
 
 ## Display name page
 
