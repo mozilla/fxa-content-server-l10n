@@ -1034,9 +1034,11 @@ delete-account-delete-button-2 = Slett
 delete-sync-data-page-title = Slett synkroniserte data
 delete-sync-data-back-button-title = Tilbake til innstillingar
 # Shown in Settings after the user deletes their synced data and signs out of every device
-delete-sync-data-success = Dine synkroniserte data er sletta frå serverane til { -brand-mozilla }.
+delete-sync-data-success = Dei synkroniserte dataa dine er sletta frå serverane til { -brand-mozilla }.
 # Shown in Settings after the user deletes their synced data but stays signed in on at least one device
-delete-sync-data-success-still-signed-in = Dine synkroniserte data er sletta frå serverane til { -brand-mozilla }. Dataa vil bli synkroniserte tilbake der du framleis er logga på.
+delete-sync-data-success-still-signed-in = Dei synkroniserte dataa dine er sletta frå serverane til { -brand-mozilla }. Dataa vil bli synkroniserte tilbake der du framleis er logga på.
+delete-sync-data-error = Vi klarte ikkje å slette dei synkroniserte dataa dine frå serverane til { -brand-mozilla }. Prøv på nytt seinare.
+delete-sync-data-sign-out-error = Dei synkroniserte dataa dine er sletta frå serverane til { -brand-mozilla }. Vi klarte ikkje å logge av enkelte einingar. Prøv på nytt seinare.
 
 ## Display name page
 
@@ -1058,6 +1060,7 @@ page-passkey-add-cancel = Avbryt
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = Passnøkkel oppretta
+page-passkey-add-error-system-v3 = Klarte ikkje å fullføre oppsettet av passnøkkelen. Prøv på nytt seinare.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
@@ -1529,6 +1532,8 @@ auth-error-218 = Klarte ikkje å fjerne gjenopprettingstelefonen, manglar reserv
 auth-error-219 = Dette telefonnummeret er registrert med for mange kontoar. Prøv eit anna nummer.
 auth-error-224 = Fann ikkje passnøkkel
 auth-error-225 = Passnøkkelen er allereie registrert
+# "one" means one of the user's existing passkeys, which they can delete in account settings.
+auth-error-226-2 = Grensa for antal passnøklar er nådd. Slett ein for å opprette ein ny.
 auth-error-227 = Mislykka passnøkkelautentisering
 auth-error-228 = Mislykka registrering av passnøkkel
 auth-error-233 = For å opprette ein passnøkkel må du konfigurere skjermlås, PIN-kode, fingeravtrykk eller ansiktsgjenkjenning på eininga eller sikkerheitsnøkkelen. Prøv deretter på nytt.
@@ -1563,10 +1568,31 @@ oauth-error-1000 = Noko gjekk gale. Lat att fana og prøv på nytt.
 ## Passkey error messages
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
+# Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
+passkey-registration-canceled-v3 = Oppsettet av passnøkkel vart avbrote. Prøv på nytt.
+# Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
+# Also shown as an error when the authenticator stopped responding partway through setup.
+passkey-registration-error-try-again = Klarte ikkje å fullføre oppsettet av passnøkkelen. Prøv på nytt.
+# Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
+# report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-not-allowed-existing-v2 = Klarte ikkje å fullføre oppsettet av passnøkkelen. Denne passnøkkelen er kanskje allereie registrert.
+# Shown as a warning when the browser prompt was left open until it expired.
+passkey-registration-error-timeout-v2 = Det oppstod et tidsavbrudd under oppsettet av passnøkkelen. Prøv på nytt.
+# Shown before setup starts, when the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-registration-error-not-supported-v3 = Nettlesaren eller eininga di støttar kanskje ikkje passnøklar.
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = Les meir
+# Shown when passkey setup fails and retrying is unlikely to help.
+passkey-registration-error-could-not-complete-v2 = Klarte ikkje å fullføre oppsettet av passnøkkelen.
 # Link label appended after a passkey setup error message, opens a SUMO support article.
 passkey-registration-error-could-not-complete-link = Les meir
+# Shown when this device already holds a passkey for this account.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-invalid-state-v2 = Klarte ikkje å fullføre oppsettet av passnøkkelen. Denne passnøkkelen er allereie registrert.
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = Klarte ikkje å logge inn med ein passnøkkel
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
