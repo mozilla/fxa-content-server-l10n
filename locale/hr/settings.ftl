@@ -509,6 +509,10 @@ cs-disconnect-lost-advice-heading = Prekinuta veza s izgubljenim ili ukradenim u
 cs-disconnect-suspicious-advice-heading = Prekinuta veza sa sumnjivim uređajem
 cs-sign-out-button = Odjava
 
+## DarkModeNotice component, shown in account settings the first time the device's dark theme applies
+
+dark-mode-notice-description = { -product-mozilla-account } stranice sada prate postavke teme tvog uređaja. Temu možeš promijeniti na dnu stranice.
+
 ## Data collection section
 
 dc-heading = Prikupljanje i upotreba podataka
@@ -526,6 +530,8 @@ dc-subheader-synced-data = Sinkronizirani podaci
 dc-synced-data-content = Izbriši sinkronizirane podatke spremljene na { -brand-mozilla } serverima. Ovo neće automatski izbrisati podatke na tvojim uređajima niti isključiti sinkronizaciju. Za upravljanje sinkronizacije na ovom uređaju, <accountSettingsLink>idi na Račun i sinkronizacija</accountSettingsLink> u { -brand-firefox } postavkama.
 dc-synced-data-delete-button = Izbriši sinkronizirane podatke
 drop-down-menu-title-2 = Izbornik za { -product-mozilla-account }
+# Title at the top of the account menu when it fills the screen on small devices
+drop-down-menu-account-title = Račun
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
 drop-down-menu-signed-in-as-v2 = Prijavljen/a si kao
