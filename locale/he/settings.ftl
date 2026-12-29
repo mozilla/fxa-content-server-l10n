@@ -123,10 +123,26 @@ firefox-promo-banner-switch-cta = מעבר ל־{ -brand-firefox }
 
 ## Footer
 
+# Accessible name of the navigation landmark that holds the Help and Feedback links on sign-in and sign-up pages
+footer-nav-label-auth = עזרה ומשוב
+# Hidden name of the footer link to mozilla.org. A screen reader says it in place of the Mozilla logo.
+footer-mozilla-link = { -brand-mozilla }
 # Link to the Mozilla accounts help site
 footer-help-link = עזרה
+# Link to Mozilla Connect, a site where people share ideas and feedback about Mozilla products
+footer-feedback-link = משוב
+# Link to the Mozilla privacy notice for websites
+footer-privacy-notice = הצהרת פרטיות
 # Hidden label of the footer menu that changes the colour theme. A screen reader says it before the current choice.
 footer-preferences-button-theme = ערכת נושא
+# Theme menu choice that follows the operating system setting. The text in parentheses is the theme the system is using now.
+# Variables:
+#   $currentTheme (String) - the theme the operating system is using: "light" or "dark"
+footer-theme-system-default =
+    { $currentTheme ->
+        [dark] ברירת מחדל של המערכת (כהה)
+       *[light] ברירת מחדל של המערכת (בהיר)
+    }
 
 ## FormPasswordInlineCriteria
 
@@ -264,6 +280,11 @@ recovery-phone-image-description =
     .aria-label = מכשיר נייד המקבל קוד בהודעת טקסט.
 recovery-phone-code-image-description =
     .aria-label = קוד שהתקבל במכשיר נייד.
+sync-clouds-image-aria-label-v2 =
+    .aria-label = סמל סנכרון
+# Used for an illustration of a laptop, tablet and phone, each showing a different operating system logo.
+add-devices-platforms-image-aria-label =
+    .aria-label = מכשירים המחוברים בין פלטפורמות
 confetti-falling-image-aria-label =
     .aria-label = קונפטי נופל מונפש
 # In this context, “VPN” is a VPN service built into the Firefox browser, and generally isn't localized differently than “VPN”

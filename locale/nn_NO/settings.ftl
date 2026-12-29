@@ -2361,6 +2361,9 @@ confirm-totp-reset-password-trouble-code = Har du poblem med å taste inn koden?
 confirm-totp-reset-password-confirm-button = Stadfest
 confirm-totp-reset-password-input-label-v2 = Skriv inn 6-sifra kode
 confirm-totp-reset-password-use-different-account = Bruk ein annan konto
+# Browser tab title for the page where the user enters a two-step authentication code to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-totp-reset-password-page-title = Tilbakestill passord med tostegs-autentisering
 
 ## ResetPassword start page
 
@@ -2382,6 +2385,9 @@ password-reset-flow-page-title = Tilbakestill passord
 reset-password-complete-header = Passordet ditt er tilbakestilt
 # $serviceName is a product name such as Monitor, Relay
 reset-password-confirmed-cta = Hald fram til { $serviceName }
+# Browser tab title for the page confirming that the user’s password was reset.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+reset-password-confirmed-page-title = Tilbakestilling av passord fullført
 
 ## Reset password recovery method page
 ## This page is shown to users when they are having trouble resetting their
@@ -2401,6 +2407,9 @@ password-reset-recovery-method-code-info =
 # Shown when a backend service fails and a code cannot be sent to the user's recovery phone.
 password-reset-recovery-method-send-code-error-heading = Det oppstod eit problem med å sende ein kode til gjenopprettingstelefonen din
 password-reset-recovery-method-send-code-error-description = Prøv igjen seinare eller bruk reserve-autentiseringskodane dine.
+# Browser tab title for the page where the user chooses a recovery method to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+password-reset-recovery-method-page-title = Tilbakestill passord med ein gjenopprettingsmetode
 
 ## ResetPasswordRecoveryPhone page
 
@@ -2422,6 +2431,9 @@ reset-password-recovery-phone-code-verification-error-heading = Det oppstod eit 
 reset-password-recovery-phone-general-error-description = Prøv igjen seinare.
 reset-password-recovery-phone-invalid-code-error-description = Koden er ugyldig eller utgått.
 reset-password-recovery-phone-invalid-code-error-link = Vil du bruke reserve-autentiseringskodar i staden?
+# Browser tab title for the page where the user enters a code sent to their recovery phone to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+reset-password-recovery-phone-page-title = Tilbakestill passord med gjenopprettingstelefon
 reset-password-with-recovery-key-verified-page-title = Passordet er tilbakestilt
 reset-password-complete-new-password-saved = Nytt passord lagra!
 reset-password-complete-recovery-key-created = Ny kontogjenopprettingsnøkkel oppretta. Last ned og lagre han no.
@@ -2429,6 +2441,9 @@ reset-password-complete-recovery-key-download-info =
     Denne nøkkelen er viktig for
     datagjenoppretting viss du gløymer passordet ditt. <b>Last ned og lagre han sikkert
     no, sidan du ikkje vil få tilgang til denne sida igjen seinare.</b>
+# Browser tab title for the page where the user adds a hint for their new account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+reset-password-with-recovery-key-verified-hint-page-title = Legg til eit hint for gjenopprettingsnøkkelen
 
 ## ServerError page
 ## Shown when the server fails to handle a request
@@ -2451,6 +2466,12 @@ complete-signin-error-header = Stadfestingsfeil
 # The user followed a signin confirmation link, but that link is expired and no longer valid
 signin-link-expired-header = Stadfestingslenka har gått ut
 signin-link-expired-message-2 = Lenka du klikka på har gått ut, eller er allereie brukt.
+# Browser tab title for the page shown when something went wrong while confirming a sign-in from an emailed link.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+complete-signin-error-page-title = Feil ved stadfesting av innlogging
+# Browser tab title for the page shown while a sign-in is being confirmed from an emailed link.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+complete-signin-validating-page-title = Stadfestar innlogging
 
 ## Signin page
 
@@ -2499,6 +2520,9 @@ report-signin-body = Du har fått e-post om forsøk på å få tillgang til kont
 report-signin-submit-button = Rapporter aktivitet
 report-signin-support-link = Kvifor skjer dette?
 report-signin-error = Beklagar, det oppstod eit problem med å sende inn rapporten.
+# Browser tab title for the page where the user can report a sign-in attempt to their account that they did not make.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+report-signin-page-title = Rapporter uautorisert innlogging
 signin-bounced-header = Beklagar. Vi har låst kontoen din.
 # $email (string) - The user's email.
 signin-bounced-message = E-poststadfestinga vi sende til { $email } kom i retur, og vi låste kontoen din for å verne { -brand-firefox }-dataa dine.
@@ -2573,6 +2597,12 @@ signup-passwordless-code-subheading = Registreringa går raskt om du brukar denn
 # Shown when a user with 2FA enabled tries to use passwordless flow
 # They are redirected to password signin instead
 signin-passwordless-totp-required = Tostegs-autentisering er aktivert på kontoen din. Logg inn med passordet ditt.
+# Browser tab title for the page where the user enters the confirmation code emailed to them to sign in to their account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-passwordless-code-page-title = Logg inn med e-postkode
+# Browser tab title for the page where the user enters the confirmation code emailed to them to sign up for an account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signup-passwordless-code-page-title = Registrer deg med e-postkode
 
 ## Signin recovery method page
 ## This page is shown to users when they are having trouble signing in with
@@ -2592,6 +2622,9 @@ signin-recovery-method-code-info-v2 =
 # Shown when a backend service fails and a code cannot be sent to the user's recovery phone.
 signin-recovery-method-send-code-error-heading = Det oppstod eit problem med å sende ein kode til gjenopprettingstelefonen din
 signin-recovery-method-send-code-error-description = Prøv igjen seinare eller bruk reserve-autentiseringskodane dine.
+# Browser tab title for the page where the user chooses a recovery method to sign in when they cannot use their authenticator app.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-recovery-method-page-title = Logg på med ein gjenopprettingsmetode
 
 ## SigninRecoveryCode page
 ## Users are prompted to enter a backup authentication code
@@ -2618,6 +2651,9 @@ signin-recovery-code-required-error = Reserve-autentiseringskode påkravd
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-recovery-code-use-phone-failure = Det oppstod eit problem med å sende ein kode til gjenopprettingstelefonen din
 signin-recovery-code-use-phone-failure-description = Prøv igjen seinare.
+# Browser tab title for the page where the user enters a backup authentication code to sign in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-recovery-code-page-title = Logg inn med ein reservekode
 
 ## SigninRecoveryPhone page
 
@@ -2642,11 +2678,17 @@ signin-recovery-phone-invalid-code-error-link = Vil du bruke reserve-godkjenning
 # "Limits" refers to potential restrictions on how often a recovery phone number can be used for signing in within a given time period.
 # If limits are reached, users may have to use an alternate two-step authentication method or wait until the restriction period is over.
 signin-recovery-phone-success-message = Inlogga. Avgrensingar kan gjelde om du brukar gjenopprettingstelefonen din igjen.
+# Browser tab title for the page where the user enters a code sent to their recovery phone to sign in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-recovery-phone-page-title = Logg på med gjenopprettingstelefon
 
 ## Signin reported page: this page is shown when a user receives an email notifying them of a new account signin, and the user clicks a button indicating that the signin was not them so that we know it was someone trying to break into their account.
 
 signin-reported-header = Takk før vaktsemda di
 signin-reported-message = Teamet vårt er varsla. Rapportar som denne hjelper oss med å avverja inntrengarar.
+# Browser tab title for the page confirming the user reported a sign-in attempt that was not them.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-reported-page-title = Innlogging rapportert
 
 ## SigninTokenCode page
 ## Users see this page during the signin process. In this instance, the confirmation code is
@@ -2678,6 +2720,9 @@ signin-token-code-resend-error = Noko gjekk gale. Klarte ikkje å sende ein ny k
 # tab. Firefox will attempt to send the user back to their original tab to use an email mask after
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-token-code-instruction-desktop-relay = { -brand-firefox } vil prøve å sende deg tilbake for å bruke eit e-postalias etter at du har logga på.
+# Browser tab title for the page where the user enters the confirmation code emailed to them to confirm a sign-in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-token-code-page-title = Stadfest innlogging med e-postkode
 
 ## SigninTOTPCode page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
