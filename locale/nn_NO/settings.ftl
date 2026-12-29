@@ -1593,6 +1593,10 @@ passkey-registration-error-could-not-complete-link = Les meir
 # "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
 # device or password manager already holds for the account.
 passkey-registration-error-invalid-state-v2 = Klarte ikkje å fullføre oppsettet av passnøkkelen. Denne passnøkkelen er allereie registrert.
+# Shown when the chosen authenticator (for example, a security key or password manager) can’t meet the passkey requirements.
+# "Authenticator" means whatever stores the passkey (a device, security key, or password manager),
+# not an authenticator app that generates two-step authentication codes.
+passkey-registration-error-constraint-v2 = Klarte ikkje å fullføre oppsettet av passnøkkelen. Prøv på nytt med ei anna autentiseringsløysing.
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = Klarte ikkje å logge inn med ein passnøkkel
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
@@ -1603,6 +1607,13 @@ passkey-authentication-trouble-description = Prøv på nytt eller bruk ein annan
 passkey-authentication-trouble-link = Slik brukar du passnøklar
 # Shown in a warning (not error) banner when the passkey sign-in ceremony times out.
 passkey-authentication-error-timeout-v2 = Tidsavbrot ved pålogging med passnøkkel. Prøv på nytt.
+# Shown when the user tries to sign in with a passkey and the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-authentication-error-not-supported-v3 = Nettlesaren eller eininga di støttar kanskje ikkje passnøklar.
+# Shown when the passkey the user picked no longer exists on their account
+# (for example, they deleted it in account settings but it is still on their device).
+# "method" means another sign-in option on the page, such as a password.
+passkey-authentication-error-not-found-v2 = Passnøkkelen vart ikkje gjenkjend. Prøv å logge inn med ein annan metode.
 
 ## Connect Another Device page
 
@@ -1643,6 +1654,9 @@ cookies-disabled-enable-prompt-2 = Slå på infokapslar og lokal lagring i nettl
 cookies-disabled-button-try-again = Prøv igjen
 # An external link going to: https://support.mozilla.org/kb/cookies-information-websites-store-on-your-computer
 cookies-disabled-learn-more = Les meir
+# Browser tab title for the page shown when cookies or local storage are disabled in the browser.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+cookies-disabled-page-title = Infokapslar og lokal lagring er påkravd
 
 ## Index / home page
 
@@ -1663,6 +1677,10 @@ index-email-input =
     .label = Skriv inn e-postadressa di
 # When users delete their Mozilla account inside account Settings, they are redirected to this page with a success message
 index-account-delete-success = Kontoen er no sletta
+# When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
+index-delete-sync-data-success = Dei synkroniserte dataa dine er sletta frå serverane til { -brand-mozilla }.
+# Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
+index-delete-sync-data-success-still-signed-in = Dei synkroniserte dataa dine er sletta frå serverane til { -brand-mozilla }. Dataa vil bli synkroniserte tilbake der du framleis er logga på.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Stadfestings e-posten din kom i retur. Feil i e-postadressa?
 
@@ -1696,9 +1714,30 @@ inline-recovery-key-setup-download-header = Sikre kontoen din
 inline-recovery-key-setup-download-subheader = Last ned og lagre han no
 inline-recovery-key-setup-download-info = Oppbevar denne nøkkelen ein stad du vil hugse - du vil ikkje kunne kome tilbake til denne sida seinare.
 inline-recovery-key-setup-hint-header = Tryggingstilråding
+# Browser tab title for the page where the user creates an account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-key-setup-create-page-title = Opprett ein kontogjenopprettingsnøkkel
+# Browser tab title for the page where the user downloads their account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-key-setup-download-page-title = Last ned kontogjenopprettingsnøkkelen
+# Browser tab title for the page where the user adds a hint for their account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-key-setup-hint-page-title = Legg til eit hint for gjenopprettingsnøkkelen
 # Browser tab title for the page where the user chooses a recovery method during two-step authentication setup.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 inline-recovery-setup-choice-page-title = Vel ein gjenopprettingsmetode
+# Browser tab title for the page where the user saves their backup authentication codes.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-download-codes-page-title = Lagre reservekodane dine
+# Browser tab title for the page where the user confirms one of their backup authentication codes.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-confirm-code-page-title = Stadfest ein reservekode
+# Browser tab title for the page where the user enters a phone number to use as a recovery phone.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-phone-number-page-title = Legg til ein gjenopprettingstelefon
+# Browser tab title for the page where the user enters the code sent to their recovery phone to confirm it.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-phone-code-page-title = Stadfest gjenopprettingstelefonen din
 # Browser tab title for the page confirming that two-step authentication is now on for the account.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 inline-recovery-setup-complete-page-title = Tostegs-autentisering på
@@ -1811,6 +1850,9 @@ auth-totp-input-label = Skriv inn 6-sifra kode
 auth-totp-confirm-button = Stadfest
 # Error displayed in a tooltip when the form is submitted without a code
 auth-totp-code-required-error = Autentiseringskode påkravd
+# Browser tab title for the page where the user enters a two-step authentication code to continue pairing a device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+auth-totp-page-title = Kople til med tostegs-autentisering
 
 ## WaitForSupp page - Part of the devide pairing flow
 ## Users see this page when they have started to pair a second (or more) device to their account
@@ -2193,6 +2235,9 @@ permissions-label-display-name = Visingsnamn
 permissions-label-avatar = Kontobilde
 permissions-continue-button = Hald fram
 permissions-cancel-button = Avbryt
+# Browser tab title for the page where the user reviews the profile information an app or service is asking to access.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+permissions-page-title = Gå gjennom løyve
 
 ## ForcePasswordChange page
 ## Users are sent here when suspicious activity on the account requires a new password before they can continue.
@@ -2283,6 +2328,9 @@ confirm-backup-code-reset-password-subheader = Skriv inn reserve-autentiseringsk
 confirm-backup-code-reset-password-instruction = Skriv inn ein av eingongskodane du lagra då du konfigurerte tostegs-autentisering
 # Link out to support article: https://support.mozilla.org/kb/what-if-im-locked-out-two-step-authentication
 confirm-backup-code-reset-password-locked-out-link = Er du sperra ute?
+# Browser tab title for the page where the user enters a backup authentication code to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-backup-code-reset-password-page-title = Nullstill passordet med ein reservekode
 
 ## Confirm Reset Password With Code
 
@@ -2300,6 +2348,9 @@ confirm-reset-password-otp-submit-button = Hald fram
 confirm-reset-password-otp-resend-code-button = Send koden på nytt
 # Link to cancel the password reset and sign in with a different account
 confirm-reset-password-otp-different-account-link = Bruk ein annan konto
+# Browser tab title for the page where the user enters the confirmation code emailed to them to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-reset-password-with-code-page-title = Sjekk e-posten din for å tilbakestille passordet ditt
 
 ## PasswordResetConfirmTotp Page
 
