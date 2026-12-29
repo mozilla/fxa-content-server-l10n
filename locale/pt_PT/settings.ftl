@@ -129,7 +129,7 @@ firefox-promo-banner-switch-cta = Mudar para { -brand-firefox }
 # Accessible name of the navigation landmark that holds the footer links
 footer-nav-label = Rodapé
 # Accessible name of the navigation landmark that holds the Help and Feedback links on sign-in and sign-up pages
-footer-nav-label-auth = Ajuda e opinião
+footer-nav-label-auth = Ajuda e comentários
 # Hidden name of the footer link to mozilla.org. A screen reader says it in place of the Mozilla logo.
 footer-mozilla-link = { -brand-mozilla }
 # Link to the Mozilla accounts help site
