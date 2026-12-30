@@ -377,6 +377,12 @@ password-strength-inline-not-email = ਤੁਹਾਡਾ ਈਮੇਲ ਸਿਰ�
 password-strength-inline-not-common = ਕੋਈ ਆਮ ਵਰਤਿਆ ਪਾਸਵਰਡ ਨਹੀਂ ਹੈ
 password-strength-inline-confirmed-must-match = ਨਵੇਂ ਪਾਸਵਰਡ ਮਿਲਦੇ ਹੋਣ ਦੀ ਤਸਦੀਕ
 password-strength-inline-passwords-match = ਪਾਸਵਰਡ ਮਿਲਦੇ ਹਨ
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-met = { $requirement }, ਪੂਰੀ
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-not-met = { $requirement }, ਪੂਰੀ ਨਹੀਂ ਹੋਈ
 
 ## PromoQrMobile component
 ## Promotional aside encouraging users to download the Firefox mobile app via QR code.
@@ -549,6 +555,8 @@ dc-learn-more = ਹੋਰ ਜਾਣੋ
 ## Synced data row
 
 drop-down-menu-title-2 = { -product-mozilla-account } ਮੇਨੂ
+# Title at the top of the account menu when it fills the screen on small devices
+drop-down-menu-account-title = ਖਾਤਾ
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
 drop-down-menu-signed-in-as-v2 = ਇਸ ਵਜੋਂ ਸਾਈਨ-ਇਨ ਕੀਤਾ
