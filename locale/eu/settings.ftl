@@ -128,8 +128,16 @@ firefox-promo-banner-switch-cta = Aldatu { -brand-firefox }(e)ra
 
 # Accessible name of the navigation landmark that holds the footer links
 footer-nav-label = Oina
+# Accessible name of the navigation landmark that holds the Help and Feedback links on sign-in and sign-up pages
+footer-nav-label-auth = Laguntza eta iritzia
+# Hidden name of the footer link to mozilla.org. A screen reader says it in place of the Mozilla logo.
+footer-mozilla-link = { -brand-mozilla }
 # Link to the Mozilla accounts help site
 footer-help-link = Laguntza
+# Link to Mozilla Connect, a site where people share ideas and feedback about Mozilla products
+footer-feedback-link = Iritzia
+# Link to the Mozilla privacy notice for websites
+footer-privacy-notice = Pribatutasun-oharra
 # Hidden label of the footer menu that changes the colour theme. A screen reader says it before the current choice.
 footer-preferences-button-theme = Itxura
 
