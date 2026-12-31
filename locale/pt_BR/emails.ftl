@@ -267,6 +267,8 @@ postAddPasskey-description = Agora você pode usar para entrar em todos os servi
 postAddPasskey-sync-note = Note que sua senha continua sendo necessária para acessar os dados de sincronização do { -brand-firefox }.
 # Links out to a support article about passkeys and { -brand-firefox } sync
 postAddPasskey-learn-more = Mais informações
+postAddPasskey-action = Gerenciar conta
+postAddPassword-subject = Senha criada
 postAddRecoveryPhone-subject = Adicionado celular de recuperação de conta
 postAddRecoveryPhone-preview = Conta protegida por autenticação em duas etapas
 postAddRecoveryPhone-title-v2 = Você adicionou um número de celular de recuperação
