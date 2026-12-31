@@ -1863,12 +1863,19 @@ pair-continue-to-sync-button = Vazhdo te njëkohësimi
 pair-choice-page-title = Lidhni pajisje tjetër
 # Browser tab title for the page where the user chooses how to set up another device to send tabs to.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
-pair-choice-send-tab-page-title = Dërgoni skeda te një pajisjeje tjetër
+pair-choice-send-tab-page-title = Dërgoni skeda te një pajisje tjetër
+# Browser tab title for the page that explains how to download { -brand-firefox } on a mobile device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-download-page-title = Shkarkoni { -brand-firefox }-in për celular
 
 ## PairSuccess - a view which displays  on successful completion of the device pairing process
 
 pair-success-header-2 = Pajisja u lidh
 pair-success-message-2 = Çiftimi qe i suksesshëm.
+pair-success-tab-close-message = Kjo skedë do të mbyllet automatikisht nga { -brand-firefox }-i.
+# Browser tab title for the page shown when a device has been paired successfully.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-success-page-title = Pajisja u lidh
 
 ## SuppAllow page - Part of the device pairing flow
 ## Users see this page when they have started to pair a second (or more) device to their account
@@ -1879,6 +1886,9 @@ pair-success-message-2 = Çiftimi qe i suksesshëm.
 pair-supp-allow-heading-text = Ripohoni çiftim <span>për { $email }</span>
 pair-supp-allow-confirm-button = Ripohoni çiftim
 pair-supp-allow-cancel-link = Anuloje
+# Browser tab title for the page where the user confirms pairing a device with their account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-supp-allow-page-title = Ripohoni çiftim
 
 ## WaitForAuth page - Part of the devide pairing flow
 ## Users see this page when they have started to pair a second (or more) device to their account
@@ -1887,22 +1897,88 @@ pair-supp-allow-cancel-link = Anuloje
 # The "other device" is non-specific and could be a desktop computer, laptop, tablet, mobile phone, etc.
 # Strings within the <span> elements appear as a subheading.
 pair-wait-for-auth-heading-text = Miratim i domosdoshëm tani <span>që nga pajisja juaj tjetër</span>
+# Browser tab title for the page that asks the user to approve device pairing on their other device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-wait-for-auth-page-title = Miratojeni te pajisja juaj tjetër
 
 ## PairUnsupported - a view which is shown when the user tries to scan the pairing QR code any way other than through a Firefox app
 
 pair-unsupported-header = Çiftoji duke përdorur një aplikacion
 pair-unsupported-message = Përdorët kamerën e sistemit? Duhet të bëni çiftim që nga brenda aplikacionit { -brand-firefox }.
+# Shown as heading when a desktop user visits from a non-Firefox browser
+pair-unsupported-oops-header = Hëm! Duket se nuk përdorni { -brand-firefox }.
+# Shown below the heading on desktop non-Firefox, prompting the user to switch browsers
+pair-unsupported-switch-to-firefox = Që të lidhini pajisje tjetër, kaloni te { -brand-firefox }-i dhe hapni këtë faqe.
+# Shown inline on mobile non-Firefox browsers before the download link
+pair-unsupported-oops-mobile = Hëm! Duket se nuk përdorni { -brand-firefox }.
+# v2: Heading for the mobile instructional message, shown on all mobile devices
+# (Firefox and non-Firefox) when the URL is NOT a system camera pair URL.
+pair-unsupported-connecting-mobile-header-v2 = Po lidhet pajisja juaj celulare me { -product-mozilla-account }  tuaj
+# v2: Instructions shown below the mobile heading. `<b>` wraps the firefox.com/pair
+# URL so the domain does not wrap to a new line on narrow screens.
+pair-unsupported-connecting-mobile-instructions-v2 = Që të lidhni pajisjen tuaj celulare, hapni { -brand-firefox }-in në kompjuterin tuaj, vizitoni lidhjen <b>firefox.com/pair</b> dhe ndiqni udhëzimet që jepen në ekran.
+# v2: "Learn more" link below the mobile instructions; links to a Mozilla support article.
+pair-unsupported-learn-more-link-v2 = Mësoni më tepër
+# v2: Fallback shown to a desktop Firefox user who somehow reaches /pair/unsupported.
+# Matches the legacy Backbone "Oops! Something went wrong." message.
+pair-unsupported-desktop-firefox-fallback-header-v2 = Oh! Diç shkoi ters.
+pair-unsupported-desktop-firefox-fallback-message-v2 = Ju lutemi, mbylleni këtë skedë dhe riprovoni.
+# Browser tab title for the page shown to a desktop user who is not using { -brand-firefox } and must switch browsers to pair a device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-unsupported-desktop-non-firefox-page-title = { -brand-firefox } është i domosdoshëm
+# Browser tab title for the page shown when a mobile user scans the pairing code with the system camera and must pair from within a { -brand-firefox } app instead.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-unsupported-system-camera-page-title = Çiftoji duke përdorur një aplikacion
+# Browser tab title for the page that explains how to connect a mobile device by starting from { -brand-firefox } on a computer.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-unsupported-mobile-page-title = Lidhni pajisjen tuaj celulare
 # Browser tab title for the page shown to a desktop { -brand-firefox } user when something went wrong and device pairing cannot continue.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 pair-unsupported-desktop-firefox-fallback-page-title = Diç shkoi ters
+
+## ApproveSignIn page - Part of the desktop-to-mobile pairing flow
+## Users see this on their computer, which is already signed in, after their
+## mobile device scans the pairing QR code. It asks them to approve the
+## sign-in, and shows the requesting device's details so they can verify it.
+
+# Asks the user to confirm the sign-in that another one of their devices just started
+pair2-authority-approve-sign-in-heading = Të miratohet hyrja?
+# Submit button confirming that the user started the pairing and approves the
+# other device being added to their account
+pair2-authority-approve-sign-in-confirm-button = Po, miratoje hyrjen
+# "Not you?" asks whether someone other than the user started this sign-in.
+# The text inside <changePassword> links to the page for changing the password.
+pair2-authority-approve-sign-in-change-password = S’jeni ju? <changePassword>Ndryshoni fjalëkalimin tuaj</changePassword>
+# Browser tab title for the page where the user approves a sign-in requested from their mobile device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-approve-sign-in-page-title = Miratoje hyrjen
 
 ## ContinueOnMobile page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their computer after scanning the pairing QR code with
 ## their phone. It confirms the flow has moved to the mobile device and waits
 ## for the remaining steps to be completed there.
 
+pair2-authority-continue-on-mobile-heading = Vazhdoni në pajisjen tuaj celulare
+pair2-authority-continue-on-mobile-description = Ndiqni hapat në telefonin apo tabletin tuaj.
 # Dismisses the pairing attempt
 pair2-authority-continue-on-mobile-cancel-button = Anuloje
+# Browser tab title for the page telling the user to continue connecting their device on their mobile device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-continue-on-mobile-page-title = Vazhdoni në pajisjen tuaj celulare
+
+## DownloadFirefox page - Part of the desktop-to-mobile pairing flow
+## Users see this on their computer when Firefox is needed to continue pairing.
+## It points them at firefox.com/pair and offers a download link for Firefox.
+
+# "sync" is a verb here, referring to syncing data between the user's devices
+pair2-authority-download-firefox-heading = Që të bëhet njëkohësim, hapni { -brand-firefox }-in
+# "firefox.com/pair" is a URL and should not be translated
+pair2-authority-download-firefox-instruction-v2 = Që të ujdisni njëkohësim nëpër pajisje, hapni { -brand-firefox }-in në këtë pajisje dhe vizitoni <b>firefox.com/pair</b>.
+# Links out to the Firefox download page
+pair2-authority-download-firefox-cta = Shkarkoni { -brand-firefox }-in
+# Browser tab title for the page telling the user to open { -brand-firefox } on this device to start syncing.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-download-firefox-page-title = Që të bëhet njëkohësim, hapni { -brand-firefox }-in
 
 ## ScanQR page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their computer. It shows a QR code that they scan with
@@ -1926,6 +2002,23 @@ pair2-authority-timeout-and-cancel-try-again-button = Riprovoni
 
 # Dismisses the pairing attempt
 pair2-supplicant-approve-sign-in-cancel-button = Anuloje
+
+## TimeoutAndCancel page - Part of the desktop-to-mobile pairing flow
+## Users see this on their mobile device when pairing ends without connecting,
+## because the attempt timed out, was canceled, or the device is already signed
+## in to an account. All states are informational and offer no on-screen action,
+## so the copy points the user back to their computer to start again.
+
+# Shown when the pairing attempt expired before it completed. "we" is Firefox.
+pair2-supplicant-timeout-and-cancel-timeout-heading = Duket sikur na mbaroi koha
+# "firefox.com/pair" is a URL and should not be translated
+pair2-supplicant-timeout-and-cancel-timeout-description = Që të lidhni pajisjen tuaj celulare dhe të njëkohësoni të dhënat tuaja { -brand-firefox }, vizitoni <b>firefox.com/pair</b> në kompjuterin tuaj.
+# Shown after the pairing attempt was canceled
+pair2-supplicant-timeout-and-cancel-cancelled-heading = E anuluar
+# "firefox.com/pair" is a URL and should not be translated
+pair2-supplicant-timeout-and-cancel-canceled-description = Që të lidhni kurdo një pajisje, vizitoni <b>firefox.com/pair</b> në pajisjen tuaj.
+# Shown when the mobile browser is already signed in to an account, so pairing cannot sign it in to another one
+pair2-supplicant-timeout-and-cancel-signed-in-heading = Në këtë pajisje është bërë tashmë hyrja në llogari
 
 ## Permissions page
 ## Users see this page during sign-in or sign-up when a relying party is not a
