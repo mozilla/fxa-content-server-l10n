@@ -1115,6 +1115,8 @@ recent-activity-account-recovery-phone-replace-failure = Zëvendësimi i telefon
 recent-activity-account-two-factor-replace-success = U zëvendësua mirëfilltësimi dyhapësh
 recent-activity-account-two-factor-replace-failure = Zëvendësimi i mirëfilltësimit dyhapësh dështoi
 recent-activity-account-recovery-phone-setup-failed = Ujdisja e telefonit të rimarrjes dështoi
+recent-activity-account-recovery-phone-reset-password-complete = U plotësua ricaktim fjalëkalimi me telefon rimarrjeje
+recent-activity-account-recovery-phone-reset-password-failed = Ricaktimi i fjalëkalimit me telefon rimarrjeje dështoi
 recent-activity-account-passkey-registration-success = U shtua kyçkalim
 recent-activity-account-passkey-registration-failure = Regjistrimi i kyçkalimit dështoi
 recent-activity-account-passkey-removed = Kyçkalimi u hoq
@@ -1634,6 +1636,24 @@ index-account-delete-success = Llogaria u fshi me sukses
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Email-i juaj i ripohimit sapo u kthye mbrapsht. E shkruat keq email-in?
 
+## Page offering to store a passkey so that later Firefox Sync sign-ins skip the password.
+
+inline-passwordless-sync-setup-heading = Të anashkalohet fjalëkalimi herës tjetër?
+inline-passwordless-sync-setup-description = Përdore këtë kyçkalim për të bërë hyrje më të shpejtë.
+inline-passwordless-sync-setup-enable-button = Aktivizo kyçkalim
+# Button label while the passkey is stored.
+inline-passwordless-sync-setup-enabling = Po aktivizohet…
+inline-passwordless-sync-setup-not-now-button = Jo tani
+# Success message shown in the Settings alert bar after the passkey was stored with the ability to sign-in and also sync data without a password.
+# "sync sign-in" refers to a sign-in with the additional ability to sync data without entering a password.
+inline-passwordless-sync-setup-success-alert-v2 = Ky kyçkalim është aktivizuar për hyrje për njëkohësime
+# Error banner shown on the page when the passkey confirmation prompt was dismissed or timed out. The button below it tries again.
+inline-passwordless-sync-setup-error-cancelled = S’u përfundua ripohimi i kyçkalimit
+inline-passwordless-sync-setup-error-cancelled-description = Ripohoni kyçkalimin, që të anashkalohet fjalëkalimi herës tjetër.
+# Error shown in the Settings alert bar when storing the passkey failed for password-free sign-in for sync. The user will be able to sign-in with the passkey but still need to enter their password to sync.
+# "sync sign-in" refers to a sign-in with the additional ability to sync data without entering a password.
+inline-passwordless-sync-setup-error-generic-v2 = S’e aktivizuam dot këtë kyçkalim për hyrje për njëkohësime. Herës tjetër do t’ju duhet fjalëkalimi juaj.
+
 ## InlineRecoveryKeySetup page component
 
 inline-recovery-key-setup-create-error = Hëm! S’e krijuam dot kodin tuaj të rimarrjes së llogarisë. Ju lutemi, riprovoni më vonë.
@@ -1642,6 +1662,15 @@ inline-recovery-key-setup-download-header = Siguroni llogarinë tuaj
 inline-recovery-key-setup-download-subheader = Shkarkojeni dhe depozitojeni që tani
 inline-recovery-key-setup-download-info = Ruajeni këtë kyç diku ku e mbani mend — s’do të jini në gjendje të ktheheni te kjo faqe më vonë.
 inline-recovery-key-setup-hint-header = Rekomandim sigurie
+# Browser tab title for the page where the user creates an account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-key-setup-create-page-title = Krijoni një kyç rimarrjeje llogarie
+# Browser tab title for the page where the user downloads their account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-key-setup-download-page-title = Shkarkoni kyçin tuaj të rimarrjes së llogarisë
+# Browser tab title for the page where the user adds a hint for their account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-key-setup-hint-page-title = Shtoni një ndihmëz kyçi rimarrjesh
 
 ## InlineTotpSetup page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
