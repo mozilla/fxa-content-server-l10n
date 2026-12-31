@@ -1619,6 +1619,9 @@ cookies-disabled-learn-more = Mësoni më tepër
 
 ## Index / home page
 
+# Browser tab title for the page where the user enters their email to sign in or create an account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+index-page-title = Hyni, ose krijoni një llogari
 index-header = Jepni email-in tuaj
 index-sync-header = Vazhdoni te { -product-mozilla-account } juaj
 index-sync-subheader = Njëkohësoni fjalëkalimet, skedat dhe faqerojtësit tuaj, kudo që përdorni { -brand-firefox }-in.
@@ -1633,11 +1636,19 @@ index-email-input =
     .label = Jepni email-in tuaj
 # When users delete their Mozilla account inside account Settings, they are redirected to this page with a success message
 index-account-delete-success = Llogaria u fshi me sukses
+# When users delete their synced data inside account Settings and sign out of this device, they are redirected to this page with a success message
+index-delete-sync-data-success = Të dhënat tuaja të njëkohësuara janë fshirë nga shërbyesit e { -brand-mozilla }-s.
+# Like index-delete-sync-data-success, shown when the user kept at least one other syncing device signed in
+index-delete-sync-data-success-still-signed-in = Të dhënat tuaja të njëkohësuara janë fshirë nga shërbyesit e { -brand-mozilla }-s. Të dhënat do të rinjëkohësohen kurdo që jeni ende i futur në llogari.
 # Displayed when users try to sign up for an account and their confirmation code email bounces
 index-email-bounced = Email-i juaj i ripohimit sapo u kthye mbrapsht. E shkruat keq email-in?
 
 ## Page offering to store a passkey so that later Firefox Sync sign-ins skip the password.
 
+# Browser tab title.
+inline-passwordless-sync-setup-page-title = Të anashkalohet fjalëkalimi herës tjetër?
+# Success banner after signing in.
+inline-passwordless-sync-setup-success-banner-v2 = Keni bërë hyrjen në llogari dhe njëkohësimi është aktiv
 inline-passwordless-sync-setup-heading = Të anashkalohet fjalëkalimi herës tjetër?
 inline-passwordless-sync-setup-description = Përdore këtë kyçkalim për të bërë hyrje më të shpejtë.
 inline-passwordless-sync-setup-enable-button = Aktivizo kyçkalim
@@ -1750,6 +1761,9 @@ pair-auth-allow-confirm-button = Po, miratoje pajisjen
 # "If this wasn't you" means "If it wasn't you that just signed in to Firefox"
 # The text with the <link> tags links to a `reset password` page
 pair-auth-allow-refuse-device-link = Nëse s’qetë ju, <a>ndryshoni fjalëkalimin tuaj</a>
+# Browser tab title for the page where the user approves a { -brand-firefox } sign-in on a new device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-auth-allow-page-title = Miratoni hyrje { -brand-firefox }
 
 ## PairAuthComplete page - part of the device pairing flow
 
@@ -1765,6 +1779,14 @@ pair-auth-complete-manage-devices-link = Administroni pajisje
 
 ## Alternate "Send Tab" variant — shown when the pair was initiated from a Send Tab entrypoint (toolbar icon, app menu, etc.)
 
+# Heading
+pair-auth-complete-send-tab-heading = Jeni gati të dërgoni skeda
+# Variable { $deviceFamily } is generally a browser name, for example "Firefox"
+# Variable { $deviceOS } is an operating system short name, for example "iOS", "Android"
+pair-auth-complete-send-tab-device-connected = { $deviceFamily } për { $deviceOS } është e lidhur.
+# Browser tab title for the page shown when a device has been connected after pairing.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-auth-complete-page-title = Pajisja u lidh
 # Browser tab title for the page shown when a device has been connected after pairing started from a send tab button.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 pair-auth-complete-send-tab-page-title = Gati për dërgim skedash
@@ -1786,6 +1808,9 @@ auth-totp-input-label = Jepni kodin 6-shifror
 auth-totp-confirm-button = Ripohojeni
 # Error displayed in a tooltip when the form is submitted without a code
 auth-totp-code-required-error = Lypset kod mirëfilltësimi
+# Browser tab title for the page where the user enters a two-step authentication code to continue pairing a device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+auth-totp-page-title = Çiftojeni me mirëfilltësim dyhapësh
 
 ## WaitForSupp page - Part of the devide pairing flow
 ## Users see this page when they have started to pair a second (or more) device to their account
@@ -1794,9 +1819,14 @@ auth-totp-code-required-error = Lypset kod mirëfilltësimi
 # The "other device" is non-specific and could be a desktop computer, laptop, tablet, mobile phone, etc.
 # Strings within the <span> elements appear as a subheading.
 pair-wait-for-supp-heading-text = Miratim i domosdoshëm tani <span>që nga pajisja juaj tjetër</span>
+# Browser tab title for the page that asks the user to approve device pairing on their other device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-wait-for-supp-page-title = Miratojeni te pajisja juaj tjetër
 
 ## PairFailure - a view which displays on failure of the device pairing process
 
+# v2: Updated wording to align with the legacy Backbone pair/failure copy.
+pair-failure-header-v2 = Çiftimi i pajisjeve dështoi
 pair-failure-try-again-link = Riprovoni
 # Browser tab title for the page shown when device pairing fails.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
@@ -1984,24 +2014,130 @@ pair2-authority-download-firefox-page-title = Që të bëhet njëkohësim, hapni
 ## Users see this on their computer. It shows a QR code that they scan with
 ## their phone or tablet to connect the two devices and start syncing.
 
+# Accessible label describing the QR code image shown on this page
+pair2-authority-scan-qr-code-aria-label = Kod QR që të lidhni pajisjen tuaj celulare
+# Link to a support article on connecting a mobile device without scanning the QR code
+pair2-authority-scan-qr-other-ways-link = Mënyra të tjera për të bërë hyrjen
 # Button shown below the QR code card. Leaves the pairing flow and takes the user to their account settings.
 pair2-authority-scan-qr-skip-button = Hëpërhë anashkaloje
+# Browser tab title for the page showing a QR code the user scans with their mobile device to connect it.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-scan-qr-page-title = Që të lidhet pajisja juaj celulare, skanojeni
+
+## SyncSuccess page - Part of the desktop-to-mobile pairing flow
+## Users see this on their computer once the mobile device has been paired.
+## It confirms that sync is on and links to sync settings.
+
+pair2-authority-sync-success-heading-v2 = Pajisja juaj është e lidhur
+# Opens the browser settings that control what is synced
+pair2-authority-sync-success-sync-settings-button-v2 = Administroni rregullime njëkohësimi
+# Browser tab title for the page shown when a mobile device has been connected and syncing has started.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-sync-success-page-title = Pajisja u lidh
 
 ## TimeoutAndCancel page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their computer when pairing stopped without succeeding,
 ## either because it timed out or because it was canceled. Both cases offer to
 ## start pairing over again.
 
+# Shown when the pairing attempt expired before it was approved
+pair2-authority-timeout-and-cancel-timeout-heading = Doni ende të lidhni një pajisje?
+# Shown when the pairing attempt was canceled, on either device
+pair2-authority-timeout-and-cancel-cancelled-heading = U anulua
+pair2-authority-timeout-and-cancel-canceled-description = Nëse ndërroni mendje, ose doni të lidhni pajisje tjetër, riprovoni.
 # Restarts the pairing flow
 pair2-authority-timeout-and-cancel-try-again-button = Riprovoni
+# Takes the user to their Sync settings. "Sync" names the Firefox feature here, not the action.
+pair2-authority-timeout-and-cancel-sync-settings-button = Rregullime njëkohësimesh
+# Browser tab title for the page shown on the computer when the device pairing attempt timed out.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-timeout-and-cancel-timeout-page-title = Lidhjes i mbaroi koha
+# Browser tab title for the page shown on the computer when the device pairing attempt was cancelled.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-authority-timeout-and-cancel-cancelled-page-title = Çiftimi u anulua
 
 ## ApproveSignIn page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device after scanning the pairing QR code
 ## shown on their computer. It waits for them to approve the sign-in on the
 ## computer, and shows that computer's details so they can verify the request.
 
+# "sync" is a verb here, referring to syncing data between the user's devices
+pair2-supplicant-approve-sign-in-heading = Edhe një hap për te njëkohësimi
+pair2-supplicant-approve-sign-in-instruction = Miratoni hyrjen te kompjuteri juaj.
 # Dismisses the pairing attempt
 pair2-supplicant-approve-sign-in-cancel-button = Anuloje
+# Browser tab title for the page shown on the mobile device while the user approves the sign-in on their computer. "sync" is a verb, referring to syncing data between the user’s devices.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-approve-sign-in-page-title = Edhe një hap për te njëkohësimi
+
+## ConnectThisDevice page - Part of the desktop-to-mobile pairing flow
+## Users see this on their mobile device after scanning the pairing QR code
+## shown on their computer. It asks them to confirm connecting the mobile
+## device to their account, and shows that computer's details so they can
+## verify the request.
+
+# "this device" is the mobile device the user is holding, not the computer
+# whose details are shown below the heading
+pair2-supplicant-connect-this-device-heading = Të lidhet kjo pajisje me llogarinë tuaj?
+# Confirms the pairing attempt
+pair2-supplicant-connect-this-device-connect-button = Lidhe
+# Dismisses the pairing attempt
+pair2-supplicant-connect-this-device-cancel-button = Anuloje
+# Browser tab title for the page shown on the mobile device where the user confirms connecting it to their account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-connect-this-device-page-title = Lidhe këtë pajisje
+
+## DownloadFirefox page - Part of the desktop-to-mobile pairing flow
+## Users see this on their mobile device when pairing reaches a browser that is
+## not Firefox. It offers to open the Firefox app to finish pairing, and to
+## install it first when the user does not have it yet.
+
+pair2-supplicant-download-firefox-heading-v2 = Hapeni { -brand-firefox }-in në këtë pajisje
+# Primary action. Opens the Firefox app to finish pairing, or sends the user to
+# the Firefox download page when there is no pairing link to hand over.
+pair2-supplicant-download-firefox-continue-button = Vazhdoni në { -brand-firefox }
+# Replaces the button label while waiting for the Firefox app to take over
+pair2-supplicant-download-firefox-opening-button = Po hapet { -brand-firefox }-i…
+# Primary action shown in Safari on iOS. Opens the App Store page for Firefox.
+pair2-supplicant-download-firefox-download-button = Shkarkoni { -brand-firefox }-in
+# Secondary action shown in Safari on iOS, below the download button. Opens the
+# Firefox app when it is already installed.
+pair2-supplicant-download-firefox-have-firefox-button = Kam tashmë { -brand-firefox }
+# Opens a page explaining what sync does
+pair2-supplicant-download-firefox-learn-more-link = Mësoni më tepër
+# Browser tab title for the page shown on the mobile device asking the user to open { -brand-firefox } on it to continue pairing.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-download-firefox-page-title = Hapeni { -brand-firefox }-in në këtë pajisje
+
+## PairConnectHint page - Part of the desktop-to-mobile pairing flow
+
+# Browser tab title for the page shown on the mobile device telling the user to finish pairing in the { -brand-firefox } app.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-connect-hint-page-title = Përfundoni çiftimin te aplikacioni
+
+## ReadyToScan page - Part of the desktop-to-mobile pairing flow
+## Users see this on their mobile device before pairing starts. It tells them
+## to open firefox.com/pair on their computer, which is where the QR code they
+## scan with the mobile device comes from.
+
+pair2-supplicant-ready-to-scan-heading = Që të lidhni një pajisje
+# <b> emphasises the address the user types on their computer. It is not a link,
+# and the address itself must not be translated.
+pair2-supplicant-ready-to-scan-instruction = Që të lidhni këtë pajisje celulare, në kompjuterin tuaj, hapni { -brand-firefox }-in dhe kaloni te <b>firefox.com/pair</b> dhe ndiqni udhëzimet në ekran.
+# Opens a Mozilla support article about setting up sync
+pair2-supplicant-ready-to-scan-learn-more-link = Mësoni më tepër
+# Browser tab title for the page shown on the mobile device before pairing starts, telling the user to open firefox.com/pair on their computer.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-ready-to-scan-page-title = Gati për skanim
+
+## SyncSuccess page - Part of the desktop-to-mobile pairing flow
+## Users see this on their mobile device once pairing has completed: the device
+## is signed in and syncing with the computer they paired it with.
+
+pair2-supplicant-sync-success-heading = Pajisja juaj është e lidhur
+# Browser tab title for the page shown on the mobile device when it has been connected and syncing has started.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-sync-success-page-title = Pajisja u lidh
 
 ## TimeoutAndCancel page - Part of the desktop-to-mobile pairing flow
 ## Users see this on their mobile device when pairing ends without connecting,
@@ -2350,6 +2486,12 @@ signin-passkey-fallback-continue = Vazhdo
 signin-passkey-fallback-forgot-password-link = Harruat fjalëkalimin?
 # Banner heading on the enter-password page after a passkey sign-in to sync. The passkey is set up for sync, but this browser or device can’t use it to unlock sync, so the user must enter their password.
 signin-passkey-fallback-no-prf-heading = Fjalëkalimi duhet në këtë pajisje
+# Banner text on the enter-password page after a passkey sign-in to sync. The passkey is set up for sync, but this browser or device can’t use it to unlock sync.
+signin-passkey-fallback-no-prf-description = Ky shfletues, apo kjo pajisje, s’mund të përdorë kyçkalimin tuaj për të bërë hyrjen për njëkohësime vetë.
+# Banner heading on the enter-password page after a passkey sign-in to sync. The passkey is set up for sync, but an error stopped it from unlocking sync, so the user must enter their password this time.
+signin-passkey-fallback-unwrap-failed-heading = Kyçkalimi juaj nuk shkyçi dot njëkohësimin
+# Banner text on the enter-password page after a passkey sign-in to sync. The passkey is set up for sync, but an error stopped it from unlocking sync.
+signin-passkey-fallback-unwrap-failed-description = Diç shkoi ters, ndaj do t’ju duhet të jepni fjalëkalimin tuaj këtë radhë.
 # Link in a banner explaining why a passkey couldn’t be used to sign in to sync. Opens a support article about troubleshooting passkeys.
 signin-passkey-fallback-wrap-unusable-link = Mësoni më tepër
 # Browser tab title for the page where the user enters their password after using a passkey to sign in, so they can sync.
@@ -2399,6 +2541,9 @@ signin-passwordless-totp-required = Mirëfilltësimi dyhapësh është i aktiviz
 # Browser tab title for the page where the user enters the confirmation code emailed to them to sign in to their account.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 signin-passwordless-code-page-title = Bëni hyrje me kod email-i
+# Browser tab title for the page where the user enters the confirmation code emailed to them to sign up for an account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signup-passwordless-code-page-title = Regjistrohuni me kod email-i
 
 ## Signin recovery method page
 ## This page is shown to users when they are having trouble signing in with
@@ -2418,6 +2563,9 @@ signin-recovery-method-code-info-v2 =
 # Shown when a backend service fails and a code cannot be sent to the user's recovery phone.
 signin-recovery-method-send-code-error-heading = Pati një problem me dërgimin e një kodi te telefoni juaj i rimarrjes
 signin-recovery-method-send-code-error-description = Ju lutemi, riprovoni, ose përdorni kodet tuaj kopjeruajtje të mirëfilltësimit.
+# Browser tab title for the page where the user chooses a recovery method to sign in when they cannot use their authenticator app.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-recovery-method-page-title = Bëni hyrjen me një metodë rimarrjesh
 
 ## SigninRecoveryCode page
 ## Users are prompted to enter a backup authentication code
@@ -2444,6 +2592,9 @@ signin-recovery-code-required-error = Lypset kod mirëfilltësimi kopjeruajtjeje
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-recovery-code-use-phone-failure = Pati një problem me dërgimin e një kodi te telefoni juaj i rimarrjes
 signin-recovery-code-use-phone-failure-description = Ju lutemi, riprovoni më vonë.
+# Browser tab title for the page where the user enters a backup authentication code to sign in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-recovery-code-page-title = Bëni hyrjen me një kod kopjeruajtjeje
 
 ## SigninRecoveryPhone page
 
@@ -2468,11 +2619,17 @@ signin-recovery-phone-invalid-code-error-link = Në vend të kësaj, të përdor
 # "Limits" refers to potential restrictions on how often a recovery phone number can be used for signing in within a given time period.
 # If limits are reached, users may have to use an alternate two-step authentication method or wait until the restriction period is over.
 signin-recovery-phone-success-message = Hytë me sukses. Mund të ketë kufij, nëse e përdorni sërish telefonin e rimarrjes.
+# Browser tab title for the page where the user enters a code sent to their recovery phone to sign in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-recovery-phone-page-title = Bëni hyrjen me telefon rimarrjesh
 
 ## Signin reported page: this page is shown when a user receives an email notifying them of a new account signin, and the user clicks a button indicating that the signin was not them so that we know it was someone trying to break into their account.
 
 signin-reported-header = Faleminderit për vigjilencën tuaj
 signin-reported-message = Ekipi ynë i njoftua. Raporte si ky na ndihmojnë të mbajmë jashtë të padëshiruarit.
+# Browser tab title for the page confirming the user reported a sign-in attempt that was not them.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-reported-page-title = Hyrja u raportua
 
 ## SigninTokenCode page
 ## Users see this page during the signin process. In this instance, the confirmation code is
@@ -2504,6 +2661,9 @@ signin-token-code-resend-error = Diç shkoi ters. S’u dërgua dot një kod i r
 # tab. Firefox will attempt to send the user back to their original tab to use an email mask after
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-token-code-instruction-desktop-relay = Pasi të bëni hyrjen në llogari, { -brand-firefox }-i do të provojë t’ju dërgojë një maskë email për ta përdorur.
+# Browser tab title for the page where the user enters the confirmation code emailed to them to confirm a sign-in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-token-code-page-title = Ripohoni hyrjen me kod email
 
 ## SigninTOTPCode page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
@@ -2528,6 +2688,9 @@ signin-totp-code-required-error = Lypset kod mirëfilltësimi
 # tab. Firefox will attempt to send the user back to their original tab to use an email mask after
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-totp-code-desktop-relay = Pasi të bëni hyrjen në llogari, { -brand-firefox }-i do të provojë t’ju dërgojë një maskë email për ta përdorur.
+# Browser tab title for the page where the user enters a two-step authentication code from their authenticator app to sign in.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-totp-code-page-title = Bëni hyrjen me mirëfilltësim dyhapësh
 
 ## Signin Unblock Page
 ## Page shown when signin has been blocked by rate limiting (too many requests)
