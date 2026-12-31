@@ -157,8 +157,8 @@ footer-preferences-button-theme = Thema
 #   $currentTheme (String) - the theme the operating system is using: "light" or "dark"
 footer-theme-system-default =
     { $currentTheme ->
-        [dark] System ddiofyn (Tywyll)
-       *[light] System ddiofyn (Golau)
+        [dark] System arferol (Tywyll)
+       *[light] System arferol (Golau)
     }
 
 ## FormPasswordInlineCriteria
@@ -303,7 +303,7 @@ recovery-phone-image-description =
 recovery-phone-code-image-description =
     .aria-label = Cod wedi'i dderbyn ar ddyfais symudol.
 sync-clouds-image-aria-label-v2 =
-    .aria-label = Eicon cysoni
+    .aria-label = Eicon Sync
 # Used for an illustration of a laptop, tablet and phone, each showing a different operating system logo.
 add-devices-platforms-image-aria-label =
     .aria-label = Dyfeisiau sydd wedi'u cysylltu ar draws llwyfannau
@@ -426,10 +426,10 @@ password-strength-inline-confirmed-must-match = Cadarnhad ei fod yn cydweddu â'
 password-strength-inline-passwords-match = Mae'r cyfrineiriau'n cyfateb
 # Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
 # $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
-password-requirement-met = { $requirement }, cwrdd
+password-requirement-met = { $requirement }, cyrraedd
 # Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
 # $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
-password-requirement-not-met = { $requirement }, heb ei fodloni
+password-requirement-not-met = { $requirement }, heb gyrraedd
 
 ## PromoQrMobile component
 ## Promotional aside encouraging users to download the Firefox mobile app via QR code.
@@ -642,7 +642,7 @@ cs-scope-firefox-vpn = VPN mewnol { -brand-firefox }
 
 ## DarkModeNotice component, shown in account settings the first time the device's dark theme applies
 
-dark-mode-notice-description = Mae { -product-mozilla-account } tudalen bellach yn dilyn dewis thema eich dyfais. Gallwch newid y thema ar waelod y dudalen.
+dark-mode-notice-description = Mae tudalen { -product-mozilla-account } bellach yn dilyn dewis thema eich dyfais. Gallwch newid y thema ar waelod y dudalen.
 
 ## Data collection section
 
