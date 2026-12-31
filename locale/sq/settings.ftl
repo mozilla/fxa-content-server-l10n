@@ -1392,6 +1392,13 @@ passkey-row-action-create-label = Krijoje kyçkalimin
 passkey-row-description = Bëjeni më të lehtë hyrjen dhe më të siguruar, duke përdorur telefonin tuaj, ose tjetër pajisje të mbuluar, për të hyrë në llogarinë tuaj.
 # External link to a support article about passkeys.
 passkey-row-info-link-2 = Mësoni më tepër
+# Shown as a warning banner when the user has registered the maximum number of passkeys.
+# Variables:
+#   $count (Number) - the maximum number of passkeys allowed (defaults to 10 allowed)
+passkey-row-max-limit-banner =
+    { $count ->
+       *[other] Keni përdorur krejt { $count } kyçkalimet. Që të krijohet një tjetër, fshini një të tillë.
+    }
 # Tooltip shown on the disabled Create button when the passkey limit is reached
 passkey-row-max-limit-disabled-reason = Keni mbërritur në numrin maksimum të kyçkalimeve.
 
@@ -1551,6 +1558,7 @@ auth-error-226-2 = U mbërrit në kufi kyçkalimesh. Që të krijohet një tjet�
 auth-error-227 = Mirëfilltësimi me kyçkalim dështoi
 auth-error-228 = Regjistrimi i kyçkalimit dështoi
 auth-error-233 = Që të krijohet një kyçkalim, ujdisni një kyçje ekrani, PIN, shenja gishtash, ose njohje fytyre në pajisjen tuaj, ose kyçin tuaj të sigurisë. Mandej riprovoni.
+auth-error-238 = Verifikimi i kyçkalimit dështoi
 auth-error-239 = Na ndjeni, s’fshimë dot llogarinë tuaj. Ju lutemi, riprovoni, ose lidhuni me asistencën, nëse problemi vazhdon.
 auth-error-240 = Kjo llogari është çaktivizuar
 auth-error-999 = Gabim i papritur
@@ -2105,6 +2113,7 @@ pair2-authority-sync-success-page-title = Pajisja u lidh
 
 # Shown when the pairing attempt expired before it was approved
 pair2-authority-timeout-and-cancel-timeout-heading = Doni ende të lidhni një pajisje?
+pair2-authority-timeout-and-cancel-timeout-description = Duket sikur na mbaroi koha. Riprovoni, nëse ende doni të lidhet pajisja juaj celulare dhe të njëkohësohen të dhënat tuaja { -brand-firefox }.
 # Shown when the pairing attempt was canceled, on either device
 pair2-authority-timeout-and-cancel-cancelled-heading = U anulua
 pair2-authority-timeout-and-cancel-canceled-description = Nëse ndërroni mendje, ose doni të lidhni pajisje tjetër, riprovoni.
@@ -2156,6 +2165,8 @@ pair2-supplicant-connect-this-device-page-title = Lidhe këtë pajisje
 ## install it first when the user does not have it yet.
 
 pair2-supplicant-download-firefox-heading-v2 = Hapeni { -brand-firefox }-in në këtë pajisje
+# "sync" is a verb here, referring to syncing data between the user's devices.
+pair2-supplicant-download-firefox-description-v2 = Që të njëkohësohen faqerojtës, historik, etj, mes pajisjesh, shkarkoni { -brand-firefox }-in.
 # Primary action. Opens the Firefox app to finish pairing, or sends the user to
 # the Firefox download page when there is no pairing link to hand over.
 pair2-supplicant-download-firefox-continue-button = Vazhdoni në { -brand-firefox }
@@ -2198,6 +2209,8 @@ pair2-supplicant-ready-to-scan-page-title = Gati për skanim
 ## is signed in and syncing with the computer they paired it with.
 
 pair2-supplicant-sync-success-heading = Pajisja juaj është e lidhur
+# "Syncing" here means copying data between the user's devices
+pair2-supplicant-sync-success-description-v2 = Njëkohësi po kryhet. Mund të duhet ca kohë që të shfaqen të dhënat tuaja të njëkohësuara. Mos nguroni të vazhdoni shfletimin.
 # Browser tab title for the page shown on the mobile device when it has been connected and syncing has started.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 pair2-supplicant-sync-success-page-title = Pajisja u lidh
@@ -2377,9 +2390,13 @@ confirm-totp-reset-password-page-title = Ricaktoni fjalëkalimin me mirëfilltë
 
 password-reset-flow-heading = Ricaktoni fjalëkalimin tuaj
 password-reset-forgot-heading = Harruat fjalëkalimin?
+# The text inside <signInLink> links to the email-first sign-in page.
+password-reset-alternatives-body = <signInLink>Në vend të kësaj, provoni të bëni hyrjen me { -brand-google }, { -brand-apple }, ose kyçkalim.</signInLink> Ose jepni email-in tuaj dhe do t’ju dërgojmë një kod që të ricaktoni fjalëkalimin tuaj.
 password-reset-email-input =
     .label = Jepni email-in tuaj
 password-reset-submit-button-2 = Vazhdo
+# Small print below the Continue button. <learnMoreLink> links to a support article about password resets.
+password-reset-data-recovery-warning = Ricaktimi i fjalëkalimit tuaj mund të prekë mundësinë e rimarrjes së të dhënave të njëkohësuara të shfletuesit. <learnMoreLink>Mësoni më tepër</learnMoreLink>
 # Browser tab title for the page where the user starts a password reset by entering their email.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 password-reset-flow-page-title = Ricaktoni fjalëkalimin tuaj
@@ -2844,6 +2861,7 @@ signup-confirmed-sync-page-title = Njëkohësimi është i aktivizuar
 ## Shown when the browser is too old to use a Mozilla account
 
 update-firefox-heading = Lypset përditësim { -brand-firefox }-in
+update-firefox-description = { -product-mozilla-account } juaj përdor veçori që s’mbulohen në versionin tuaj të  { -brand-firefox }-it. Ju lutemi, që të vazhdohet, shkarkoni dhe instaloni versionin më të ri të { -brand-firefox }-it.
 update-firefox-download-button = Shkarkoni më të riun
 # Browser tab title for the page shown when the browser is too old to use a Mozilla account.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
