@@ -1154,6 +1154,12 @@ recent-activity-account-recovery-codes-set = U ujdisën kode rimarrjeje
 recent-activity-account-passkey-wrap-created = Kyçkalimi u aktivizua për njëkohësime
 # A passkey is a sign-in method that replaces a password. This string is shown when an attempt to set a passkey up to unlock the user's synced browser data did not complete.
 recent-activity-account-passkey-wrap-creation-failure = Ujdisja e njëkohësimeve me kyçkalim dështoi
+# A passkey is a sign-in method that replaces a password. This string is shown when a passkey that could unlock the user's synced browser data had that access turned off, leaving the passkey itself usable for signing in.
+recent-activity-account-passkey-wrap-deleted = Përdorimi i njëkohësimit me kyçkalim u hoq
+# A passkey is a sign-in method that replaces a password. This string is shown when an attempt to turn off a passkey's access to the user's synced browser data did not complete.
+recent-activity-account-passkey-wrap-deletion-failure = Heqja e përdorimit të njëkohësimit me kyçkalim dështoi
+# A passkey is a sign-in method that replaces a password. Resetting a forgotten password re-encrypts the user's synced browser data, which their passkeys can no longer unlock. This string is shown when that happened and the passkeys need to be set up for syncing again.
+recent-activity-account-passkey-wrap-invalidated = Përdorimi i njëkohësimit me kyçkalim u hoq pas ricaktimi fjalëkalimi
 # Security event was recorded, but the activity details are unknown or not shown to user
 recent-activity-unknown = Tjetër veprimtari në llogari
 
@@ -1237,6 +1243,7 @@ product-promo-monitor-description-v2 = Gjeni se ku është ekspozuar informacion
 product-promo-monitor-cta = Përfitoni kontroll falas
 product-promo-vpn =
     .alt = { -product-mozilla-vpn }
+product-promo-vpn-description = Zbuloni një shtresë më tepër shfletimi anonim dhe mbrojtjeje
 # Links out to the VPN site
 product-promo-vpn-cta = Merrni { -product-mozilla-vpn-short }
 
@@ -1334,6 +1341,7 @@ passkey-sub-row-delete-label = Fshije { $nickname }
 # Button to remove a passkey from the user's account, shown on narrow screens
 passkey-sub-row-remove-button = Hiqe
 passkey-delete-modal-heading = Të fshihet kyçkalimi juaj?
+passkey-delete-modal-content-v3 = Ky kyçkalim do të hiqet nga llogaria juaj. Do t’ju duhet të bëni hyrjen duke përdorur një fjalëkalim, një tjetër kyçkalim, ose një llogari të lidhur.
 passkey-delete-modal-cancel-button = Anuloje
 passkey-delete-modal-confirm-button = Fshije kyçkalimin
 passkey-delete-success = Kyçkalimi u fshi
@@ -1384,6 +1392,8 @@ passkey-row-action-create-label = Krijoje kyçkalimin
 passkey-row-description = Bëjeni më të lehtë hyrjen dhe më të siguruar, duke përdorur telefonin tuaj, ose tjetër pajisje të mbuluar, për të hyrë në llogarinë tuaj.
 # External link to a support article about passkeys.
 passkey-row-info-link-2 = Mësoni më tepër
+# Tooltip shown on the disabled Create button when the passkey limit is reached
+passkey-row-max-limit-disabled-reason = Keni mbërritur në numrin maksimum të kyçkalimeve.
 
 ## Account recovery key sub-section on main Settings page
 
@@ -1536,8 +1546,12 @@ auth-error-218 = S’arrihet të hiqet telefon rikthimi, mungojnë kode kopjerua
 auth-error-219 = Ky numër telefoni është regjistruar me shumë llogari. Ju lutemi, provoni një numër tjetër.
 auth-error-224 = S’u gjet kyçkalim
 auth-error-225 = Kyçkalim tashmë i regjistruar
+# "one" means one of the user's existing passkeys, which they can delete in account settings.
+auth-error-226-2 = U mbërrit në kufi kyçkalimesh. Që të krijohet një tjetër, fshini një.
 auth-error-227 = Mirëfilltësimi me kyçkalim dështoi
 auth-error-228 = Regjistrimi i kyçkalimit dështoi
+auth-error-233 = Që të krijohet një kyçkalim, ujdisni një kyçje ekrani, PIN, shenja gishtash, ose njohje fytyre në pajisjen tuaj, ose kyçin tuaj të sigurisë. Mandej riprovoni.
+auth-error-239 = Na ndjeni, s’fshimë dot llogarinë tuaj. Ju lutemi, riprovoni, ose lidhuni me asistencën, nëse problemi vazhdon.
 auth-error-240 = Kjo llogari është çaktivizuar
 auth-error-999 = Gabim i papritur
 auth-error-1001 = Përpjekja për hyrje u anulua
@@ -1653,6 +1667,9 @@ cookies-disabled-enable-prompt-2 = Ju lutemi, që të përdorni { -product-mozil
 cookies-disabled-button-try-again = Riprovoni
 # An external link going to: https://support.mozilla.org/kb/cookies-information-websites-store-on-your-computer
 cookies-disabled-learn-more = Mësoni më tepër
+# Browser tab title for the page shown when cookies or local storage are disabled in the browser.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+cookies-disabled-page-title = Cookie-t dhe depoja vendore të domosdoshme
 
 ## Index / home page
 
@@ -1821,6 +1838,7 @@ pair-auth-complete-send-tab-heading = Jeni gati të dërgoni skeda
 # Variable { $deviceFamily } is generally a browser name, for example "Firefox"
 # Variable { $deviceOS } is an operating system short name, for example "iOS", "Android"
 pair-auth-complete-send-tab-device-connected = { $deviceFamily } për { $deviceOS } është e lidhur.
+pair-auth-complete-send-tab-benefits = Jeni i lirë të dërgoni menjëherë skeda të hapura, fjalëkalime dhe faqerojtës mes pajisjesh.
 # Browser tab title for the page shown when a device has been connected after pairing.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 pair-auth-complete-page-title = Pajisja u lidh
@@ -1891,6 +1909,8 @@ pair-qr-code-aria-label = Kod QR
 
 ## Choice screen — "Do you have Firefox for mobile?"
 
+# Subheader shown on the choice screen
+pair-choice-subheader = Njëkohësoni përdorimin tuaj të { -brand-firefox }-it
 # Description shown on the choice screen
 pair-choice-description = Shihni fjalëkalimet tuaj të ruajtur, skeda, historik shfletimi, etj — nëpër krejt pajisjet tuaja.
 # Heading shown on the choice screen when the user arrived via a Send Tab entrypoint
@@ -2053,6 +2073,8 @@ pair2-authority-download-firefox-page-title = Që të bëhet njëkohësim, hapni
 ## their phone or tablet to connect the two devices and start syncing.
 
 pair2-authority-scan-qr-heading = Që të lidhet pajisja juaj celulare, skanojeni
+# "sync" is a verb here, referring to syncing data between the user's devices
+pair2-authority-scan-qr-instruction = Scan the QR code with your phone or tablet Që të njëkohësohen faqerojtësit tuaj { -brand-firefox }, skedat, etj, skanoni kodin QR me telefonin, ose tabletin tuaj.
 # Accessible label describing the QR code image shown on this page
 pair2-authority-scan-qr-code-aria-label = Kod QR që të lidhni pajisjen tuaj celulare
 # Link to a support article on connecting a mobile device without scanning the QR code
@@ -2068,6 +2090,8 @@ pair2-authority-scan-qr-page-title = Që të lidhet pajisja juaj celulare, skano
 ## It confirms that sync is on and links to sync settings.
 
 pair2-authority-sync-success-heading-v2 = Pajisja juaj është e lidhur
+# "Syncing" here means copying data between the user's devices
+pair2-authority-sync-success-description-v2 = Njëkohësi po kryhet. Mund të duhet ca kohë që të shfaqen të dhënat tuaja të njëkohësuara. Mos nguroni të vazhdoni shfletimin.
 # Opens the browser settings that control what is synced
 pair2-authority-sync-success-sync-settings-button-v2 = Administroni rregullime njëkohësimi
 # Browser tab title for the page shown when a mobile device has been connected and syncing has started.
