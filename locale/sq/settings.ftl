@@ -427,6 +427,9 @@ promo-qr-mobile-heading-treatment-e = Privatësia juaj s’duhet të ndalë kët
 promo-qr-mobile-heading-treatment-f = Mbani për vete më tepër nga shfletimi juaj
 # Appears below a QR code that a user can scan to download the Firefox mobile app
 promo-qr-mobile-description-v2 = Skanojeni që të shkarkoni aplikacionin për celular
+# Note that for RTL languages, this should be translated as "the lower-left corner of your screen," instead of "the lower-right corner."
+promo-qr-mobile-qr-alt =
+    .alt = Kod QR që të shkarkohet aplikacioni { -brand-firefox } për celular. Që ta skanoni, vendoseni kamerën e telefonit tuaj në cepin e poshtëm djathtas të ekrani tuaj.
 
 ## Notification Promo Banner component
 
@@ -508,7 +511,15 @@ flow-recovery-key-hint-unsafe-char-error = Ndihmëza s’mund të përmbajë she
 password-reset-warning-icon = Sinjalizim
 password-reset-chevron-expanded = Tkurre sinjalizimin
 password-reset-chevron-collapsed = Zgjeroje sinjalizimin
+password-reset-warning-review-sign-in-options = Shqyrtoni mundësi hyrjeje, që të mbahen të dhënat e shfletuesit
 password-reset-warning-have-key = Keni një kyç rimarrjeje llogarie?
+# "it" refers to the user's account recovery key.
+password-reset-warning-use-key-link-v2 = Përdoreni për të ricaktuar fjalëkalimin tuaj dhe të mbahen të dhënat tuaja të shfletuesit
+password-reset-warning-signed-in-device = Ende brenda llogarisë në pajisje tjetër?
+password-reset-warning-signed-in-device-description = Të dhënat tuaja të shfletimit mund të jenë të përdorshme. Ricaktoni fjalëkalimin tuaj, mandej bëni hyrjen në atë pajisje, që të rikthehen dhe të njëkohësohen të dhënat tuaja.
+password-reset-warning-restore-data-link = Mësoni si të rikthehen të dhëna shfletuesi nga një pajisje ku jeni i futur në llogari
+password-reset-warning-new-device = Po përdorni një pajisje të re, por s’hyni dot te të vjetrat?
+password-reset-warning-new-device-description = Pasi të ricaktoni fjalëkalimin tuaj, të dhëna të fshehtëzuara të shfletuesit në shërbyes { -brand-firefox } s’do të jenë të përdorshme në këtë pajisje.
 
 ## Alert Bar
 
@@ -602,6 +613,10 @@ cs-sign-out-button = Dilni
 # generally isn’t localized differently than "VPN".
 cs-scope-firefox-vpn = VPN e brendshme e { -brand-firefox }-it
 
+## DarkModeNotice component, shown in account settings the first time the device's dark theme applies
+
+dark-mode-notice-description = Faqet { -product-mozilla-account } tanimë ndjekin parapëlqimin për temën për pajisjen tuaj. Mund ta ndryshoni temën në fundin e faqes.
+
 ## Data collection section
 
 dc-heading = Grumbullim dhe Përdorim të Dhënash
@@ -617,7 +632,10 @@ dc-learn-more = Mësoni më tepër
 ## Synced data row
 
 dc-subheader-synced-data = Të dhëna të njëkohësuara
+dc-synced-data-delete-button = Fshi të dhëna të njëkohësuara
 drop-down-menu-title-2 = Menu { -product-mozilla-account }
+# Title at the top of the account menu when it fills the screen on small devices
+drop-down-menu-account-title = Llogari
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
 drop-down-menu-signed-in-as-v2 = Futur si
@@ -639,6 +657,7 @@ delete-sync-data-confirm-pwd-submit-button = Vazhdo
 
 delete-sync-data-step-2 = Hapi 2 nga 2
 delete-sync-data-heading = Të fshihen të dhëna të njëkohësuara?
+delete-sync-data-content = Kjo fshin nga shërbyesit e { -brand-mozilla }-s të dhënat tuaja të njëkohësuara, jo nga pajisjet tuaja. Nëse njëkohësimi është aktiv, të dhënat tuaja do të rinjëkohësohen me shërbyesit e { -brand-mozilla }-s. Njëkohësimi do të vazhdojë kurdo që jeni i futur në llogari.
 # $deviceName (String) - the name of the device the user is currently using
 delete-sync-data-this-device = { $deviceName } (kjo pajisje)
 # Shown in place of a device name when the device didn't report one
