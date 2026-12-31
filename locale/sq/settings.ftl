@@ -2181,12 +2181,18 @@ password-reset-forgot-heading = Harruat fjalëkalimin?
 password-reset-email-input =
     .label = Jepni email-in tuaj
 password-reset-submit-button-2 = Vazhdo
+# Browser tab title for the page where the user starts a password reset by entering their email.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+password-reset-flow-page-title = Ricaktoni fjalëkalimin tuaj
 
 ## ResetPasswordConfirmed
 
 reset-password-complete-header = Fjalëkalimi juaj u ricaktua
 # $serviceName is a product name such as Monitor, Relay
 reset-password-confirmed-cta = Vazhdoni te { $serviceName }
+# Browser tab title for the page confirming that the user’s password was reset.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+reset-password-confirmed-page-title = U plotësua ricaktim fjalëkalimi
 
 ## Reset password recovery method page
 ## This page is shown to users when they are having trouble resetting their
@@ -2206,6 +2212,9 @@ password-reset-recovery-method-code-info =
 # Shown when a backend service fails and a code cannot be sent to the user's recovery phone.
 password-reset-recovery-method-send-code-error-heading = Pati një problem me dërgimin e një kodi te telefoni juaj i rimarrjes
 password-reset-recovery-method-send-code-error-description = Ju lutemi, riprovoni, ose përdorni kodet tuaj kopjeruajtje të mirëfilltësimit.
+# Browser tab title for the page where the user chooses a recovery method to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+password-reset-recovery-method-page-title = Ricaktoni fjalëkalimin me një metodë rimarrjeje
 
 ## ResetPasswordRecoveryPhone page
 
@@ -2227,6 +2236,9 @@ reset-password-recovery-phone-code-verification-error-heading = Pati një proble
 reset-password-recovery-phone-general-error-description = Ju lutemi, riprovoni më vonë.
 reset-password-recovery-phone-invalid-code-error-description = Kodi është i pavlefshëm, ose ka skaduar.
 reset-password-recovery-phone-invalid-code-error-link = Në vend të kësaj, të përdoren kode mirëfilltësimi kopjeruajtjeje?
+# Browser tab title for the page where the user enters a code sent to their recovery phone to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+reset-password-recovery-phone-page-title = Ricaktoni fjalëkalimin me telefon rimarrjeje
 reset-password-with-recovery-key-verified-page-title = Fjalëkalimi u ricaktua me sukses
 reset-password-complete-new-password-saved = Fjalëkalimi i ri u ruajt!
 reset-password-complete-recovery-key-created = U krijua kyç i ri rimarrjeje llogarie. Tani shkarkojeni dhe depozitojeni.
@@ -2234,6 +2246,19 @@ reset-password-complete-recovery-key-download-info =
     Ky kyç është thelbësor për
     rimarrje të dhënash, nëse harroni fjalëkalimin tuaj. <b>Shkarkojeni dhe depozitojeni
     tani në mënyrë të sigurt, ngaqë s’do të jeni në gjendje të rihapni këtë faqe më vonë.</b>
+# Browser tab title for the page where the user adds a hint for their new account recovery key.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+reset-password-with-recovery-key-verified-hint-page-title = Shtoni një ndihmëz kyçi rimarrjesh
+
+## ServerError page
+## Shown when the server fails to handle a request
+
+server-error-heading = Gabim 500
+server-error-description = Oh, diç shkoi keq këtu. E morëm njoftimin dhe do të zëmë të punojmë për ta ndrequr.
+server-error-home-button = Kreu
+# Browser tab title for the page shown when the server fails to handle a request.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+server-error-page-title = Gabim shërbyesi
 
 ## CompleteSignin component
 
@@ -2246,6 +2271,12 @@ complete-signin-error-header = Gabim ripohimi
 # The user followed a signin confirmation link, but that link is expired and no longer valid
 signin-link-expired-header = Lidhje ripohimi e skaduar
 signin-link-expired-message-2 = Lidhja që klikuat, ka skaduar, ose është përdorur tashmë.
+# Browser tab title for the page shown when something went wrong while confirming a sign-in from an emailed link.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+complete-signin-error-page-title = Gabim ripohimi hyrjeje
+# Browser tab title for the page shown while a sign-in is being confirmed from an emailed link.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+complete-signin-validating-page-title = Po ripohohet hyrja
 
 ## Signin page
 
@@ -2255,8 +2286,13 @@ signin-password-page-title = Jepni fjalëkalimin tuaj
 # Browser tab title for the sign-in page shown when the user already has a saved session on this device.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 signin-cached-page-title = Hyni
+# Browser tab title for the page where the user picks how to sign in when their account has no password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-alternative-auth-page-title = Zgjidhni një metodë hyrjesh
 # Strings within the <span> elements appear as a subheading.
 signin-password-needed-header-2 = Jepni fjalëkalimin tuaj <span>për { -product-mozilla-account } tuaj</span>
+# Submit button label when the sign-in turns Sync on (user was sent here to set up Sync, e.g. from pairing)
+signin-button-start-syncing = Fillo njëkohësim
 # $serviceName - the name of the service which the user authenticating for
 # For languages structured like English, the phrase can read "to continue to { $serviceName }"
 signin-subheader-without-logo-with-servicename = Vazhdoni te { $serviceName }
@@ -2289,6 +2325,9 @@ report-signin-body = Morët një email rreth përpjekjesh hyrjeje te llogaria ju
 report-signin-submit-button = Raportoje aktin
 report-signin-support-link = Pse ndodh kjo?
 report-signin-error = Na ndjeni, pati një problem me parashtrimin e njoftimit.
+# Browser tab title for the page where the user can report a sign-in attempt to their account that they did not make.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+report-signin-page-title = Raportoni hyrje të paautorizuar
 signin-bounced-header = Na ndjeni. Kemi kyçur llogarinë tuaj.
 # $email (string) - The user's email.
 signin-bounced-message = Email-i i ripohimit që dërguam te { $email } u kthye mbrapsht dhe e kemi kyçur llogarinë tuaj që të mbrojmë të dhënat tuaja { -brand-firefox }.
@@ -2296,6 +2335,9 @@ signin-bounced-message = Email-i i ripohimit që dërguam te { $email } u kthye 
 signin-bounced-help = Nëse kjo është një adresë email e vlefshme, <linkExternal>na e bëni të ditur</linkExternal> dhe do t’ju ndihmojmë ta zhbllokoni llogarinë tuaj.
 signin-bounced-create-new-account = S’e keni më në zotërim atë email? Krijoni një llogari të re
 back = Mbrapsht
+# Browser tab title for the page telling the user their account is locked because a confirmation email sent to them was returned.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-bounced-page-title = Llogari e kyçur
 
 ## SigninPasskeyFallback page
 ## Users who authenticate with a passkey to access Sync must also enter their password.
@@ -2305,6 +2347,9 @@ signin-passkey-fallback-heading = Që të bëhet njëkohësimi, jepni fjalëkali
 signin-passkey-fallback-body = Që të ruhen të parrezik të dhënat tuaja, ju duhet të jepni fjalëkalimin tuaj, kur përdorni këtë kyçkalim.
 signin-passkey-fallback-password-label = Fjalëkalim
 signin-passkey-fallback-continue = Vazhdo
+signin-passkey-fallback-forgot-password-link = Harruat fjalëkalimin?
+# Banner heading on the enter-password page after a passkey sign-in to sync. The passkey is set up for sync, but this browser or device can’t use it to unlock sync, so the user must enter their password.
+signin-passkey-fallback-no-prf-heading = Fjalëkalimi duhet në këtë pajisje
 # Link in a banner explaining why a passkey couldn’t be used to sign in to sync. Opens a support article about troubleshooting passkeys.
 signin-passkey-fallback-wrap-unusable-link = Mësoni më tepër
 # Browser tab title for the page where the user enters their password after using a passkey to sign in, so they can sync.
@@ -2351,6 +2396,9 @@ signup-passwordless-code-subheading = Regjistrimi zë vetëm një hap, kur përd
 # Shown when a user with 2FA enabled tries to use passwordless flow
 # They are redirected to password signin instead
 signin-passwordless-totp-required = Mirëfilltësimi dyhapësh është i aktivizuar në llogarinë tuaj. Ju lutemi, bëni hyrjen me fjalëkalimin tuaj.
+# Browser tab title for the page where the user enters the confirmation code emailed to them to sign in to their account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-passwordless-code-page-title = Bëni hyrje me kod email-i
 
 ## Signin recovery method page
 ## This page is shown to users when they are having trouble signing in with
