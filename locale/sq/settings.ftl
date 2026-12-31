@@ -1671,6 +1671,24 @@ inline-recovery-key-setup-download-page-title = Shkarkoni kyçin tuaj të rimarr
 # Browser tab title for the page where the user adds a hint for their account recovery key.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 inline-recovery-key-setup-hint-page-title = Shtoni një ndihmëz kyçi rimarrjesh
+# Browser tab title for the page where the user chooses a recovery method during two-step authentication setup.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-choice-page-title = Zgjidhni një metodë rikthimesh
+# Browser tab title for the page where the user saves their backup authentication codes.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-download-codes-page-title = Ruani kodet tuaj të kopjeruajtjes
+# Browser tab title for the page where the user confirms one of their backup authentication codes.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-confirm-code-page-title = Ripohoni një kod kopjeruajtjeje
+# Browser tab title for the page where the user enters a phone number to use as a recovery phone.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-phone-number-page-title = Shtoni një telefon rimarrjesh
+# Browser tab title for the page where the user enters the code sent to their recovery phone to confirm it.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-phone-code-page-title = Ripohoni telefonin tuaj të rimarrjeve
+# Browser tab title for the page confirming that two-step authentication is now on for the account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-recovery-setup-complete-page-title = Mirëfilltësim dyhapësh është aktiv
 
 ## InlineTotpSetup page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
@@ -1706,6 +1724,22 @@ inline-totp-setup-security-code-placeholder = Kod mirëfilltësimi
 inline-totp-setup-code-required-error = Lypset kod mirëfilltësimi
 tfa-qr-code-alt = Përdoreni kodin { $code } që të rregulloni mirëfilltësim dyhapësh te aplikacione që e mbulojnë.
 inline-totp-setup-page-title = Mirëfilltësim dyhapësh
+# Browser tab title for the first page of two-step authentication setup, which introduces the feature.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-totp-setup-intro-page-title = Ujdisni mirëfilltësim dyhapësh
+# Browser tab title for the page where the user connects an authenticator app to their account during two-step authentication setup.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+inline-totp-setup-enrol-page-title = Lidhni aplikacionin tuaj të mirëfilltësimeve
+
+## PageNotFound page
+## Shown when the requested page does not exist
+
+page-not-found-heading = S’u gjet faqe
+page-not-found-description = Faqja që kërkuat nuk u gjet. E kemi mbajtur shënim dhe do të ndreqim çfarëdo lidhje që mund të jetë e dëmtuar.
+page-not-found-home-button = Kreu
+# Browser tab title for the page shown when the requested page does not exist.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+page-not-found-page-title = S’u gjet faqe
 
 ## AuthAllow page - Part of the device pairing flow
 
@@ -1728,6 +1762,12 @@ pair-auth-complete-now-syncing-device-text = Tani po njëkohësoni me: { $device
 pair-auth-complete-sync-benefits-text = Tani mund të përdorni skedat tuaja të hapura, fjalëkalime dhe faqerojtës në krejt pajisjet tuaja.
 pair-auth-complete-see-tabs-button = Shihni skeda prej pajisjesh të njëkohësuara
 pair-auth-complete-manage-devices-link = Administroni pajisje
+
+## Alternate "Send Tab" variant — shown when the pair was initiated from a Send Tab entrypoint (toolbar icon, app menu, etc.)
+
+# Browser tab title for the page shown when a device has been connected after pairing started from a send tab button.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-auth-complete-send-tab-page-title = Gati për dërgim skedash
 
 ## AuthTotp page
 ## TOTP (time-based one-time password) is a form of two-factor authentication (2FA).
@@ -1755,9 +1795,17 @@ auth-totp-code-required-error = Lypset kod mirëfilltësimi
 # Strings within the <span> elements appear as a subheading.
 pair-wait-for-supp-heading-text = Miratim i domosdoshëm tani <span>që nga pajisja juaj tjetër</span>
 
+## PairFailure - a view which displays on failure of the device pairing process
+
+pair-failure-try-again-link = Riprovoni
+# Browser tab title for the page shown when device pairing fails.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-failure-page-title = Çiftimi i pajisjeve dështoi
+
 ## Pair index page
 
 pair-sync-header = Njëkohësoni { -brand-firefox }-in te telefoni ose tableti juaj
+pair-cad-header-v2 = Lidhni pajisje tjetër
 pair-already-have-firefox-paragraph = Keni tashmë { -brand-firefox } te telefoni ose tableti juaj?
 # Clicking this button initiates the pairing process, usually by directing the user to the `about:preferences` page in Firefox
 pair-sync-your-device-button = Njëkohësoni pajisjen tuaj
@@ -1772,6 +1820,50 @@ pair-take-your-data-message = Merrni skedat, faqerojtësit dhe fjalëkalimet me 
 pair-get-started-button = Fillojani
 # This is the aria label on the QR code image
 pair-qr-code-aria-label = Kod QR
+
+## Choice screen — "Do you have Firefox for mobile?"
+
+# Description shown on the choice screen
+pair-choice-description = Shihni fjalëkalimet tuaj të ruajtur, skeda, historik shfletimi, etj — nëpër krejt pajisjet tuaja.
+# Heading shown on the choice screen when the user arrived via a Send Tab entrypoint
+pair-choice-header-send-tab = Shkarkoni dhe hapeni { -brand-firefox }-in te pajisja ku doni të dërgoni skeda
+# Legend for the radio button fieldset
+pair-choice-legend = Që të vazhdohet, përzgjidhni një mundësi:
+# Radio option: user already has Firefox for mobile — title
+pair-choice-has-mobile-title = E kam tashmë { -brand-firefox }-in për celular
+# Radio option: user already has Firefox for mobile — description
+pair-choice-has-mobile-description = Niseni njëkohësimin tuaj tani, nëse e keni tashmë { -brand-firefox }-in në pajisjen tuaj celulare.
+# Radio option: user does not have Firefox for mobile — title
+pair-choice-needs-mobile-title = S’kam { -brand-firefox } për celular
+# Radio option: user does not have Firefox for mobile — description
+pair-choice-needs-mobile-description = Shkarkoni { -brand-firefox }-in në pajisjen tuaj celulare, mandej filloni njëkohësimin tuaj.
+# Continue button on choice screen (disabled until a radio option is selected)
+pair-choice-continue-button = Vazhdo
+# Success banner shown after signing in
+pair-signed-in-successfully = U hy me sukses!
+# Success banner shown after signing up and verifying email via a Send Tab flow
+pair-account-created-now-syncing = Llogaria u krijua. Tani po njëkohësoni.
+# Success banner shown after creating a password for a passwordless account via a Send Tab flow
+pair-password-created-now-syncing = Fjalëkalimi u krijua. Tani po njëkohësoni.
+
+## Download screen — shown after selecting "I don’t have Firefox for mobile"
+
+# Subheader for the download screen
+pair-download-subheader = Shkarkoni { -brand-firefox }-in për celular
+# Description for the download screen
+pair-download-description = Që të njëkohësoni { -brand-firefox }-in në telefonin ose tabletin tuaj, së pari ju duhet të shkarkoni { -brand-firefox }-in për celular. Ja se si:
+# Step 1: scan QR code. $stepNumber is the step number (1)
+pair-download-step-scan-qr = <b>Hapi { $stepNumber }</b>: Shkarkoni { -brand-firefox }-in duke skanuar këtë kod QR me kamerën në pajisjen tuaj celulare:
+# Step 2: continue to sync. $stepNumber is the step number (2)
+pair-download-step-continue-sync = <b>Hapi { $stepNumber }</b>: Përzgjidhni “Vazhdo te njëkohësimi”, që të njëkohësohet punimi në { -brand-firefox } në pajisjen tuaj celulare.
+# Button on the download screen that opens about:preferences for pairing
+pair-continue-to-sync-button = Vazhdo te njëkohësimi
+# Browser tab title for the page where the user chooses how to connect another device.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-choice-page-title = Lidhni pajisje tjetër
+# Browser tab title for the page where the user chooses how to set up another device to send tabs to.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair-choice-send-tab-page-title = Dërgoni skeda te një pajisjeje tjetër
 
 ## PairSuccess - a view which displays  on successful completion of the device pairing process
 
