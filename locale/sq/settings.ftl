@@ -647,6 +647,8 @@ dc-learn-more = Mësoni më tepër
 ## Synced data row
 
 dc-subheader-synced-data = Të dhëna të njëkohësuara
+# <accountSettingsLink> opens Firefox's "Account and sync" settings on Firefox Desktop, and is plain text elsewhere.
+dc-synced-data-content = Fshi të dhëna të njëkohësuara të depozituara në shërbyes të { -brand-mozilla }-s. Kjo s’do të fshijë automatikisht të dhëna në pajisjet tuaja, ose të çaktivizojë njëkohësimin. Që të administroni çfarë njëkohësohet në këtë pajisje, <accountSettingsLink>kaloni te Llogari dhe njëkohësim</accountSettingsLink> te Rregullimet e { -brand-firefox }-it.
 dc-synced-data-delete-button = Fshi të dhëna të njëkohësuara
 drop-down-menu-title-2 = Menu { -product-mozilla-account }
 # Title at the top of the account menu when it fills the screen on small devices
