@@ -125,10 +125,26 @@ firefox-promo-banner-switch-cta = Hidhuni në { -brand-firefox }
 
 # Accessible name of the navigation landmark that holds the footer links
 footer-nav-label = Fundfaqe
+# Accessible name of the navigation landmark that holds the Help and Feedback links on sign-in and sign-up pages
+footer-nav-label-auth = Ndihmë dhe përshtypje
+# Hidden name of the footer link to mozilla.org. A screen reader says it in place of the Mozilla logo.
+footer-mozilla-link = { -brand-mozilla }
 # Link to the Mozilla accounts help site
 footer-help-link = Ndihmë
+# Link to Mozilla Connect, a site where people share ideas and feedback about Mozilla products
+footer-feedback-link = Përshtypje
+# Link to the Mozilla privacy notice for websites
+footer-privacy-notice = Shënim Mbi Privatësinë
 # Hidden label of the footer menu that changes the colour theme. A screen reader says it before the current choice.
 footer-preferences-button-theme = Temë
+# Theme menu choice that follows the operating system setting. The text in parentheses is the theme the system is using now.
+# Variables:
+#   $currentTheme (String) - the theme the operating system is using: "light" or "dark"
+footer-theme-system-default =
+    { $currentTheme ->
+        [dark] Parazgjedhje sistemi (E errët)
+       *[light] Parazgjedhje sistemi (E çelët)
+    }
 
 ## FormPasswordInlineCriteria
 
@@ -268,6 +284,11 @@ recovery-phone-image-description =
     .aria-label = Pajisja celulare që merr një kod përmes një mesazhi tekst.
 recovery-phone-code-image-description =
     .aria-label = Kod i marrë në një pajisje celulare.
+sync-clouds-image-aria-label-v2 =
+    .aria-label = Ikonë njëkohësimi
+# Used for an illustration of a laptop, tablet and phone, each showing a different operating system logo.
+add-devices-platforms-image-aria-label =
+    .aria-label = Pajisje të lidhura nëpër platforma
 confetti-falling-image-aria-label =
     .aria-label = Karamele që bien nga qielli
 # In this context, “VPN” is a VPN service built into the Firefox browser, and generally isn't localized differently than “VPN”
@@ -339,6 +360,8 @@ link-expired-new-link-button = Merrni lidhje të re
 
 # immediately before remember-password-signin-link
 remember-password-text = E mbani mend fjalëkalimin tuaj?
+# shown in the password reset flow when the account may have a passkey; immediately before remember-password-signin-link
+remember-password-passkey-text = Keni një kyçkalim, ose mbani mend fjalëkalimin tuaj?
 # link navigates to the sign in page
 remember-password-signin-link = Hyni
 
@@ -378,10 +401,18 @@ password-strength-inline-not-email = Jo adresën tuaj email
 password-strength-inline-not-common = Jo një fjalëkalim të përdorur rëndom
 password-strength-inline-confirmed-must-match = Ripohimi përkon me fjalëkalimin e ri
 password-strength-inline-passwords-match = Fjalëkalimi përputhet
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-met = { $requirement }, i plotësuar
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-not-met = { $requirement }, i paplotësuar
 
 ## PromoQrMobile component
 ## Promotional aside encouraging users to download the Firefox mobile app via QR code.
 
+# "Your phone. Your rules." refers to the user being able to control what browser they use on their own phone.
+promo-qr-mobile-heading = Telefoni juaj. Rregullat tuaja.
 # Value proposition variant. Refers to resuming browsing on another device.
 promo-qr-mobile-heading-treatment-a = Vazhdoni atje ku e latë, kudo ku shkoni
 # Value proposition variant. "tabs" are the open pages in a browser.
@@ -392,6 +423,8 @@ promo-qr-mobile-heading-treatment-c = Shfletuesi të cilit i zini besë, në tel
 promo-qr-mobile-heading-treatment-d = I njëjti { -brand-firefox }. Ekran i ndryshëm.
 # Value proposition variant. "stop here" means privacy protection should continue onto the phone.
 promo-qr-mobile-heading-treatment-e = Privatësia juaj s’duhet të ndalë këtu
+# Value proposition variant. Refers to keeping browsing activity private.
+promo-qr-mobile-heading-treatment-f = Mbani për vete më tepër nga shfletimi juaj
 
 ## Notification Promo Banner component
 
