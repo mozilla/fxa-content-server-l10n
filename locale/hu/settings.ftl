@@ -145,8 +145,8 @@ footer-preferences-button-theme = Téma
 #   $currentTheme (String) - the theme the operating system is using: "light" or "dark"
 footer-theme-system-default =
     { $currentTheme ->
-        [dark] Rendszer alapbeállítása (sötét)
-       *[light] Rendszer alapbeállítása (világos)
+        [dark] Rendszer alapértelmezése (sötét)
+       *[light] Rendszer alapértelmezése (világos)
     }
 
 ## FormPasswordInlineCriteria
@@ -294,7 +294,7 @@ sync-clouds-image-aria-label-v2 =
     .aria-label = Szinkronizálás ikon
 # Used for an illustration of a laptop, tablet and phone, each showing a different operating system logo.
 add-devices-platforms-image-aria-label =
-    .aria-label = Platformok között csatlakoztatott eszközök
+    .aria-label = Platformok között összekapcsolt eszközök
 confetti-falling-image-aria-label =
     .aria-label = Animált hulló konfetti
 # In this context, “VPN” is a VPN service built into the Firefox browser, and generally isn't localized differently than “VPN”
@@ -414,10 +414,10 @@ password-strength-inline-confirmed-must-match = A megerősítés egyezik az új 
 password-strength-inline-passwords-match = A jelszavak egyeznek
 # Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
 # $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
-password-requirement-met = { $requirement }, elérve
+password-requirement-met = { $requirement }, teljesül
 # Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
 # $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
-password-requirement-not-met = { $requirement }, nem teljesült
+password-requirement-not-met = { $requirement }, nem teljesül
 
 ## PromoQrMobile component
 ## Promotional aside encouraging users to download the Firefox mobile app via QR code.
@@ -636,7 +636,7 @@ cs-scope-firefox-vpn = A { -brand-firefox } beépített VPN-je
 
 ## DarkModeNotice component, shown in account settings the first time the device's dark theme applies
 
-dark-mode-notice-description = Mostantól { -product-mozilla-account } oldal követi az eszköze témabeállításait. A témát az oldal alján módosíthatja.
+dark-mode-notice-description = Mostantól a { -product-mozilla-account } oldalai követik az eszköze témabeállításait. A témát az oldal alján módosíthatja.
 
 ## Data collection section
 
