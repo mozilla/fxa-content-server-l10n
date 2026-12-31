@@ -116,12 +116,26 @@ firefox-promo-banner-switch-cta = { -brand-firefox }로 전환
 
 # Accessible name of the navigation landmark that holds the footer links
 footer-nav-label = 푸터
+# Accessible name of the navigation landmark that holds the Help and Feedback links on sign-in and sign-up pages
+footer-nav-label-auth = 도움말 및 의견
+# Hidden name of the footer link to mozilla.org. A screen reader says it in place of the Mozilla logo.
+footer-mozilla-link = { -brand-mozilla }
 # Link to the Mozilla accounts help site
 footer-help-link = 도움말
 # Link to Mozilla Connect, a site where people share ideas and feedback about Mozilla products
 footer-feedback-link = 사용자 의견
+# Link to the Mozilla privacy notice for websites
+footer-privacy-notice = 개인 정보 보호 정책
 # Hidden label of the footer menu that changes the colour theme. A screen reader says it before the current choice.
 footer-preferences-button-theme = 테마
+# Theme menu choice that follows the operating system setting. The text in parentheses is the theme the system is using now.
+# Variables:
+#   $currentTheme (String) - the theme the operating system is using: "light" or "dark"
+footer-theme-system-default =
+    { $currentTheme ->
+        [dark] 시스템 기본값 (어둡게)
+       *[light] 시스템 기본값 (밝게)
+    }
 
 ## FormPasswordInlineCriteria
 
@@ -264,6 +278,11 @@ recovery-phone-image-description =
     .aria-label = 문자 메시지로 코드를 받는 모바일 기기.
 recovery-phone-code-image-description =
     .aria-label = 모바일 기기로 받은 코드.
+sync-clouds-image-aria-label-v2 =
+    .aria-label = 동기화 아이콘
+# Used for an illustration of a laptop, tablet and phone, each showing a different operating system logo.
+add-devices-platforms-image-aria-label =
+    .aria-label = 여러 플랫폼에 걸쳐 연결된 기기
 confetti-falling-image-aria-label =
     .aria-label = 움직이며 떨어지는 색종이 조각
 # In this context, “VPN” is a VPN service built into the Firefox browser, and generally isn't localized differently than “VPN”
@@ -596,6 +615,10 @@ cs-sign-out-button = 로그아웃
 # In this context, "VPN" is a VPN service built into the Firefox browser, and
 # generally isn’t localized differently than "VPN".
 cs-scope-firefox-vpn = { -brand-firefox }의 내장 VPN
+
+## DarkModeNotice component, shown in account settings the first time the device's dark theme applies
+
+dark-mode-notice-description = 이제 { -product-mozilla-account } 페이지가 기기의 테마 설정을 따릅니다. 페이지 하단에서 테마를 바꿀 수 있습니다.
 
 ## Data collection section
 
