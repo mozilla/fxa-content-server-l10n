@@ -118,7 +118,10 @@ device-info-ip-address = Adresë IP: { $ipAddress }
 ## the user is on Firefox) or switching to Firefox (on other browsers).
 
 firefox-promo-banner-mobile-heading = Merreni { -brand-firefox }-in kudo që gjendeni
+firefox-promo-banner-mobile-description = Njëkohësoni skedat, faqerojtësit dhe fjalëkalimet tuaj nëpër pajisjet tuaja. Plus, gjithçka qëndron e fshehtëzuar në mënyrë të parrezik.
 firefox-promo-banner-mobile-cta = Lidhni një pajisje
+firefox-promo-banner-switch-heading = E shpejtë të kalohet. E kollajtë të mësoheni.
+firefox-promo-banner-switch-description = Kur kaloni në { -brand-firefox }, mund të sillni faqerojtësit tuaj, historikun, etj, që të mund të merreni me shfletim pa humbur një grimë.
 firefox-promo-banner-switch-cta = Hidhuni në { -brand-firefox }
 
 ## Footer
@@ -240,6 +243,9 @@ checkmark-success-icon-aria-label =
 # Used to indicate a check mark for an enabled state/option
 checkmark-enabled-icon-aria-label =
     .aria-label = E aktivizuar
+# Used to indicate that an action will navigate forward or open a detail view
+chevron-right-icon-aria-label =
+    .aria-label = Thonjëza djathtas
 # Used on X icon to dismiss a message such as an alert or banner
 close-icon-aria-label =
     .aria-label = Mbylle mesazhin
@@ -294,6 +300,8 @@ confetti-falling-image-aria-label =
 # In this context, “VPN” is a VPN service built into the Firefox browser, and generally isn't localized differently than “VPN”
 vpn-welcome-image-aria-label =
     .aria-label = Dritare { -brand-firefox }-i me një stemë rrethore e cila shfaq një shenjë dhe të gjelbër dhe “VPN,” për të treguar që VPN-ja është aktive.
+sync-devices-image-aria-label =
+    .aria-label = Një dritare shfletuesi për desktop dhe një celular, që të dy duke bërë njëkohësim, me simbolin e { -brand-firefox }-it tok me ta
 # Aria label for the Firefox logo and wordmark shown together as a brand lockup
 firefox-wordmark-image-aria-label =
     .aria-label = Stemë { -brand-firefox }-i
@@ -428,6 +436,10 @@ promo-qr-mobile-heading-treatment-d = I njëjti { -brand-firefox }. Ekran i ndry
 promo-qr-mobile-heading-treatment-e = Privatësia juaj s’duhet të ndalë këtu
 # Value proposition variant. Refers to keeping browsing activity private.
 promo-qr-mobile-heading-treatment-f = Mbani për vete më tepër nga shfletimi juaj
+# Value proposition variant. "noise" refers to distractions and clutter.
+promo-qr-mobile-heading-treatment-g = Telefoni juaj mund të përdorë më pak rrëmujë
+# Value proposition variant. Refers to a calmer browsing experience on the phone.
+promo-qr-mobile-heading-treatment-h = Merrni me vete një mënyrë më të qetë shfletimi
 # Appears below a QR code that a user can scan to download the Firefox mobile app
 promo-qr-mobile-description-v2 = Skanojeni që të shkarkoni aplikacionin për celular
 # Note that for RTL languages, this should be translated as "the lower-left corner of your screen," instead of "the lower-right corner."

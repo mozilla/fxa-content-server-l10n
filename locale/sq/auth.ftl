@@ -111,6 +111,9 @@ subscription-charges-invoice-number = <b>Numër fature</b>b> { $invoiceNumber }
 subscription-charges-invoice-number-plaintext = Numër fature: { $invoiceNumber }
 subscription-charges-invoice-date = <b>Datë:</b> { $invoiceDateOnly }
 subscription-charges-invoice-date-plaintext = Datë: { $invoiceDateOnly }
+subscription-charges-prorated-price = Çmim i shpërndarë proporcionalisht
+# $remainingAmountTotal (String) - The prorated amount of the subscription invoice, including currency, e.g. $4.00
+subscription-charges-prorated-price-plaintext = Çmim i shpërndarë proporcionalisht: { $remainingAmountTotal }
 subscription-charges-list-price = Çmim normal
 # $offeringPrice (String) - The list price of the subscription offering, including currency, e.g. $10.00
 subscription-charges-list-price-plaintext = Çmim normal: { $offeringPrice }

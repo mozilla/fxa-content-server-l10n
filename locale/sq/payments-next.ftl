@@ -459,6 +459,8 @@ manage-stripe-payments-title = Administroni metoda pagesash
 
 next-plan-details-header = Hollësi produkti
 next-plan-details-list-price = Çmim Liste
+# $productName (String) - The name of the product, e.g. Mozilla VPN
+plan-details-product-prorated-price = Çmim i shpërndarë proporcionalisht për { $productName }
 next-plan-details-tax = Taksa dhe Tarifa
 next-plan-details-total-label = Gjithsej
 # "Unused time" refers to the remaining value of the current subscription that hasn't been used yet
