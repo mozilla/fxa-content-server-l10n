@@ -348,6 +348,9 @@ signin-link-damaged-header = Lidhje ripohimi e dëmtuar
 # The user followed a link to report an invalid signin attempt that was received by email
 # but the link was damaged (for example mistyped or broken by the email client).
 report-signin-link-damaged-header = Lidhje e dëmtuar
+# Browser tab title for the page shown when the user followed a link to report an unauthorized sign-in, but the link was damaged.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+report-signin-link-damaged-page-title = Lidhja për raportim është e dëmtuar
 # The user followed a link received by email, but the link was damaged.
 reset-pwd-link-damaged-message = Lidhjes që klikuat i mungonin shenja, dhe mund të jetë dëmtuar nga klienti juaj email. Kopjojeni adresën me kujdes, dhe riprovoni.
 
@@ -1117,11 +1120,26 @@ recent-activity-account-two-factor-replace-failure = Zëvendësimi i mirëfillt�
 recent-activity-account-recovery-phone-setup-failed = Ujdisja e telefonit të rimarrjes dështoi
 recent-activity-account-recovery-phone-reset-password-complete = U plotësua ricaktim fjalëkalimi me telefon rimarrjeje
 recent-activity-account-recovery-phone-reset-password-failed = Ricaktimi i fjalëkalimit me telefon rimarrjeje dështoi
+# A code was emailed to the user to authorize a sensitive account change (e.g. removing 2FA, deleting the account).
+recent-activity-account-mfa-otp-sent = Lypset autorizim ndryshimi llogarie
+# The user successfully entered the code emailed to authorize a sensitive account change.
+recent-activity-account-mfa-otp-verified = U autorizua ndryshim llogarie
+# The user entered an incorrect or expired code when trying to authorize a sensitive account change.
+recent-activity-account-mfa-otp-failed = Autorizimi i ndryshimit të llogarisë dështoi
 recent-activity-account-passkey-registration-success = U shtua kyçkalim
 recent-activity-account-passkey-registration-failure = Regjistrimi i kyçkalimit dështoi
 recent-activity-account-passkey-removed = Kyçkalimi u hoq
 recent-activity-account-passkey-authentication-success = Hyrja me kyçkalim u plotësua
 recent-activity-account-passkey-authentication-failure = Hyrja me kyçkalim dështoi
+recent-activity-account-passwordless-login-otp-sent = U dërgua kod hyrjeje pa fjalëkalim
+recent-activity-account-passwordless-login-otp-failed = Kodi i hyrjes pa fjalëkalim dështoi
+recent-activity-account-passwordless-login-otp-verified = Kodi i hyrjes pa fjalëkalim u verifikua
+recent-activity-account-passwordless-registration-complete = Regjistrimi i llogarisë pa fjalëkalim u plotësua
+recent-activity-account-recovery-codes-set = U ujdisën kode rimarrjeje
+# A passkey is a sign-in method that replaces a password. This string is shown when a passkey was set up so it can also unlock the user's synced browser data (bookmarks, history, open tabs), which previously required their password.
+recent-activity-account-passkey-wrap-created = Kyçkalimi u aktivizua për njëkohësime
+# A passkey is a sign-in method that replaces a password. This string is shown when an attempt to set a passkey up to unlock the user's synced browser data did not complete.
+recent-activity-account-passkey-wrap-creation-failure = Ujdisja e njëkohësimeve me kyçkalim dështoi
 # Security event was recorded, but the activity details are unknown or not shown to user
 recent-activity-unknown = Tjetër veprimtari në llogari
 
@@ -1203,6 +1221,8 @@ product-promo-monitor =
 product-promo-monitor-description-v2 = Gjeni se ku është ekspozuar informacion i juaji privat dhe rifitoni kontrollin
 # Links out to the Monitor site
 product-promo-monitor-cta = Përfitoni kontroll falas
+product-promo-vpn =
+    .alt = { -product-mozilla-vpn }
 # Links out to the VPN site
 product-promo-vpn-cta = Merrni { -product-mozilla-vpn-short }
 
@@ -1319,6 +1339,7 @@ passkey-rename-error-too-long = Emri duhet të përmbajë më pak se 256 shenja.
 passkey-rename-error-invalid = Lejohen vetëm shkronja, numra, shenja pikësimi dhe simbole.
 passkey-rename-error-duplicate = Ka tashmë një kyçkalim me këtë emër
 passkey-rename-success = Kyçkalimi u riemërtua
+passkey-rename-error = Pati një problem gjatë riemërtimit të kyçkalimit tuaj. Riprovoni pas pak minutash.
 
 ## Switch component
 
@@ -1549,6 +1570,8 @@ passkey-registration-error-timeout-v2 = Ujdisjes së kyçkalimit i mbaroi koha, 
 passkey-registration-error-not-supported-v3 = Shfletuesi, ose pajisja juaj mund të mos mbulojnë kyçkalime.
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = Mësoni më tepër
+# Shown when passkey setup fails and retrying is unlikely to help.
+passkey-registration-error-could-not-complete-v2 = Ujdisja e kyçkalimit s’u plotësua dot.
 # Link label appended after a passkey setup error message, opens a SUMO support article.
 passkey-registration-error-could-not-complete-link = Mësoni më tepër
 # Shown when this device already holds a passkey for this account.
@@ -1827,6 +1850,7 @@ pair-wait-for-supp-page-title = Miratojeni te pajisja juaj tjetër
 
 # v2: Updated wording to align with the legacy Backbone pair/failure copy.
 pair-failure-header-v2 = Çiftimi i pajisjeve dështoi
+pair-failure-message-v2 = Hapi s’u plotësua dot. Ju lutemi, bëni hyrjen me email-in tuaj.
 pair-failure-try-again-link = Riprovoni
 # Browser tab title for the page shown when device pairing fails.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
@@ -2014,6 +2038,7 @@ pair2-authority-download-firefox-page-title = Që të bëhet njëkohësim, hapni
 ## Users see this on their computer. It shows a QR code that they scan with
 ## their phone or tablet to connect the two devices and start syncing.
 
+pair2-authority-scan-qr-heading = Që të lidhet pajisja juaj celulare, skanojeni
 # Accessible label describing the QR code image shown on this page
 pair2-authority-scan-qr-code-aria-label = Kod QR që të lidhni pajisjen tuaj celulare
 # Link to a support article on connecting a mobile device without scanning the QR code
@@ -2710,10 +2735,16 @@ signin-unblock-support-link = Pse ndodh kjo?
 # tab. Firefox will attempt to send the user back to their original tab to use an email mask after
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 signin-unblock-desktop-relay = Pasi të bëni hyrjen në llogari, { -brand-firefox }-i do të provojë t’ju dërgojë një maskë email për ta përdorur.
+# Browser tab title for the page where the user enters the authorization code emailed to them to approve a blocked sign-in attempt.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signin-unblock-page-title = Autorizoje këtë hyrje
 
 ## ConfirmSignupCode page
 ## Users see this page after they have initiated account sign up,
 
+# Browser tab title for the page where the user enters the confirmation code emailed to them to finish signing up.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-signup-code-page-title-2 = Ripohoni email-in tuaj
 # String within the <span> element appears on a separate line
 # If more appropriate in a locale, the string within the <span>, "for your { -product-mozilla-account }"
 # can stand alone as "{ -product-mozilla-account }"
@@ -2751,6 +2782,9 @@ signup-sync-info = Njëkohësoni fjalëkalimet, faqerojtësit tuaj, etj, kudo q�
 signup-sync-info-with-payment = Njëkohësoni fjalëkalimet tuaja, metoda pagesash, faqerojtës, etj, kudo që përdorni { -brand-firefox }-in.
 # Clicking on this link returns the user to the beginning of the flow so they can enter a new email address
 signup-change-email-link = Ndryshoni email
+# Browser tab title for the page where the user creates a password to sign up for an account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+signup-page-title = Krijoni llogarinë tuaj
 
 ## SignupConfirmedSync page
 ## Shown to users when they finish confirming their account through Sync
@@ -2767,3 +2801,12 @@ signup-confirmed-sync-set-password-success-banner = U krijua fjalëkalim njëkoh
 # Browser tab title for the page confirming that sync is turned on after the user confirmed their account.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 signup-confirmed-sync-page-title = Njëkohësimi është i aktivizuar
+
+## UpdateFirefox page
+## Shown when the browser is too old to use a Mozilla account
+
+update-firefox-heading = Lypset përditësim { -brand-firefox }-in
+update-firefox-download-button = Shkarkoni më të riun
+# Browser tab title for the page shown when the browser is too old to use a Mozilla account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+update-firefox-page-title = Lypset përditësim { -brand-firefox }-in
