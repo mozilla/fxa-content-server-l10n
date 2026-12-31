@@ -668,6 +668,7 @@ delete-sync-data-sign-out-heading = Që të reshtë njëkohësimi i të dhënave
 delete-sync-data-sign-out-badge = Dilni
 delete-sync-data-cancel = Anuloje
 delete-sync-data-delete = Fshije
+delete-sync-data-delete-and-sign-out = Fshije dhe dil nga llogaria
 
 ## FlowRecoveryKeyConfirmPwd - Second view in the PageRecoveryKeyCreate flow
 ## Users see this view when they are generating a new account recovery key
@@ -790,6 +791,13 @@ flow-setup-2fa-prompt-heading = Ujdisni mirëfilltësim dyhapësh
 # Variable { $serviceName } is the name of the product (e.g. Firefox Add-ons)
 # that requests two-step authentication setup.
 flow-setup-2fa-prompt-description = { $serviceName } lyp të ujdisni mirëfilltësim dyhapësh që të mbahet e parrezik llogaria juaj.
+# Success banner shown at the top of the page when the user signed in with a passkey.
+flow-setup-2fa-prompt-passkey-success-banner = U bë me sukses hyrja me kyçkalim
+# Body copy shown when the user signed in with a passkey and the service still
+# requires two-step authentication setup.
+# Variable { $serviceName } is the name of the product (e.g. Firefox Add-ons)
+# that requests two-step authentication setup.
+flow-setup-2fa-prompt-passkey-description = { $serviceName } lyp gjithashtu mirëfilltësim dyfaktorësh për { -product-mozilla-account } tuajën. Pas ujdisjes, s’do t’ju duhet më, kur bëni hyrjen me një kyçkalim.
 # "these authenticator apps" links to https://support.mozilla.org/kb/secure-firefox-account-two-step-authentication
 flow-setup-2fa-prompt-use-authenticator-apps = Që të vazhdohet, mund të përdorni cilindo nga <authenticationAppsLink>këta aplikacione mirëfilltësimi</authenticationAppsLink>.
 flow-setup-2fa-prompt-continue-button = Vazhdo
@@ -1029,6 +1037,12 @@ delete-account-delete-button-2 = Fshije
 
 delete-sync-data-page-title = Fshi të dhëna të njëkohësuara
 delete-sync-data-back-button-title = Mbrapsht te rregullimet
+# Shown in Settings after the user deletes their synced data and signs out of every device
+delete-sync-data-success = Të dhënat tuaja të njëkohësuara janë fshirë nga shërbyesit e { -brand-mozilla }-s.
+# Shown in Settings after the user deletes their synced data but stays signed in on at least one device
+delete-sync-data-success-still-signed-in = Të dhënat tuaja të njëkohësuara janë fshirë nga shërbyesit e { -brand-mozilla }-s. Të dhënat do të rinjëkohësohen kurdo që jeni ende i futur në llogari.
+delete-sync-data-error = S’fshimë dot të dhënat tuaja të njëkohësuara nga shërbyesit e { -brand-mozilla }-s. Riprovoni më vonë.
+delete-sync-data-sign-out-error = Të dhënat tuaja të njëkohësuara janë fshirë nga shërbyesit e { -brand-mozilla }-s. S’bëmë dot daljen nga disa pajisje. Riprovoni më vonë.
 
 ## Display name page
 
@@ -1044,6 +1058,7 @@ display-name-success-alert-2 = Emri për në ekran u përditësua
 ## PagePasskeyAdd - Loading page shown during passkey creation
 
 page-passkey-add-creating-heading = Po krijohet kyçkalim…
+page-passkey-add-follow-prompts = Ndiqni hapat në pajisjen tuaj
 page-passkey-add-cancel = Anuloje
 
 ## Success / Error messages (shown in alert bar after returning to settings)
@@ -1095,8 +1110,11 @@ recent-activity-account-recovery-codes-signin-complete = U plotësua hyrje me ko
 recent-activity-password-reset-otp-sent = Kodi i ripohimit për ricaktim fjalëkalimi u dërgua
 recent-activity-password-reset-otp-verified = Kodi i ripohimit për ricaktim fjalëkalimi u verifikua
 recent-activity-must-reset-password = Ricaktim i domosdoshëm fjalëkalimi
+recent-activity-account-recovery-phone-replace-complete = U zëvendësua telefon rimarrjeje
+recent-activity-account-recovery-phone-replace-failure = Zëvendësimi i telefonit të rimarrjes dështoi
 recent-activity-account-two-factor-replace-success = U zëvendësua mirëfilltësimi dyhapësh
 recent-activity-account-two-factor-replace-failure = Zëvendësimi i mirëfilltësimit dyhapësh dështoi
+recent-activity-account-recovery-phone-setup-failed = Ujdisja e telefonit të rimarrjes dështoi
 recent-activity-account-passkey-registration-success = U shtua kyçkalim
 recent-activity-account-passkey-registration-failure = Regjistrimi i kyçkalimit dështoi
 recent-activity-account-passkey-removed = Kyçkalimi u hoq
