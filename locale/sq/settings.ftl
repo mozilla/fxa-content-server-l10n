@@ -2019,6 +2019,17 @@ pair2-supplicant-timeout-and-cancel-cancelled-heading = E anuluar
 pair2-supplicant-timeout-and-cancel-canceled-description = Që të lidhni kurdo një pajisje, vizitoni <b>firefox.com/pair</b> në pajisjen tuaj.
 # Shown when the mobile browser is already signed in to an account, so pairing cannot sign it in to another one
 pair2-supplicant-timeout-and-cancel-signed-in-heading = Në këtë pajisje është bërë tashmë hyrja në llogari
+# "firefox.com/pair" is a URL and should not be translated
+pair2-supplicant-timeout-and-cancel-signed-in-description = Që të lidhni llogarinë tuaj desktop, bëni daljen nga llogaria { -brand-firefox } në këtë pajisje, mandej vizitoni <b>firefox.com/pair</b> në kompjuterin tuaj, që të plotësoni hyrjen.
+# Browser tab title for the page shown on the mobile device when the device pairing attempt timed out.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-timeout-and-cancel-timeout-page-title = Lidhjes i mbaroi koha
+# Browser tab title for the page shown on the mobile device when the device pairing attempt was cancelled.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-timeout-and-cancel-cancelled-page-title = Çiftimi u anulua
+# Browser tab title for the page shown on the mobile device when it is already signed in to an account and cannot be paired.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+pair2-supplicant-timeout-and-cancel-signed-in-page-title = Pajisje në të cilën është bërë tashmë hyrja në llogari
 
 ## Permissions page
 ## Users see this page during sign-in or sign-up when a relying party is not a
@@ -2026,11 +2037,26 @@ pair2-supplicant-timeout-and-cancel-signed-in-heading = Në këtë pajisje ësht
 ## The page informs the user which profile information the relying party can
 ## read. It does not offer a choice.
 
+# Variable $serviceName is the name of the relying party, e.g. "321Done"
+permissions-heading = { $serviceName } dëshiron hyrjen në:
 permissions-label-email = Adresë email
 permissions-label-display-name = Emër në ekran
 permissions-label-avatar = Foto llogarie
 permissions-continue-button = Vazhdo
 permissions-cancel-button = Anuloje
+# Browser tab title for the page where the user reviews the profile information an app or service is asking to access.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+permissions-page-title = Shqyrtoni leje
+
+## ForcePasswordChange page
+## Users are sent here when suspicious activity on the account requires a new password before they can continue.
+
+force-password-change-heading = Ju lutemi, ndryshoni fjalëkalimin tuaj
+force-password-change-info = Pikasëm sjellje të dyshimtë te { -product-mozilla-account } juaj. Që të mbrohet llogaria juaj, ju lutemi, krijoni një fjalëkalim të ri. Do të përdorni këtë fjalëkalim për të rihyrë në krejt shërbimet tuaja { -product-mozilla-account }.
+force-password-change-data-info = Historik, faqerojtës, kredenciale hyrjesh dhe të tjera të dhëna personale të njëkohësuara s’do të humbin.
+# Browser tab title for the page where the user must change their password because of suspicious activity on their account.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+force-password-change-page-title = Ndryshoni fjalëkalimin tuaj
 
 ## ServiceWelcome page
 ## Shown to users after signup/signin for services like VPN
@@ -2040,6 +2066,9 @@ service-welcome-signin-success-banner = U hy me sukses!
 # In this context, "VPN" is a VPN service built into the Firefox browser, and generally isn't localized differently than "VPN"
 service-welcome-vpn-heading = Më pas: Hapni VPN-në
 service-welcome-vpn-description = Edhe një hap për të përforcuar privatësinë e shfletuesit tuaj. Kaloni te paneli i hapur dhe aktivizojeni.
+# Browser tab title for the page telling the user to turn on VPN as their next step after signing up or signing in. "VPN" is a VPN service built into the Firefox browser.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+service-welcome-vpn-page-title = Aktivizoje VPN-në
 
 ## SetPassword page
 ## Third party auth users that do not have a password set yet are prompted for a
@@ -2052,6 +2081,9 @@ set-password-info-v2 = Kjo fshehtëzon të dhënat tuaja. Lypset të jetë i ndr
 ## Users who signed in via passwordless OTP and need to create a password for Sync
 
 set-password-passwordless-info = Ky fjalëkalim fshehtëzon të dhënat tuaja të njëkohësuara dhe i mban të siguruara.
+# Browser tab title for the page where the user creates a password so they can sync.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+set-password-page-title = Që të bëhet njëkohësim, krijoni fjalëkalim
 
 ## ThirdPartyAuthCallback Page
 ## This page is called after a user completes the third party authentication flow from Google or Apple.
@@ -2072,6 +2104,9 @@ account-recovery-confirm-key-hint = Ndihmëza për depozitën tuaj është:
 account-recovery-confirm-key-button-2 = Vazhdo
 # Link that leads to the password reset page (without recovery code)
 account-recovery-lost-recovery-key-link-2 = S’gjeni dot kyçin tuaj të rimarrjes së llogarisë?
+# Browser tab title for the page where the user enters their account recovery key to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+account-recovery-confirm-key-page-title = Ricaktoni fjalëkalimin me kyç rimarrjeje
 
 ## CompleteResetPassword component
 ## User followed a password reset link and is now prompted to create a new password
@@ -2093,12 +2128,18 @@ reset-password-complete-banner-message = Mos harroni të prodhoni një kyç të 
 # tab. Firefox will attempt to send the user back to their original tab to use an email mask after
 # they successfully sign in or sign up for a Mozilla account to receive a free email mask.
 complete-reset-password-desktop-relay = Pasi të bëni hyrjen në llogari, { -brand-firefox }-i do të provojë t’ju dërgojë një maskë email për ta përdorur.
+# Browser tab title for the page where the user creates a new password while resetting it.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+complete-reset-password-page-title = Krijoni fjalëkalim të ri
 confirm-backup-code-reset-password-input-label = Jepni kodin me 10 shenja
 confirm-backup-code-reset-password-confirm-button = Ripohojeni
 confirm-backup-code-reset-password-subheader = Jepni kod mirëfilltësimi kopjeruajtjeje
 confirm-backup-code-reset-password-instruction = Jepni një nga kodet për përdorim vetëm një herë që ruajtët kur ujdisët mirëfilltësimin dyhapësh.
 # Link out to support article: https://support.mozilla.org/kb/what-if-im-locked-out-two-step-authentication
 confirm-backup-code-reset-password-locked-out-link = Jeni kyçur jashtë?
+# Browser tab title for the page where the user enters a backup authentication code to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-backup-code-reset-password-page-title = Ricaktoni fjalëkalim me një kod kopjeruajtje
 
 ## Confirm Reset Password With Code
 
@@ -2116,6 +2157,9 @@ confirm-reset-password-otp-submit-button = Vazhdoni
 confirm-reset-password-otp-resend-code-button = Ridërgo kodin
 # Link to cancel the password reset and sign in with a different account
 confirm-reset-password-otp-different-account-link = Përdorni një llogari tjetër
+# Browser tab title for the page where the user enters the confirmation code emailed to them to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-reset-password-with-code-page-title = Që të ricaktoni fjalëkalimin tuaj, kontrolloni email-in tuaj
 
 ## PasswordResetConfirmTotp Page
 
@@ -2126,6 +2170,9 @@ confirm-totp-reset-password-trouble-code = Probleme me dhënien e kodit?
 confirm-totp-reset-password-confirm-button = Ripohojeni
 confirm-totp-reset-password-input-label-v2 = Jepni kodin 6-shifror
 confirm-totp-reset-password-use-different-account = Përdorni një llogari tjetër
+# Browser tab title for the page where the user enters a two-step authentication code to reset their password.
+# Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
+confirm-totp-reset-password-page-title = Ricaktoni fjalëkalimin me mirëfilltësim dyhapësh
 
 ## ResetPassword start page
 
