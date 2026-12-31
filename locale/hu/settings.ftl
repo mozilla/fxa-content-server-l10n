@@ -129,7 +129,7 @@ firefox-promo-banner-switch-cta = Váltás erre: { -brand-firefox }
 # Accessible name of the navigation landmark that holds the footer links
 footer-nav-label = Lábléc
 # Accessible name of the navigation landmark that holds the Help and Feedback links on sign-in and sign-up pages
-footer-nav-label-auth = Segítség és visszajelzések
+footer-nav-label-auth = Súgó és visszajelzés
 # Hidden name of the footer link to mozilla.org. A screen reader says it in place of the Mozilla logo.
 footer-mozilla-link = { -brand-mozilla }
 # Link to the Mozilla accounts help site
@@ -291,7 +291,7 @@ recovery-phone-image-description =
 recovery-phone-code-image-description =
     .aria-label = Mobileszközön kapott kód.
 sync-clouds-image-aria-label-v2 =
-    .aria-label = Szinkronizálás ikonra
+    .aria-label = Szinkronizálás ikon
 # Used for an illustration of a laptop, tablet and phone, each showing a different operating system logo.
 add-devices-platforms-image-aria-label =
     .aria-label = Platformok között csatlakoztatott eszközök
