@@ -425,6 +425,8 @@ promo-qr-mobile-heading-treatment-d = I njëjti { -brand-firefox }. Ekran i ndry
 promo-qr-mobile-heading-treatment-e = Privatësia juaj s’duhet të ndalë këtu
 # Value proposition variant. Refers to keeping browsing activity private.
 promo-qr-mobile-heading-treatment-f = Mbani për vete më tepër nga shfletimi juaj
+# Appears below a QR code that a user can scan to download the Firefox mobile app
+promo-qr-mobile-description-v2 = Skanojeni që të shkarkoni aplikacionin për celular
 
 ## Notification Promo Banner component
 
