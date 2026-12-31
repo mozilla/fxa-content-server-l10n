@@ -269,6 +269,7 @@ postAddPasskey-sync-note = Note que sua senha continua sendo necessária para ac
 postAddPasskey-learn-more = Mais informações
 postAddPasskey-action = Gerenciar conta
 postAddPassword-subject = Senha criada
+postAddPassword-preview = Agora você pode entrar com sua senha
 postAddRecoveryPhone-subject = Adicionado celular de recuperação de conta
 postAddRecoveryPhone-preview = Conta protegida por autenticação em duas etapas
 postAddRecoveryPhone-title-v2 = Você adicionou um número de celular de recuperação
