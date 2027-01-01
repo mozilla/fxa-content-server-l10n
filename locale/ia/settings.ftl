@@ -128,8 +128,14 @@ firefox-promo-banner-switch-cta = Passar a { -brand-firefox }
 
 # Accessible name of the navigation landmark that holds the footer links
 footer-nav-label = Pede de pagina
+# Hidden name of the footer link to mozilla.org. A screen reader says it in place of the Mozilla logo.
+footer-mozilla-link = { -brand-mozilla }
 # Link to the Mozilla accounts help site
 footer-help-link = Guida
+# Link to Mozilla Connect, a site where people share ideas and feedback about Mozilla products
+footer-feedback-link = Commentarios
+# Link to the Mozilla privacy notice for websites
+footer-privacy-notice = Aviso de confidentialitate
 # Hidden label of the footer menu that changes the colour theme. A screen reader says it before the current choice.
 footer-preferences-button-theme = Thema
 
@@ -624,6 +630,8 @@ dc-subheader-synced-data = Datos synchronisate
 dc-synced-data-content = Deler datos synchronisate immagazinate sur servitores de { -brand-mozilla }. Isto non delera automaticamente datos sur tu apparatos, ni disactivara le synchronisation. Pro gerer que synchronisationes sur iste apparato, <accountSettingsLink>ir a Conto e synchronisation</accountSettingsLink> in { -brand-firefox } Configuration.
 dc-synced-data-delete-button = Deler datos synchronisate
 drop-down-menu-title-2 = Menu de { -product-mozilla-account }
+# Title at the top of the account menu when it fills the screen on small devices
+drop-down-menu-account-title = Conto
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
 drop-down-menu-signed-in-as-v2 = In session como
