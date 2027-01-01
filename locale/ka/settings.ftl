@@ -3,6 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Badge component
+## A small inline label for a short status or descriptor.
+
+# Label of a badge that marks a feature as in beta
+badge-beta = Beta
+# Label of a badge that marks a feature as new
+badge-new = სიახლე
+
 ## Banner component
 
 resend-code-success-banner-heading = ახალი კოდი გამოიგზავნა თქვენს ელფოსტაზე.
@@ -120,10 +128,26 @@ firefox-promo-banner-switch-cta = გადასვლა { -brand-firefox }-�
 
 # Accessible name of the navigation landmark that holds the footer links
 footer-nav-label = ბოლოსართი
+# Accessible name of the navigation landmark that holds the Help and Feedback links on sign-in and sign-up pages
+footer-nav-label-auth = დახმარება და გამოხმაურება
+# Hidden name of the footer link to mozilla.org. A screen reader says it in place of the Mozilla logo.
+footer-mozilla-link = { -brand-mozilla }
 # Link to the Mozilla accounts help site
 footer-help-link = დახმარება
+# Link to Mozilla Connect, a site where people share ideas and feedback about Mozilla products
+footer-feedback-link = გამოხმაურება
+# Link to the Mozilla privacy notice for websites
+footer-privacy-notice = პირადულობის განაცხადი
 # Hidden label of the footer menu that changes the colour theme. A screen reader says it before the current choice.
 footer-preferences-button-theme = იერსახე
+# Theme menu choice that follows the operating system setting. The text in parentheses is the theme the system is using now.
+# Variables:
+#   $currentTheme (String) - the theme the operating system is using: "light" or "dark"
+footer-theme-system-default =
+    { $currentTheme ->
+        [dark] სისტემის ნაგულისხმევი (მუქი)
+       *[light] სისტემის ნაგულისხმევი (ნათელი)
+    }
 
 ## FormPasswordInlineCriteria
 
@@ -266,6 +290,11 @@ recovery-phone-image-description =
     .aria-label = მობილური მოწყობილობა, რომელიც კოდს იღებს ტექსტური შეტყობინებით.
 recovery-phone-code-image-description =
     .aria-label = მობილურ მოწყობილობაზე მიღებული კოდი.
+sync-clouds-image-aria-label-v2 =
+    .aria-label = დასინქ. ხატულა
+# Used for an illustration of a laptop, tablet and phone, each showing a different operating system logo.
+add-devices-platforms-image-aria-label =
+    .aria-label = სხვადასხვა პლატფორმებთან დაკავშირებული მოწყობილობები
 confetti-falling-image-aria-label =
     .aria-label = მოძრავი ტკბილეულობის ცვენა
 # In this context, “VPN” is a VPN service built into the Firefox browser, and generally isn't localized differently than “VPN”
@@ -383,6 +412,12 @@ password-strength-inline-not-email = თქვენი ელფოსტის
 password-strength-inline-not-common = ხშირად გამოყენებული პაროლის გარდა
 password-strength-inline-confirmed-must-match = დამადასტურებელი ემთხვევა ახალ პაროლს
 password-strength-inline-passwords-match = პაროლები ემთხვევა
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-met = { $requirement }, აკმაყოფილებს
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-not-met = { $requirement }, არ აკმაყოფილებს
 
 ## PromoQrMobile component
 ## Promotional aside encouraging users to download the Firefox mobile app via QR code.
@@ -595,6 +630,10 @@ cs-sign-out-button = გამოსვლა
 # generally isn’t localized differently than "VPN".
 cs-scope-firefox-vpn = { -brand-firefox } ჩაშენებული VPN-ით
 
+## DarkModeNotice component, shown in account settings the first time the device's dark theme applies
+
+dark-mode-notice-description = { -product-mozilla-account } გვერდებს ამიერიდან გააფორმებს თქვენი მოწყობილობის იერსახის შესაბამისად. გაფორმების შეცვლა შეგიძლიათ გვერდის ბოლოში.
+
 ## Data collection section
 
 dc-heading = მონაცემთა აღრიცხვა და გამოყენება
@@ -614,6 +653,8 @@ dc-subheader-synced-data = დასინქ. მონაცემები
 dc-synced-data-content = { -brand-mozilla }-ს სერვერებზე შენახული დასინქრონებული მონაცემების წაშლა. ეს თავისთავად არ წაშლის მონაცემებს თქვენს მოწყობილობებზე და არ გამოთიშავს დასინქრონებას. ამ მოწყობილობაზე სინქრონიზაციის სამართავად <accountSettingsLink>იხილეთ ანგარიშზე და დასინქრონება</accountSettingsLink> { -brand-firefox }-ის პარამეტრებში.
 dc-synced-data-delete-button = დასინქ. მონაცემების წაშლა
 drop-down-menu-title-2 = { -product-mozilla-account(case: "gen") } მენიუ
+# Title at the top of the account menu when it fills the screen on small devices
+drop-down-menu-account-title = ანგარიში
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
 drop-down-menu-signed-in-as-v2 = შესული ხართ, როგორც
@@ -1042,6 +1083,7 @@ page-passkey-add-cancel = გაუქმება
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = საშვი შექმნილია
+page-passkey-add-error-system-v3 = საშვის გამართვა ვერ დასრულდა. კვლავ სცადეთ მოგვიანებით.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
@@ -1410,6 +1452,8 @@ se-remove-email =
 se-refresh-email =
     .title = ელფოსტის განახლება
 se-unverified-2 = დაუდასტურებელი
+# Badge shown next to a secondary email that is not confirmed yet
+se-unverified-3 = დაუდასტურებელი
 se-resend-code-2 =
     საჭიროა დადასტურება. <button>ახლიდან გაგზავნეთ დასადასტურებელი კოდი</button>
     თუ არ აღმოჩნდა შემოსული ან უსარგებლო წერილების საქაღალდეებში.
@@ -1510,6 +1554,8 @@ auth-error-218 = აღდგენის ტელეფონის მოც�
 auth-error-219 = ტელეფონის ამ ნომრით ზედმეტად ბევრი ანგარიშია შექმნილი. გთხოვთ სცადოთ სხვა ნომერი.
 auth-error-224 = საშვი არაა
 auth-error-225 = საშვი უკვე აღნუსხულია
+# "one" means one of the user's existing passkeys, which they can delete in account settings.
+auth-error-226-2 = საშვების ზღვარი მიღწეულია. წაშალეთ წინა, რომ ახალი შეიქმნას.
 auth-error-227 = საშვის დამოწმება ვერ მოხერხდა
 auth-error-228 = საშვის აღნუსხვა ვერ მოხერხდა
 auth-error-233 = საშვის შესაქმნელად დააყენეთ ეკრანის ჩამკეტი, PIN-კოდი, თითის ანაბეჭდი ან სახის ამომცნობი თქვენს მოწყობილობასა თუ უსაფრთხოების გასაღებზე. შემდეგ სცადეთ ხელახლა.
@@ -1544,6 +1590,21 @@ oauth-error-1000 = რაღაც ხარვეზია. გთხოვთ 
 ## Passkey error messages
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
+# Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
+passkey-registration-canceled-v3 = საშვის გამართვა გაუქმებულია. სცადეთ ხელახლა.
+# Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
+# Also shown as an error when the authenticator stopped responding partway through setup.
+passkey-registration-error-try-again = საშვის გამართვა ვერ დასრულდა. კვლავ სცადეთ.
+# Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
+# report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-not-allowed-existing-v2 = საშვის გამართვა ვერ დასრულდა. ეს გასაღები უკვე აღნუსხულია.
+# Shown as a warning when the browser prompt was left open until it expired.
+passkey-registration-error-timeout-v2 = საშვის გამართვის დრო ამოიწურა. კვლავ სცადეთ.
+# Shown before setup starts, when the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-registration-error-not-supported-v3 = თქვენს ბრაუზერსა თუ მოწყობილობაზე მხარდაუჭერელია საშვები.
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = ვრცლად
 # Link label appended after a passkey setup error message, opens a SUMO support article.

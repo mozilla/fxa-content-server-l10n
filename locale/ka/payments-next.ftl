@@ -159,6 +159,7 @@ subscription-management-jump-to-heading = გადასვლა:
 subscription-management-nav-free-trials = უფასო საცდელი
 subscription-management-nav-payment-details = გადახდის მონაცემები
 subscription-management-nav-active-subscriptions = მოქმედი გამოწერები
+subscription-management-nav-explore-products = გაეცანით { -brand-mozilla }-ს ქმნილებებს
 subscription-management-payment-details-heading = გადახდის მონაცემები
 subscription-management-email-label = ელფოსტა
 subscription-management-credit-balance-label = საკრედიტო ნაშთი
@@ -189,6 +190,17 @@ subscription-management-iap-sub-expires-on-expiry-date = ვადის გა�
 # $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
 subscription-management-button-manage-subscription-aria = გამოწერის მართვა – { $productName }
 subscription-management-button-manage-subscription-1 = გამოწერის მართვა
+# Heading for a section that lists other Mozilla products the customer can explore
+subscription-management-explore-products-heading = გაეცანით { -brand-mozilla }-ს ქმნილებებს
+# Accessible label for the list of Mozilla products the customer can explore
+subscription-management-explore-products-aria = { -brand-mozilla }-ს ქმნილებების გაცნობა
+subscription-management-explore-vpn-name = { -product-mozilla-vpn }
+subscription-management-explore-vpn-button = გაიცანით { -product-mozilla-vpn }
+subscription-management-explore-relay-name = { -product-firefox-relay }
+subscription-management-explore-relay-description = დაიცავით თქვენი ნამდვილი ელფოსტა საფოსტო ყუთის უკეთ განკარგვისთვის.
+subscription-management-explore-relay-button = გაიცანით { -product-firefox-relay }
+subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
+subscription-management-explore-mdn-plus-description = მასალები შემმუშავებლებისთვის შემმუშავებლებისგან. მხარი დაუჭირეთ { -product-mdn }-ს და გახადეთ მეტად თქვენებური კრებულების შექმნით, შეტყობინებების მორგებითა თუ სამუშაო სივრცეების მოწყობით.
 error-payment-method-banner-title-expired-card = ვადაგასული ბარათი
 error-payment-method-banner-message-add-new-card = დაამატეთ გადახდის ახალი საშუალება თქვენი გამოწერების შეუფერხებლობისთვის.
 error-payment-method-banner-label-update-payment-method = გადახდის საშუალების განახლება

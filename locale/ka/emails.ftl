@@ -273,6 +273,12 @@ postAddPasskey-sync-note = გთხოვთ გაითვალისწი�
 postAddPasskey-learn-more = ვრცლად
 postAddPasskey-requested-from = თქვენი მოთხოვნის წყარო იყო:
 postAddPasskey-action = ანგარიშის მართვა
+postAddPassword-subject = პაროლი შეიქმნა
+postAddPassword-preview = ახლა უკვე შეგიძლიათ შესვლა თქვენი პაროლით
+postAddPassword-title = პაროლი შექმნილია
+# Colon is followed by user device info on a separate line (e.g., "Firefox Nightly on Mac OSX 10.11")
+postAddPassword-requested-from = თქვენი მოთხოვნის წყარო იყო:
+postAddPassword-action = ანგარიშის მართვა
 postAddRecoveryPhone-subject = აღდგენის ტელეფონი დამატებულია
 postAddRecoveryPhone-preview = ანგარიში დაცულია ორბიჯიანი დამოწმებით შესვლისას
 postAddRecoveryPhone-title-v2 = დამატებულია აღდგენის ნომერი
