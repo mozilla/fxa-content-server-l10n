@@ -824,7 +824,7 @@ flow-setup-2fa-prompt-passkey-success-banner = Prijava s ključem za dostop uspe
 # requires two-step authentication setup.
 # Variable { $serviceName } is the name of the product (e.g. Firefox Add-ons)
 # that requests two-step authentication setup.
-flow-setup-2fa-prompt-passkey-description = { $serviceName } zahteva tudi overjanje v dveh korakih za vašega { -product-mozilla-account }. Po nastavitvi ga ne boste več potrebovali ob prijavi z geslom.
+flow-setup-2fa-prompt-passkey-description = { $serviceName } za vaš { -product-mozilla-account(sklon: "tozilnik") } zahteva tudi overjanje v dveh korakih. Po nastavitvi ga ne boste več potrebovali ob prijavi s ključem za dostop.
 # "these authenticator apps" links to https://support.mozilla.org/kb/secure-firefox-account-two-step-authentication
 flow-setup-2fa-prompt-use-authenticator-apps = Za nadaljevanje lahko uporabite katerokoli od <authenticationAppsLink>naslednjih aplikacij za overjanje</authenticationAppsLink>.
 flow-setup-2fa-prompt-continue-button = Nadaljuj
