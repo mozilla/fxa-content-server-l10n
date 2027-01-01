@@ -2293,8 +2293,8 @@ force-password-change-page-title = Spremenite svoje geslo
 service-welcome-signup-success-banner = { -product-mozilla-account(zacetnica: "velika") } potrjen
 service-welcome-signin-success-banner = Prijava uspešna!
 # In this context, "VPN" is a VPN service built into the Firefox browser, and generally isn't localized differently than "VPN"
-service-welcome-vpn-heading = Naslednje: Vklopite VPN
-service-welcome-vpn-description = Še koraki več za večjo zasebnost brskalnika. Pojdite na odprto ploščo in jo omogočite.
+service-welcome-vpn-heading = Naslednji korak: Vklopite VPN
+service-welcome-vpn-description = Le še en korak do večje zasebnosti brskalnika. Vklopite ga na plošči, ki se je odprla.
 # Browser tab title for the page telling the user to turn on VPN as their next step after signing up or signing in. "VPN" is a VPN service built into the Firefox browser.
 # Shown in the browser tab, followed by “– Mozilla accounts”. Keep it short, since tabs cut off long titles.
 service-welcome-vpn-page-title = Vklopi VPN
