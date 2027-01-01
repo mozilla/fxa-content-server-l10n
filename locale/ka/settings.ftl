@@ -1599,16 +1599,26 @@ passkey-registration-error-try-again = საშვის გამართვ�
 # report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
 # "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
 # device or password manager already holds for the account.
-passkey-registration-error-not-allowed-existing-v2 = საშვის გამართვა ვერ დასრულდა. ეს გასაღები უკვე აღნუსხულია.
+passkey-registration-error-not-allowed-existing-v2 = საშვის გამართვა ვერ დასრულდა. ეს გასაღები შეიძლება უკვე აღნუსხულია.
 # Shown as a warning when the browser prompt was left open until it expired.
 passkey-registration-error-timeout-v2 = საშვის გამართვის დრო ამოიწურა. კვლავ სცადეთ.
 # Shown before setup starts, when the browser reports no passkey support.
 # "may" expresses uncertainty, not permission.
-passkey-registration-error-not-supported-v3 = თქვენს ბრაუზერსა თუ მოწყობილობაზე მხარდაუჭერელია საშვები.
+passkey-registration-error-not-supported-v3 = თქვენს ბრაუზერსა თუ მოწყობილობაზე ალბათ მხარდაუჭერელია საშვები.
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = ვრცლად
+# Shown when passkey setup fails and retrying is unlikely to help.
+passkey-registration-error-could-not-complete-v2 = საშვის გამართვა ვერ დასრულდა.
 # Link label appended after a passkey setup error message, opens a SUMO support article.
 passkey-registration-error-could-not-complete-link = ვრცლად
+# Shown when this device already holds a passkey for this account.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-invalid-state-v2 = საშვის გამართვა ვერ დასრულდა. ეს გასაღები უკვე აღნუსხულია.
+# Shown when the chosen authenticator (for example, a security key or password manager) can’t meet the passkey requirements.
+# "Authenticator" means whatever stores the passkey (a device, security key, or password manager),
+# not an authenticator app that generates two-step authentication codes.
+passkey-registration-error-constraint-v2 = საშვის დაყენება ვერ დასრულდა. კვლავ სცადეთ სხვა დამმოწმებლით.
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = საშვით შესვლა ვერ ხერხდება
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
@@ -1619,6 +1629,13 @@ passkey-authentication-trouble-description = ხელახლა სცად�
 passkey-authentication-trouble-link = როგორ გამოიყენება საშვები
 # Shown in a warning (not error) banner when the passkey sign-in ceremony times out.
 passkey-authentication-error-timeout-v2 = საშვით შესვლის დრო ამოიწურა. სცადეთ ხელახლა.
+# Shown when the user tries to sign in with a passkey and the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-authentication-error-not-supported-v3 = თქვენს ბრაუზერსა თუ მოწყობილობაზე ალბათ მხარდაუჭერელია საშვები.
+# Shown when the passkey the user picked no longer exists on their account
+# (for example, they deleted it in account settings but it is still on their device).
+# "method" means another sign-in option on the page, such as a password.
+passkey-authentication-error-not-found-v2 = საშვის ამოცნობა ვერ მოხერხდა. სხვა გზით სცადეთ შესვლა.
 
 ## Connect Another Device page
 
