@@ -276,6 +276,7 @@ postAddPasskey-action = ანგარიშის მართვა
 postAddPassword-subject = პაროლი შეიქმნა
 postAddPassword-preview = ახლა უკვე შეგიძლიათ შესვლა თქვენი პაროლით
 postAddPassword-title = პაროლი შექმნილია
+postAddPassword-description = ახლა უკვე შეგიძლიათ პაროლის გამოყენებით შეხვიდეთ თქვენს { -product-mozilla-account(case: "loc") }.
 # Colon is followed by user device info on a separate line (e.g., "Firefox Nightly on Mac OSX 10.11")
 postAddPassword-requested-from = თქვენი მოთხოვნის წყარო იყო:
 postAddPassword-action = ანგარიშის მართვა

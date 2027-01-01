@@ -195,12 +195,15 @@ subscription-management-explore-products-heading = გაეცანით { -b
 # Accessible label for the list of Mozilla products the customer can explore
 subscription-management-explore-products-aria = { -brand-mozilla }-ს ქმნილებების გაცნობა
 subscription-management-explore-vpn-name = { -product-mozilla-vpn }
+subscription-management-explore-vpn-description = მოინახლეთ გვერდები, გაუშვით პირდაპირი ეთერი და აკეთეთ საქმე 30 ქვეყანაში განთავსებული სერვერებით დაცული ინტერნეტკავშირით ახლებური შესაძლებლობებისთვის.
 subscription-management-explore-vpn-button = გაიცანით { -product-mozilla-vpn }
 subscription-management-explore-relay-name = { -product-firefox-relay }
 subscription-management-explore-relay-description = დაიცავით თქვენი ნამდვილი ელფოსტა საფოსტო ყუთის უკეთ განკარგვისთვის.
 subscription-management-explore-relay-button = გაიცანით { -product-firefox-relay }
 subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
 subscription-management-explore-mdn-plus-description = მასალები შემმუშავებლებისთვის შემმუშავებლებისგან. მხარი დაუჭირეთ { -product-mdn }-ს და გახადეთ მეტად თქვენებური კრებულების შექმნით, შეტყობინებების მორგებითა თუ სამუშაო სივრცეების მოწყობით.
+# Button that links to the MDN Plus page, where people can support MDN
+subscription-management-explore-mdn-plus-button = შეეწიეთ { -product-mdn }-ს
 error-payment-method-banner-title-expired-card = ვადაგასული ბარათი
 error-payment-method-banner-message-add-new-card = დაამატეთ გადახდის ახალი საშუალება თქვენი გამოწერების შეუფერხებლობისთვის.
 error-payment-method-banner-label-update-payment-method = გადახდის საშუალების განახლება
