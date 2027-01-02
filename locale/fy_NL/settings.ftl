@@ -1598,10 +1598,33 @@ oauth-error-1000 = Der is wat misgien. Slút dit ljepblêd en probearje it opnij
 
 # Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
 passkey-registration-canceled-v3 = Ynstellen fan wachtwurdkaai annulearre. Probearje it opnij.
+# Shown as a warning when the browser prompt was dismissed, verification failed, or no authenticator was available.
+# Also shown as an error when the authenticator stopped responding partway through setup.
+passkey-registration-error-try-again = Ynstellen fan wachtwurdkaai kin net foltôge wurde. Probearje it opnij.
+# Shown as a warning when the account already has passkeys and the browser prompt fails. Some browsers
+# report a duplicate passkey and a cancelled prompt the same way, so either may be the cause.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-not-allowed-existing-v2 = Ynstellen wachtwurdkaai kin net foltôge wurde. Dizze wachtwurdkaai is mooglik al registrearre.
+# Shown as a warning when the browser prompt was left open until it expired.
+passkey-registration-error-timeout-v2 = Wachttiid foar ynstellen wachtwurdkaai is ferrûn. Probearje it opnij.
+# Shown before setup starts, when the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-registration-error-not-supported-v3 = Jo browser of apparaat stipet mooglik gjin wachtwurdkaaien.
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = Mear ynfo
+# Shown when passkey setup fails and retrying is unlikely to help.
+passkey-registration-error-could-not-complete-v2 = Ynstellen wachtwurdkaai kin net foltôge wurde.
 # Link label appended after a passkey setup error message, opens a SUMO support article.
 passkey-registration-error-could-not-complete-link = Mear ynfo
+# Shown when this device already holds a passkey for this account.
+# "Registered" means already saved to this Mozilla account. "This passkey" is the passkey that the
+# device or password manager already holds for the account.
+passkey-registration-error-invalid-state-v2 = Ynstellen wachtwurdkaai kin net foltôge wurde. Dizze wachtwurdkaai is al registrearre.
+# Shown when the chosen authenticator (for example, a security key or password manager) can’t meet the passkey requirements.
+# "Authenticator" means whatever stores the passkey (a device, security key, or password manager),
+# not an authenticator app that generates two-step authentication codes.
+passkey-registration-error-constraint-v2 = Ynstellen wachtwurdkaai kin net foltôge wurde. Probearje it opnij mei in oare autentikator.
 # Heading of the banner shown when passkey sign-in fails or is cancelled.
 passkey-authentication-trouble-heading = Kin net oanmelde mei in wachtwurdkaai
 # Shown when a passkey sign-in doesn't complete. "Try again" means retry signing in with the
@@ -1612,6 +1635,13 @@ passkey-authentication-trouble-description = Probearje it opnij of brûk in oare
 passkey-authentication-trouble-link = Wachtwurdkaaien brûke
 # Shown in a warning (not error) banner when the passkey sign-in ceremony times out.
 passkey-authentication-error-timeout-v2 = Wachttiid foar oanmelden mei wachtwurdkaai is ferrûn. Probearje it opnij.
+# Shown when the user tries to sign in with a passkey and the browser reports no passkey support.
+# "may" expresses uncertainty, not permission.
+passkey-authentication-error-not-supported-v3 = Jo browser of apparaat stipet mooglik gjin wachtwurdkaaien.
+# Shown when the passkey the user picked no longer exists on their account
+# (for example, they deleted it in account settings but it is still on their device).
+# "method" means another sign-in option on the page, such as a password.
+passkey-authentication-error-not-found-v2 = Wachtwurdkaai werkend. Probearje oan te melden mei in oare metoade.
 
 ## Connect Another Device page
 
