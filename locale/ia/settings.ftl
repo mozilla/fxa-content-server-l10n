@@ -128,6 +128,8 @@ firefox-promo-banner-switch-cta = Passar a { -brand-firefox }
 
 # Accessible name of the navigation landmark that holds the footer links
 footer-nav-label = Pede de pagina
+# Accessible name of the navigation landmark that holds the Help and Feedback links on sign-in and sign-up pages
+footer-nav-label-auth = Assistentia e commentarios
 # Hidden name of the footer link to mozilla.org. A screen reader says it in place of the Mozilla logo.
 footer-mozilla-link = { -brand-mozilla }
 # Link to the Mozilla accounts help site
@@ -138,6 +140,14 @@ footer-feedback-link = Commentarios
 footer-privacy-notice = Aviso de confidentialitate
 # Hidden label of the footer menu that changes the colour theme. A screen reader says it before the current choice.
 footer-preferences-button-theme = Thema
+# Theme menu choice that follows the operating system setting. The text in parentheses is the theme the system is using now.
+# Variables:
+#   $currentTheme (String) - the theme the operating system is using: "light" or "dark"
+footer-theme-system-default =
+    { $currentTheme ->
+        [dark] Predefinite del systema (obscur)
+       *[light] Predefinite del systema (clar)
+    }
 
 ## FormPasswordInlineCriteria
 
@@ -280,6 +290,11 @@ recovery-phone-image-description =
     .aria-label = Apparato mobile que recipe un codice per SMS.
 recovery-phone-code-image-description =
     .aria-label = Codice recipite sur un apparato mobile.
+sync-clouds-image-aria-label-v2 =
+    .aria-label = Icone de synchronisation
+# Used for an illustration of a laptop, tablet and phone, each showing a different operating system logo.
+add-devices-platforms-image-aria-label =
+    .aria-label = Apparatos connexe inter platteformas
 confetti-falling-image-aria-label =
     .aria-label = Confectos cadente animate
 # In this context, “VPN” is a VPN service built into the Firefox browser, and generally isn't localized differently than “VPN”
@@ -397,6 +412,12 @@ password-strength-inline-not-email = Non tu adresse email
 password-strength-inline-not-common = Non un contrasigno commun
 password-strength-inline-confirmed-must-match = Le confirmation concorda con le nove contrasigno
 password-strength-inline-passwords-match = Le contrasignos concorda
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-met = { $requisito }, satisfacite
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-not-met = { $requisito }, non satisfacite
 
 ## PromoQrMobile component
 ## Promotional aside encouraging users to download the Firefox mobile app via QR code.
@@ -610,6 +631,10 @@ cs-sign-out-button = Clauder session
 # In this context, "VPN" is a VPN service built into the Firefox browser, and
 # generally isn’t localized differently than "VPN".
 cs-scope-firefox-vpn = VPN integrate de { -brand-firefox }
+
+## DarkModeNotice component, shown in account settings the first time the device's dark theme applies
+
+dark-mode-notice-description = Le paginas de { -product-mozilla-account } ora seque le preferentias del thema de tu apparato. Tu pote cambiar le thema a fundo pagina.
 
 ## Data collection section
 
