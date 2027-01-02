@@ -273,6 +273,13 @@ postAddPasskey-sync-note = Tink derom dat jo wachtwurd noch hieltyd fereaske is 
 postAddPasskey-learn-more = Mear ynfo
 postAddPasskey-requested-from = Jo hawwe dit opfrege fan:
 postAddPasskey-action = Account beheare
+postAddPassword-subject = Wachtwurd oanmakke
+postAddPassword-preview = Jo kinne jo no mei jo wachtwurd oanmelde
+postAddPassword-title = Jo hawwe in wachtwurd oanmakke
+postAddPassword-description = Jo kinne no jo wachtwurd brûke om jo oan te melden by jo { -product-mozilla-account }.
+# Colon is followed by user device info on a separate line (e.g., "Firefox Nightly on Mac OSX 10.11")
+postAddPassword-requested-from = Jo hawwe dit opfrege fan:
+postAddPassword-action = Account beheare
 postAddRecoveryPhone-subject = Wersteltelefoannûmer tafoege
 postAddRecoveryPhone-preview = Account beskerme troch twa-stapsautentikaasje
 postAddRecoveryPhone-title-v2 = Jo hawwe in wersteltelefoannûmer tafoege

@@ -156,6 +156,7 @@ subscription-management-jump-to-heading = Fluch nei
 subscription-management-nav-free-trials = Fergeze proefferzjes
 subscription-management-nav-payment-details = Betellingsgegevens
 subscription-management-nav-active-subscriptions = Aktive abonneminten
+subscription-management-nav-explore-products = { -brand-mozilla }-produkten ferkenne
 subscription-management-payment-details-heading = Betellingsgegevens
 subscription-management-email-label = E-mailadres
 subscription-management-credit-balance-label = Tegoedsaldo
@@ -186,6 +187,20 @@ subscription-management-iap-sub-expires-on-expiry-date = Ferrint op { $date }
 # $productName (String) - The name of the subscribed product, e.g. Mozilla VPN
 subscription-management-button-manage-subscription-aria = Abonnemint foar { $productName } beheare
 subscription-management-button-manage-subscription-1 = Abonnemint beheare
+# Heading for a section that lists other Mozilla products the customer can explore
+subscription-management-explore-products-heading = { -brand-mozilla }-produkten ferkenne
+# Accessible label for the list of Mozilla products the customer can explore
+subscription-management-explore-products-aria = { -brand-mozilla }-produkten om te ferkennen
+subscription-management-explore-vpn-name = { -product-mozilla-vpn }
+subscription-management-explore-vpn-description = Sneup, stream en fier wurk út op servers yn mear as 30 lannen, foar in feilige ynternetferbining mei in nij perspektyf.
+subscription-management-explore-vpn-button = { -product-mozilla-vpn } ferkenne
+subscription-management-explore-relay-name = { -product-firefox-relay }
+subscription-management-explore-relay-description = Beskermje jo wiere e-mailadres om jo Postfek YN te beskermjen.
+subscription-management-explore-relay-button = { -product-firefox-relay } ferkenne
+subscription-management-explore-mdn-plus-name = { -product-mdn-plus }
+subscription-management-explore-mdn-plus-description = Helpboarnen foar ûntwikkelers, troch ûntwikkelers. Stypje { -product-mdn } en meitsje it jo eigen mei kolleksjes, notifikaasjes en boartersplakken.
+# Button that links to the MDN Plus page, where people can support MDN
+subscription-management-explore-mdn-plus-button = { -product-mdn } stypje
 error-payment-method-banner-title-expired-card = Ferrûne kaart
 error-payment-method-banner-message-add-new-card = Foegje in nije kaart of betellingsmetoade ta om ûnderbrekking fan jo abonneminten foar te kommen.
 error-payment-method-banner-label-update-payment-method = Betellingsmetoade bywurkje

@@ -3,6 +3,14 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
+## Badge component
+## A small inline label for a short status or descriptor.
+
+# Label of a badge that marks a feature as in beta
+badge-beta = Beta
+# Label of a badge that marks a feature as new
+badge-new = Nij
+
 ## Banner component
 
 resend-code-success-banner-heading = Der is in nije koade nei jo e-mailadres ferstjoerd.
@@ -120,10 +128,26 @@ firefox-promo-banner-switch-cta = Oerstappe nei { -brand-firefox }
 
 # Accessible name of the navigation landmark that holds the footer links
 footer-nav-label = Footer
+# Accessible name of the navigation landmark that holds the Help and Feedback links on sign-in and sign-up pages
+footer-nav-label-auth = Help en kommentaar
+# Hidden name of the footer link to mozilla.org. A screen reader says it in place of the Mozilla logo.
+footer-mozilla-link = { -brand-mozilla }
 # Link to the Mozilla accounts help site
 footer-help-link = Help
+# Link to Mozilla Connect, a site where people share ideas and feedback about Mozilla products
+footer-feedback-link = Kommentaar
+# Link to the Mozilla privacy notice for websites
+footer-privacy-notice = Privacyferklearring
 # Hidden label of the footer menu that changes the colour theme. A screen reader says it before the current choice.
 footer-preferences-button-theme = Tema
+# Theme menu choice that follows the operating system setting. The text in parentheses is the theme the system is using now.
+# Variables:
+#   $currentTheme (String) - the theme the operating system is using: "light" or "dark"
+footer-theme-system-default =
+    { $currentTheme ->
+        [dark] Systeemstandert (tsjuster)
+       *[light] Systeemstandert (ljocht)
+    }
 
 ## FormPasswordInlineCriteria
 
@@ -266,6 +290,11 @@ recovery-phone-image-description =
     .aria-label = Mobyl apparaat dat in koade fia sms ûntfangt.
 recovery-phone-code-image-description =
     .aria-label = Koade ûntfongen op in mobyl apparaat.
+sync-clouds-image-aria-label-v2 =
+    .aria-label = Syngronisaasjepiktogram
+# Used for an illustration of a laptop, tablet and phone, each showing a different operating system logo.
+add-devices-platforms-image-aria-label =
+    .aria-label = Ferbûne apparaten op ferskate platfoarms
 confetti-falling-image-aria-label =
     .aria-label = Animearre fallende konfetti
 # In this context, “VPN” is a VPN service built into the Firefox browser, and generally isn't localized differently than “VPN”
@@ -383,6 +412,12 @@ password-strength-inline-not-email = Net jo e-mailadres
 password-strength-inline-not-common = Net in faaks brûkt wachtwurd
 password-strength-inline-confirmed-must-match = Befêstiging komt oerien mei it nije wachtwurd
 password-strength-inline-passwords-match = Wachtwurden komme oerien
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-met = { $easken }, foldien oan
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-not-met = { $easken }, net foldien oan
 
 ## PromoQrMobile component
 ## Promotional aside encouraging users to download the Firefox mobile app via QR code.
@@ -599,6 +634,10 @@ cs-sign-out-button = Ofmelde
 # generally isn’t localized differently than "VPN".
 cs-scope-firefox-vpn = De ynboude VPN fan { -brand-firefox }
 
+## DarkModeNotice component, shown in account settings the first time the device's dark theme applies
+
+dark-mode-notice-description = { -product-mozilla-account }-siden folgje no de temafoarkar fan jo apparaat. Jo kinne it tema ûnderoan de side wizigje.
+
 ## Data collection section
 
 dc-heading = Gegevenssamling en gebrûk
@@ -618,6 +657,8 @@ dc-subheader-synced-data = Syngronisearre gegevens
 dc-synced-data-content = Op de servers fan { -brand-mozilla } bewarre syngronisearre gegevens fuortsmite. Hjirtroch wurden net automatysk gegevens op jo apparaten fuortsmiten of syngronisaasje útskeakele. <accountSettingsLink>Gean nei Account en syngronisaasje</accountSettingsLink> yn de { -brand-firefox }-ynstellingen om te behearen wat op dit apparaat syngronisearre wurdt.
 dc-synced-data-delete-button = Syngronisearre gegevens fuortsmite
 drop-down-menu-title-2 = { -product-mozilla-account }-menu
+# Title at the top of the account menu when it fills the screen on small devices
+drop-down-menu-account-title = Account
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
 drop-down-menu-signed-in-as-v2 = Oanmeld as
@@ -1046,6 +1087,7 @@ page-passkey-add-cancel = Annulearje
 ## Success / Error messages (shown in alert bar after returning to settings)
 
 page-passkey-add-success = Wachtwurdkaai oanmakke
+page-passkey-add-error-system-v3 = Ynstellen fan wachtwurdkaai kin net foltôge wurde. Probearje it letter opnij.
 
 ## Recent account activity
 ## All strings except title indicate an event that occurred from the user's account
@@ -1414,6 +1456,8 @@ se-remove-email =
 se-refresh-email =
     .title = E-mailadres fernije
 se-unverified-2 = net befêstige
+# Badge shown next to a secondary email that is not confirmed yet
+se-unverified-3 = Net befêstige
 se-resend-code-2 =
     Befêstiging fereaske. <button>Ferstjoer de befêstigingskoade opnij</button>
     as dizze net yn jo Postfek YN of jo map Net-winske stiet.
@@ -1516,6 +1560,8 @@ auth-error-218 = Kin wersteltelefoannûmer net fuortsmite, reservekopy-autentika
 auth-error-219 = Dit telefoannûmer is by tefolle accounts registrearre. Probearje in oar nûmer.
 auth-error-224 = Wachtwurdkaai net fûn
 auth-error-225 = Wachtwurdkaai al registrearre
+# "one" means one of the user's existing passkeys, which they can delete in account settings.
+auth-error-226-2 = Wachtwurdkaailimyt berikt. Smyt der ien fuort om in oare oan te meitsjen.
 auth-error-227 = Wachtwurdkaaiautentikaasje mislearre
 auth-error-228 = Registraasje wachtwurdkaai mislearre
 auth-error-233 = Stel in skermbeskoatteling, pinkoade, fingerôfdruk of gesichtswerkenning op jo apparaat of befeiligingskaai yn om in wachtwurdkaai oan te meitsjen. Probearje it dêrnei opnij.
@@ -1550,6 +1596,8 @@ oauth-error-1000 = Der is wat misgien. Slút dit ljepblêd en probearje it opnij
 ## Passkey error messages
 ## Surfaced when a WebAuthn ceremony (registration or sign-in) fails.
 
+# Shown as a warning when the user cancels passkey setup, from the page or the browser prompt.
+passkey-registration-canceled-v3 = Ynstellen fan wachtwurdkaai annulearre. Probearje it opnij.
 # Link label appended after passkey-registration-error-not-supported-v3, opens a SUMO support article.
 passkey-registration-error-not-supported-link = Mear ynfo
 # Link label appended after a passkey setup error message, opens a SUMO support article.
