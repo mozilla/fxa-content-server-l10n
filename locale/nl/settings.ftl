@@ -128,10 +128,26 @@ firefox-promo-banner-switch-cta = Overstappen naar { -brand-firefox }
 
 # Accessible name of the navigation landmark that holds the footer links
 footer-nav-label = Footer
+# Accessible name of the navigation landmark that holds the Help and Feedback links on sign-in and sign-up pages
+footer-nav-label-auth = Hulp en feedback
+# Hidden name of the footer link to mozilla.org. A screen reader says it in place of the Mozilla logo.
+footer-mozilla-link = { -brand-mozilla }
 # Link to the Mozilla accounts help site
 footer-help-link = Help
+# Link to Mozilla Connect, a site where people share ideas and feedback about Mozilla products
+footer-feedback-link = Feedback
+# Link to the Mozilla privacy notice for websites
+footer-privacy-notice = Privacyverklaring
 # Hidden label of the footer menu that changes the colour theme. A screen reader says it before the current choice.
 footer-preferences-button-theme = Thema
+# Theme menu choice that follows the operating system setting. The text in parentheses is the theme the system is using now.
+# Variables:
+#   $currentTheme (String) - the theme the operating system is using: "light" or "dark"
+footer-theme-system-default =
+    { $currentTheme ->
+        [dark] Systeemstandaard (donker)
+       *[light] Systeemstandaard (licht)
+    }
 
 ## FormPasswordInlineCriteria
 
@@ -274,6 +290,11 @@ recovery-phone-image-description =
     .aria-label = Mobiel apparaat dat een code per sms ontvangt.
 recovery-phone-code-image-description =
     .aria-label = Code ontvangen op een mobiel apparaat.
+sync-clouds-image-aria-label-v2 =
+    .aria-label = Synchronisatiepictogram
+# Used for an illustration of a laptop, tablet and phone, each showing a different operating system logo.
+add-devices-platforms-image-aria-label =
+    .aria-label = Verbonden apparaten op verschillende platforms
 confetti-falling-image-aria-label =
     .aria-label = Geanimeerde vallende confetti
 # In this context, “VPN” is a VPN service built into the Firefox browser, and generally isn't localized differently than “VPN”
@@ -391,6 +412,12 @@ password-strength-inline-not-email = Niet uw e-mailadres
 password-strength-inline-not-common = Geen veelgebruikt wachtwoord
 password-strength-inline-confirmed-must-match = Bevestiging komt overeen met het nieuwe wachtwoord
 password-strength-inline-passwords-match = Wachtwoorden komen overeen
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-met = { $requirement }, voldaan aan
+# Visually hidden text read by screen readers in place of a password requirement above once it has been checked, saying whether the password currently meets it.
+# $requirement (String) - one of the requirements above, e.g. “At least 8 characters”
+password-requirement-not-met = { $requirement }, niet voldaan aan
 
 ## PromoQrMobile component
 ## Promotional aside encouraging users to download the Firefox mobile app via QR code.
@@ -603,6 +630,10 @@ cs-sign-out-button = Afmelden
 # generally isn’t localized differently than "VPN".
 cs-scope-firefox-vpn = De ingebouwde VPN van { -brand-firefox }
 
+## DarkModeNotice component, shown in account settings the first time the device's dark theme applies
+
+dark-mode-notice-description = { -product-mozilla-account }-pagina’s volgen nu de themavoorkeur van uw apparaat. Onderaan de pagina kunt u het thema wijzigen.
+
 ## Data collection section
 
 dc-heading = Gegevensverzameling en -gebruik
@@ -622,6 +653,8 @@ dc-subheader-synced-data = Gesynchroniseerde gegevens
 dc-synced-data-content = Op de servers van { -brand-mozilla } opgeslagen gesynchroniseerde gegevens verwijderen. Hierdoor worden niet automatisch gegevens op uw apparaten verwijderd of synchronisatie uitgeschakeld. <accountSettingsLink>Ga naar Account en synchronisatie</accountSettingsLink> in de { -brand-firefox }-instellingen om te beheren wat op dit apparaat wordt gesynchroniseerd.
 dc-synced-data-delete-button = Gesynchroniseerde gegevens verwijderen
 drop-down-menu-title-2 = { -product-mozilla-account }-menu
+# Title at the top of the account menu when it fills the screen on small devices
+drop-down-menu-account-title = Account
 # This is displayed in the Settings menu after user's click on their profile icon.
 # Following this string on a new line will be their display name (user's name or email)
 drop-down-menu-signed-in-as-v2 = Aangemeld als
